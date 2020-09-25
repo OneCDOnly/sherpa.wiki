@@ -4,6 +4,6 @@ Popular content:
 
 [Notes](Notes)
 
-[Known Issues](KnownIssues)
+[Known Issues](Known Issues)
 
-[Problems?](Problems)
+[Problems?](Problems?)

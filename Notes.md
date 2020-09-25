@@ -1,5 +1,3 @@
-## Notes
-
 * Deluge is available in two parts: a server daemon, and a web UI. You can install either or both. Both are needed if you don't already have a Deluge daemon running.
 
 * The default login password for **Deluge-web** is 'deluge'.
