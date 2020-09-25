@@ -1,6 +1,6 @@
-# Q. After NAS bootup, why are my **sherpa** apps not starting in App Center?
+## Q. After NAS bootup, why are my **sherpa** apps not starting in App Center?
 
-# A. Oh, but they are. ;)
+## A. Oh, but they are. ;)
 
 If an icon shows as disabled, it means it hasn't been started *yet*.
 
@@ -11,3 +11,5 @@ When the NAS boots, each of your sherpa packages are started automatically. The 
 Apps are only started one at a time, and the App Center doesn't automatically refresh itself after each icon change - you need to do this yourself. Either close the App Center and reopen it, or else click the refresh button near the top-right of the App Center window.
 
 It can take several minutes for all your QPKGs to load. If you're using a slow NAS, you'll need to be patient. Keep refreshing that page.
+
+---
