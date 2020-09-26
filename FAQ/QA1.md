@@ -16,7 +16,7 @@ It can take several minutes for all your QPKGs to load and apps are only started
 
 A disabled and stopped app appears with a greyed-out icon in your local App Center UI, like this:
 
-![SABnzbd greyed out](images/SABnzbd_icon_gray.gif)
+![SABnzbd greyed out](../images/SABnzbd_icon_gray.gif)
 
 Each **sherpa** QPKG reverts to a disabled state when the NAS powers-off or reboots.
 
@@ -24,6 +24,6 @@ If you've just started your NAS, logged into QTS and checked the icons for your 
 
 When the NAS boots, each of your sherpa packages are started automatically. The last thing that happens after a package starts successfully is the icon is enabled again - which means it changes back to the colourful version:
 
-![SABnzbd](images/SABnzbd_icon.gif)
+![SABnzbd](../images/SABnzbd_icon.gif)
 
 But, there's no way I can trigger the App Center to refresh its display from within each QPKG service script, so you must refresh the display yourself.
