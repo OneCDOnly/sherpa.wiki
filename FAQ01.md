@@ -26,3 +26,4 @@ When the NAS boots, each of your sherpa packages are started automatically. The 
 
 ![SABnzbd](images/SABnzbd_icon.gif)
 
+But, there's no way I can trigger the App Center to refresh its display from within each QPKG service script, so you must refresh the display yourself.
