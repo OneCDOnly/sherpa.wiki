@@ -2,17 +2,17 @@
 
 ## A. Oh, but they are. ;)
 
-## The cause:
+### The cause:
 
 The App Center UI doesn't automatically refresh itself if an icon changes its state.
 
-## The solution:
+### The solution:
 
 Either close the App Center and reopen it, or else click the refresh button near the top-right of the App Center window.
 
 It can take several minutes for all your QPKGs to load and apps are only started one-at-a-time. If you're using a slow NAS, you'll need to be patient. Keep refreshing that page.
 
-## Details:
+### Details:
 
 A disabled and stopped app appears with a greyed-out icon in your local App Center UI, like this:
 
