@@ -8,10 +8,10 @@ This means it's possible to run it once, and have it process several different p
 
 The basic syntax is:
 ```
-sherpa actions packages options
+sherpa [actions] [packages] [options]
 ```
 
-So, process all `packages` with the specified `actions` until a new `action` is reached.
+So, process all `packages` with the specified `action` until a new `action` is reached.
 
 Example: to install `SABnzbd` and `LazyLibrarian`, type:
 ```
@@ -34,6 +34,24 @@ Or something a little more involved:
 sherpa --restart LazyLibrarian NZBGet --upgrade Transmission Mylar3 --install SickGear --restart nzbToMedia
 ```
 
+Each of the `actions` shown above is preceded by `--`, but this is optional. The following is also acceptable syntax:
+```
+sherpa restart LazyLibrarian NZBGet upgrade Transmission Mylar3 install SickGear restart nzbToMedia
+```
 
-For a list of all actions, see: [Actions](Actions)
+Package abbreviations can also be used. Let's shorten all those package names to:
+```
+sherpa restart ll nzbg upgrade trans my install sg restart nzb2
+```
+
+
+For a list of all actions, see: [Actions](Actions), or type:
+```
+sherpa actions
+```
+
+For a list of package abbreviations, see: [Abbreviations](Abbreviations), or type:
+```
+sherpa abs
+```
 
