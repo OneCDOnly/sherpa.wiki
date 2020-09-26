@@ -4,9 +4,13 @@
 
 If an icon shows as disabled, it means it hasn't been started *yet*.
 
-Each **sherpa** QPKG reverts to a disabled state when the NAS powers-off or reboots. A disabled state appears as a greyed-out icon in your local App Center UI.
+Each **sherpa** QPKG reverts to a disabled state when the NAS powers-off or reboots. A disabled state appears as a greyed-out icon in your local App Center UI, like this:
 
-When the NAS boots, each of your sherpa packages are started automatically. The last thing that happens when a package starts is its icon is enabled again - which means the icon changes to the colourful version.
+![SABnzbd greyed out](images/SABnzbd_icon_gray.gif)
+
+When the NAS boots, each of your sherpa packages are started automatically. The last thing that happens after a package starts is enabled the icon - which means the icon changes to the colourful version:
+
+![SABnzbd](images/SABnzbd_icon.gif)
 
 Apps are only started one at a time, and the App Center doesn't automatically refresh itself after each icon change - you need to do this yourself. Either close the App Center and reopen it, or else click the refresh button near the top-right of the App Center window.
 
