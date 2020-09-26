@@ -50,7 +50,7 @@ For a list of all actions, see: [Actions](Actions), or type:
 sherpa actions
 ```
 
-For a list of package abbreviations, see: [Package Abbreviations](Package Abbreviations), or type:
+For a list of package abbreviations, see: [Package Abbreviations](Package-Abbreviations), or type:
 ```
 sherpa abs
 ```
