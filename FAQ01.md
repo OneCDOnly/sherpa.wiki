@@ -8,12 +8,10 @@ Each **sherpa** QPKG reverts to a disabled state when the NAS powers-off or rebo
 
 ![SABnzbd greyed out](images/SABnzbd_icon_gray.gif)
 
-When the NAS boots, each of your sherpa packages are started automatically. The last thing that happens after a package starts is enabled the icon - which means the icon changes to the colourful version:
+When the NAS boots, each of your sherpa packages are started automatically. The last thing that happens after a package starts is enabling the icon - which means the icon changes back to the colourful version:
 
 ![SABnzbd](images/SABnzbd_icon.gif)
 
-Apps are only started one at a time, and the App Center doesn't automatically refresh itself after each icon change - you need to do this yourself. Either close the App Center and reopen it, or else click the refresh button near the top-right of the App Center window.
+Apps are only started one-at-a-time, and the App Center doesn't automatically refresh itself after each icon change - you need to do this yourself. Either close the App Center and reopen it, or else click the refresh button near the top-right of the App Center window.
 
 It can take several minutes for all your QPKGs to load. If you're using a slow NAS, you'll need to be patient. Keep refreshing that page.
-
----
