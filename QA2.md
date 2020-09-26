@@ -1,6 +1,6 @@
 ## Q. "Multi-action"? What's that?
 
-## A. Some that's not been done before.
+## A. Something that's not been done before.
 
 **sherpa** is the first multi-action CLI package manager.
 
