@@ -1,5 +1,7 @@
 Popular content:
 
+[Actions](Actions)
+
 [FAQ](FAQ)
 
 [Notes](Notes)
