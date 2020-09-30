@@ -1,6 +1,6 @@
 ![logo](https://raw.githubusercontent.com/OneCDOnly/sherpa/master/images/sherpa.wide.png)
 
-*The world's first [multiple-action](Q.-Multi-action❓-What's-that❓) CLI package-manager!*
+*The world's first [multiple-action](Q.-Multiple-action❓-What's-that❓) CLI package-manager!*
 
 ## Installation
 
@@ -18,7 +18,7 @@ If you have suggestions for content, please create an [issue on this repo](https
 ## Popular content
 
   * [Q. After NAS bootup, why are my **sherpa** apps not starting in App Center?](After-NAS-bootup,-why-are-my-sherpa-apps-not-starting-in-App-Center❓)
-  * ["Multi-action"? What's that?](Q.-Multi-action❓-What's-that❓)
+  * [Q. "Multiple-action"? What's that?](Q.-Multiple-action❓-What's-that❓)
   * [FAQ](FAQ)
   * [For previous users](For-previous-users)
   * [Actions](Actions)
