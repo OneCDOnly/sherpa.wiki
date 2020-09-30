@@ -1,5 +1,6 @@
 ![logo](images/sherpa.wiki.png)
 
+*The world's first multiple-action CLI package-manager!*
 
 ## Installation
 
@@ -19,19 +20,14 @@ If you have suggestions for content, please create an [issue on this repo](https
   * [Updating/Upgrading]()
 
 
-Popular content:
+## Popular content
 
-[FAQ](FAQ)
-
-[For Previous Users](For-Previous-Users)
-
-
-[Actions](Actions)
-
-[Package Abbreviations](Package-Abbreviations)
-
-[Notes](Notes)
-
-[Known Issues](Known-Issues)
-
-[Problems?](Problems)
+  * [Q. After NAS bootup, why are my **sherpa** apps not starting in App Center?](After-NAS-bootup,-why-are-my-sherpa-apps-not-starting-in-App-Center?)
+  * [Q. "Multi-action"? What's that?](Multi-action?-What's-that?)
+  * [FAQ](FAQ)
+  * [For Previous Users](For-Previous-Users)
+  * [Actions](Actions)
+  * [Package Abbreviations](Package-Abbreviations)
+  * [Notes](Notes)
+  * [Known Issues](Known-Issues)
+  * [Problems?](Problems)
