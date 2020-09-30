@@ -1,1 +1,1 @@
-All content (C)opyright 2017-2020 OneCDOnly one.cd.only@gmail.com
+original content here is (C)opyright 2017-2020 **OneCDOnly** one.cd.only@gmail.com
