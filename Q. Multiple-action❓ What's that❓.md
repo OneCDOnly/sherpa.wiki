@@ -18,17 +18,19 @@ Example: to install `SABnzbd` and `LazyLibrarian`, type:
 Easy!
 
 Another example: to install `SABnzbd` and `LazyLibrarian` and also uninstall `NZBGet`, type:
-```bash
+```shell
 sherpa --install SABnzbd LazyLibrarian --uninstall NZBGet
 ```
 
 Say you wanted to backup and upgrade the `SABnzbd` app:
+
 ```
 sherpa --backup SABnzbd --upgrade SABnzbd
 ```
 
 Or something a little more involved:
-```
+
+```Shell Session
 sherpa --restart LazyLibrarian NZBGet --upgrade Transmission Mylar3 --install SickGear --restart nzbToMedia
 ```
 
