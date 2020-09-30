@@ -1,4 +1,4 @@
-![logo](https://raw.githubusercontent.com/OneCDOnly/sherpa/master/images/sherpa.wide.png)
+![logo](images/sherpa.wiki.png)
 
 *The world's first [multiple-action](Q.-Multiple-action❓-What's-that❓) CLI package-manager!*
 
