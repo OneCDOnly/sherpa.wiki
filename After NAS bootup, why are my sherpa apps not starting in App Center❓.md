@@ -1,5 +1,3 @@
-## Q. After NAS bootup, why are my **sherpa** apps not starting in App Center?
-
 ## A. Oh, but they are. ;)
 
 ### The cause:
