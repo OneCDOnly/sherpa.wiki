@@ -11,8 +11,8 @@ If you have suggestions for content, please create an [issue on this repo](https
 
 ## Operation
 
-  * [Installing applications]()
-  * [Updating/Upgrading]()
+  * [Installing applications](Installing-applications)
+  * [Updating & upgrading](Updating-&-upgrading)
 
 
 ## Popular content
