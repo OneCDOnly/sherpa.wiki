@@ -12,8 +12,8 @@ sherpa [actions] [packages] [options]
 So, process all `packages` with the specified `action` until a new `action` is reached.
 
 Example: to install `SABnzbd` and `LazyLibrarian`, type:
-```
-sherpa --install SABnzbd LazyLibrarian
+```console
+[~] # sherpa --install SABnzbd LazyLibrarian
 ```
 Easy!
 
