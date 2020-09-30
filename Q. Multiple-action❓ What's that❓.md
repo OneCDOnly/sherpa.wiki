@@ -18,7 +18,7 @@ Example: to install `SABnzbd` and `LazyLibrarian`, type:
 Easy!
 
 Another example: to install `SABnzbd` and `LazyLibrarian` and also uninstall `NZBGet`, type:
-```shell
+```shellscript
 sherpa --install SABnzbd LazyLibrarian --uninstall NZBGet
 ```
 
