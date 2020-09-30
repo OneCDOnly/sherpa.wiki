@@ -10,7 +10,7 @@ The App Center UI doesn't automatically refresh itself if an icon has its state 
 
 Either close the App Center and reopen it, or else click the refresh button near the top-right of the App Center window, shown here in the red box:
 
-![app center refresh button](images/app center refresh button.png)
+![app center refresh button](images/app_center_refresh_button.png)
 
 It can take several minutes for all your QPKGs to load and apps are only started one-at-a-time. If you're using a slow NAS, you'll need to be patient. Keep refreshing that page. Each app will gradually show as started and enabled.
 
