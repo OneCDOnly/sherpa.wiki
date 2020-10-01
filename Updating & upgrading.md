@@ -1,4 +1,4 @@
-When packages are available for upgrade, you'll see a notification like this when you run **sherpa**:
+When packages are available for upgrade, you'll see a notification like this:
 
 ![screenshot of upgrade notification](images/packages-upgradable-screenshot.png)
 
