@@ -1,6 +1,6 @@
-When packages are available for upgrade, you'll see a notification like this:
+When packages are available for upgrade, you'll see a notification like this when you run **sherpa**:
 
-[screenshot of upgrade notification]
+![screenshot of upgrade notification](images/packages-upgradable-screenshot.png)
 
   * To upgrade one or more packages, use the `--upgrade` action followed by the package names. Example: to upgrade Transmission and Mylar3:
 ```
