@@ -9,7 +9,7 @@ sherpa log
 Or run the installer in debug-mode to see it realtime. e.g.:
 
 ```
-sherpa install SABnzbd --debug
+sherpa install SABnzbd debug
 ```
 NEW! Your debug log can now be posted online courtesy of [https://termbin.com](https://termbin.com):
 

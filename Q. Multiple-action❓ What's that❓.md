@@ -13,17 +13,17 @@ So, process all `packages` with the specified `action` until a new `action` is r
 
 Example: to install `SABnzbd` and `LazyLibrarian`, type:
 ```bash
-[~] # sherpa --install SABnzbd LazyLibrarian
+[~] # sherpa install SABnzbd LazyLibrarian
 ```
 Easy!
 
 Another example: to install `SABnzbd` and `LazyLibrarian` and also uninstall `NZBGet`, type:
 ```shellscript
-sherpa --install SABnzbd LazyLibrarian --uninstall NZBGet
+sherpa install SABnzbd LazyLibrarian uninstall NZBGet
 ```
 
 Say you wanted to backup and upgrade the `SABnzbd` app:
 
 ```
-sherpa --backup SABnzbd --upgrade SABnzbd
+sherpa backup SABnzbd upgrade SABnzbd
 ```

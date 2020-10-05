@@ -1,15 +1,10 @@
 Something a little more involved:
 
 ```
-sherpa --restart LazyLibrarian NZBGet --upgrade Transmission Mylar3 --install SickGear --restart nzbToMedia
-```
-
-Each of the `actions` shown above is preceded by `--`, but this is optional. The following is also acceptable syntax:
-```
 sherpa restart LazyLibrarian NZBGet upgrade Transmission Mylar3 install SickGear restart nzbToMedia
 ```
 
-Package abbreviations can also be used. Let's shorten all those package names to:
+Package abbreviations can be used. Let's shorten all those package names to:
 ```
 sherpa restart ll nzbg upgrade trans my install sg restart nzb2
 ```

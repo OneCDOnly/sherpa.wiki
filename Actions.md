@@ -1,4 +1,3 @@
 ### actions:
 
-`--install` can also be specified as `install`. 
-
+add more actions here
