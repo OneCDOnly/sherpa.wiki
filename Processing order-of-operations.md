@@ -1,7 +1,7 @@
 Actions may be specified in any order and any number of times, but the order they will be processed by **sherpa** is shown below:
 
 |action|package class|processing order|but, this action may be removed by
-| :-- |:--:|:--:|:--:
+| :-- |:--:|:--:|:--
 `backup`|all|first
 `stop`|dependants
 `stop`|independents
@@ -10,7 +10,6 @@ Actions may be specified in any order and any number of times, but the order the
 `upgrade`|independents||`force-upgrade`
 `reinstall`|independents||`upgrade`
 `install`|independents||`upgrade`,`reinstall`
-`restore`|independents
 `start`|independents||`force-upgrade`, `upgrade`,`install`,`reinstall`
 `force-upgrade`|dependants
 `upgrade`|dependants||`force-upgrade`
