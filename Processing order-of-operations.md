@@ -10,9 +10,9 @@ Actions may be specified in any order and any number of times, but the order the
 `upgrade`|independents||`force-upgrade`
 `reinstall`|independents||`upgrade`
 `install`|independents||`upgrade`,`reinstall`
-~~`restore`~~|~~independents~~||unavailable
+~~`restore`~~|~~independents~~|skipped|none: action unavailable
 `start`|independents||`force-upgrade`, `upgrade`,`install`,`reinstall`
-~~`restart`~~|~~independents~~||unavailable
+~~`restart`~~|~~independents~~|skipped|none: action unavailable
 `force-upgrade`|dependants
 `upgrade`|dependants||`force-upgrade`
 `reinstall`|dependants||`upgrade`
