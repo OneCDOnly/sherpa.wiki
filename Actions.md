@@ -1,5 +1,3 @@
-### actions:
-
 `install`
 
 `reinstall`
