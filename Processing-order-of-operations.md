@@ -2,24 +2,24 @@ Actions may be specified in any order and any number of times, but the order the
 
 |action|package class|processing order|but, this action may be removed by
 | :-- |:--:|:--:|:--
-`backup`|all|first
-`stop`|dependants
-`stop`|independents
-`uninstall`|all
-`force-upgrade`|independents
+`backup`|all|first|none
+`stop`|dependants||none
+`stop`|independents||none
+`uninstall`|all||none
+`force-upgrade`|independents||none
 `upgrade`|independents||`force-upgrade`
-`reinstall`|independents||`upgrade`
-`install`|independents||`upgrade`,`reinstall`
+`reinstall`|independents||`force-upgrade`,`upgrade`
+`install`|independents||`force-upgrade`,`upgrade`,`reinstall`
 ~~`restore`~~|~~independents~~|skipped|none: action unavailable
 `start`|independents||`force-upgrade`, `upgrade`,`install`,`reinstall`
 ~~`restart`~~|~~independents~~|skipped|none: action unavailable
-`force-upgrade`|dependants
+`force-upgrade`|dependants||none
 `upgrade`|dependants||`force-upgrade`
-`reinstall`|dependants||`upgrade`
-`install`|dependants||`reinstall`
-`restore`|dependants
+`reinstall`|dependants||`force-upgrade`,`upgrade`
+`install`|dependants||`force-upgrade`,`upgrade`,`reinstall`
+`restore`|dependants||none
 `start`|dependants||`force-upgrade`, `upgrade`,`install`,`reinstall`
-`restart`|dependants|last|`force-upgrade`, `upgrade`,`install`
+`restart`|dependants|last|`force-upgrade`, `upgrade`,`install`,`reinstall`
 
 Example:
 
