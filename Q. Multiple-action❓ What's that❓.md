@@ -27,3 +27,5 @@ Say you wanted to backup and upgrade the `SABnzbd` app:
 ```
 sherpa backup SABnzbd upgrade SABnzbd
 ```
+
+Need details? click-here: [Processing order-of-operations](Processing-order-of-operations)
