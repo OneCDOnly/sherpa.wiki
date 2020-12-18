@@ -24,12 +24,12 @@ A link will be generated to view this log online. Share it here if you need assi
 To upgrade all your sherpa QPKGs:
 
 ```
-sherpa upgrade-all
+sherpa upgrade all
 ```
 
 This option will install any additional QPKGs or IPKGs to support any sherpa-installed applications present on your NAS:
 
 ```
-sherpa check-all
+sherpa check all
 ```
 

@@ -6,7 +6,7 @@ When packages are available for upgrade, you'll see a notification like this:
 ```
 sherpa upgrade sickchill nzbget
 ```
-  * To upgrade all installed packages (and the packaged applications), use the `upgrade-all` action instead. No-need to specify any packages with this one:
+  * To upgrade all installed packages (and the packaged applications), use the `upgrade all` action instead. No-need to specify any packages with this one:
 ```
-sherpa upgrade-all
+sherpa upgrade all
 ```
