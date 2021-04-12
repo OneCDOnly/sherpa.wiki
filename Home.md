@@ -17,7 +17,6 @@ If you have suggestions for content, please create an [issue on this repo](https
 
 ## Popular content
 
-  * [Q. After NAS bootup, why are my **sherpa** apps not starting in App Center?](Q.-After-NAS-bootup,-why-are-my-sherpa-apps-not-starting-in-App-Center❓)
   * [Q. "Multiple-action"? What's that?](Q.-Multiple-action❓-What's-that❓)
   * [FAQ](FAQ)
   * [For previous users](For-previous-users)
