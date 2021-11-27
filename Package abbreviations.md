@@ -4,7 +4,6 @@
 | `Par2` | `par` `par2`| *only installed with SABnzbd* |
 | `SABnzbd` | `sb` `sb3` `sab` `sab3` `sabnzbd3` `sabnzbd`| |
 | `nzbToMedia` | `nzb2` `nzb2m` `nzbto` `nzbtom` `nzbtomedia`| |
-| `SickChill` | `sc` `sick` `sickc` `chill` `sickchill`| |
 | `LazyLibrarian` | `ll` `lazy` `lazylibrarian`| |
 | `OMedusa` | `om` `med` `omed` `medusa` `omedusa`| |
 | `OSickGear` | `sg` `os` `osg` `sickg` `gear` `ogear` `osickg` `sickgear` `osickgear`| |

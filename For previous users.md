@@ -6,9 +6,9 @@ Things are a little different now that **sherpa** is a QPKG. It's much faster an
 
   * But you now need to specify an "action" before presenting a package name to **sherpa**. This is because multiple packages (each with different actions) can be installed at-once. [read more](Q.-Multiple-action❓-What's-that❓)
 
-Example: to upgrade SickChill, type this:
+Example: to upgrade Medusa, type this:
 ```
-sherpa upgrade sc
+sherpa upgrade med
 ```
 
   * The **sherpa** QPKG is fully compatible with all QPKGs installed via the **sherpa** script. No-need to reinstall everything.
