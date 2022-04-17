@@ -10,3 +10,8 @@ sherpa upgrade medusa nzbget
 ```
 sherpa upgrade all
 ```
+
+If your Python installation and modules require upgrading, this will be done automatically next time you run a `check` operation:
+```
+sherpa check
+```

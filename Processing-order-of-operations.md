@@ -11,6 +11,7 @@ Actions may be specified in any order and any number of times, but the order the
 `reinstall`|standalones||`force-upgrade`,`upgrade`
 `install`|standalones||`force-upgrade`,`upgrade`,`reinstall`
 ~~`restore`~~|~~standalones~~|skipped|none: action unavailable
+~~`clean`~~|~~standalones~~|skipped|none: action unavailable
 `start`|standalones||`force-upgrade`, `upgrade`,`install`,`reinstall`
 ~~`restart`~~|~~standalones~~|skipped|none: action unavailable
 `force-upgrade`|dependents||none
@@ -18,6 +19,7 @@ Actions may be specified in any order and any number of times, but the order the
 `reinstall`|dependents||`force-upgrade`,`upgrade`
 `install`|dependents||`force-upgrade`,`upgrade`,`reinstall`
 `restore`|dependents||none
+`clean`|dependents||none
 `start`|dependents||`force-upgrade`, `upgrade`,`install`,`reinstall`
 `restart`|dependents|last|`force-upgrade`, `upgrade`,`install`,`reinstall`
 
