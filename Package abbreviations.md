@@ -2,6 +2,7 @@
 | ---: | :--- | :--- |
 | `duf` | `df` `duf` | |
 | `Entware` | `ew` `ent` `opkg` `entware`| |
+| `Headphones` | `hp` `hp3` `head` `phones` `hphones` `headphones3` `headphones` | |
 | `HideThatBanner` | `hb` `htb` `hide` `hidebanner` `hidethatbanner` | |
 | `Par2` | `par` `par2`| *installed automatically with SABnzbd* |
 | `QDK` | `qd` `qbuild` `qdk` | |
