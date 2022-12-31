@@ -1,27 +1,26 @@
 Actions may be specified in any order and any number of times, but the order they will be processed by **sherpa** is shown below:
 
-|action|package class|processing order|but, this action may be removed by
-| :-- |:--:|:--:|:--
-`backup`|all|first|none
-`stop`|dependents||none
-`stop`|standalones||none
-`uninstall`|all||none
-`force-upgrade`|standalones||none
-`upgrade`|standalones||`force-upgrade`
-`reinstall`|standalones||`force-upgrade`,`upgrade`
-`install`|standalones||`force-upgrade`,`upgrade`,`reinstall`
-~~`restore`~~|~~standalones~~|skipped|none: action unavailable
-~~`clean`~~|~~standalones~~|skipped|none: action unavailable
-`start`|standalones||`force-upgrade`, `upgrade`,`install`,`reinstall`
-~~`restart`~~|~~standalones~~|skipped|none: action unavailable
-`force-upgrade`|dependents||none
-`upgrade`|dependents||`force-upgrade`
-`reinstall`|dependents||`force-upgrade`,`upgrade`
-`install`|dependents||`force-upgrade`,`upgrade`,`reinstall`
-`restore`|dependents||none
-`clean`|dependents||none
-`start`|dependents||`force-upgrade`, `upgrade`,`install`,`reinstall`
-`restart`|dependents|last|`force-upgrade`, `upgrade`,`install`,`reinstall`
+|action|package class|processing order
+| :-- |:--:|:--:
+`reassign`|all|first
+`backup`|all|
+`stop`|dependents|
+`stop`|standalones|
+`uninstall`|all|
+`upgrade`|standalones|
+`reinstall`|standalones|
+`install`|standalones|
+`restore`|standalones|
+~~`clean`~~|~~standalones~~|skipped
+`start`|standalones|
+`restart`|standalones|
+`upgrade`|dependents|
+`reinstall`|dependents|
+`install`|dependents|
+`restore`|dependents|
+`clean`|dependents|
+`start`|dependents|
+`restart`|dependents|last
 
 Example:
 
@@ -30,7 +29,7 @@ sherpa uninstall sab start sab restore sab backup sab
 ```
 Translates to:
 
-`SABnzbd` will be backed-up, then uninstalled, then fail to restore and fail to start.
+`SABnzbd` will be backed-up, then uninstalled, then fail to restore and fail to start, because it's no-longer installed.
 
 Example:
 
