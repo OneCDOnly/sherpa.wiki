@@ -17,7 +17,7 @@ If you have suggestions for content, please create an [issue on this repo](https
 
 ## Popular content
 
-  * [Q. "Multiple-action"? What's that?](Q.-Multiple-action❓-What's-that❓)
+  * [Multiple-actions explained](Multiple-actions explained)
   * [FAQ](FAQ)
   * [For previous users](For-previous-users)
   * [Actions](Actions)

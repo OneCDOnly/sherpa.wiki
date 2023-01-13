@@ -1,5 +1,3 @@
-## A. Something that's not been done before.
-
 **sherpa** is the first multiple-action CLI package manager.
 
 This means it's possible to run it once, have it process several different packages, and perform completely separate actions on each or all of them. You can even perform several actions on the same application!
