@@ -1,1 +1,1 @@
-[Multiple-actions explained](Multiple-actions explained)
+[Multiple-actions explained](Multiple-actions-explained)
