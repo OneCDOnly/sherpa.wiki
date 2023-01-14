@@ -1,6 +1,6 @@
 ![logo](images/sherpa.wiki.png)
 
-*The world's first [multiple-action](Multiple-actions-explained) CLI package-manager!*
+<p align="center"><i>The world's first multi-action CLI package-manager!</i></p>
 
 ## Installation
 
