@@ -2,11 +2,16 @@
 
 <p align="center"><i>The world's first multi-action CLI package-manager!</i></p>
 
+## Description
+
+A mini-package-manager for QNAP NAS.
+
+Package management via **sherpa** provides extra features like easy application backup and upgrading, and operations may be automated via cron.
+
+
 ## Installation
 
-Installation instructions can be found in the [readme](https://github.com/OneCDOnly/sherpa/blob/master/README.md).
-
-If you have suggestions for content, please create an [issue on this repo](https://github.com/OneCDOnly/sherpa/issues).
+1) Install the **sherpa** QPKG, available [here](https://github.com/OneCDOnly/sherpa/releases/download/v221228/sherpa_221228.qpkg).
 
 
 ## Operation
@@ -25,3 +30,6 @@ If you have suggestions for content, please create an [issue on this repo](https
   * [Notes](Notes)
   * [Known issues](Known-issues)
   * [Problems?](Problems)
+
+If you have suggestions for content, please create an [issue on this repo](https://github.com/OneCDOnly/sherpa/issues).
+
