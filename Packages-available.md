@@ -4,12 +4,12 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>- Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform. Use <b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b> to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>- Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br>- Use <b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b> to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b><br>- A fully-featured cross-platform ​BitTorrent client. This is the remote client to connect to a <b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b>instance.<br><br>Install with: <code lang="bash">sherpa install deluge-web</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b><br>- A fully-featured cross-platform ​BitTorrent client. This is the remote client to connect to a <b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b> instance.<br><br>Install with: <code lang="bash">sherpa install deluge-web</code>
 </td></tr>
 
 <tr><td><p></td></tr>
