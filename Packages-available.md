@@ -9,7 +9,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b><br>- A fully-featured cross-platform ​BitTorrent client. This is the remote client to connect to a <b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b> instance.<br><br>Install with: <code lang="bash">sherpa install deluge-web</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b><br>- A full-featured cross-platform ​BitTorrent client. This is the remote client to connect to a <b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b> instance.<br><br>Install with: <code lang="bash">sherpa install deluge-web</code>
 </td></tr>
 
 <tr><td><p></td></tr>
