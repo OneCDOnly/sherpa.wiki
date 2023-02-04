@@ -1,11 +1,12 @@
 <table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td>ClamAV is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
-</td></tr></table>
+</td></tr>
 
-<table border="0"><tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td>Deluge is a fully-featured cross-platform ​BitTorrent client.
-</td></tr></table>
+<tr><td><p></td></tr>
 
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td>Deluge is a fully-featured cross-platform ​BitTorrent client.
+</td></tr>
 
-<table border="0">
+<tr><td><p></td></tr>
 
 <tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td>Disk Usage/Free Utility - a better 'df' alternative.
 </td></tr>
