@@ -41,32 +41,49 @@
 <tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.gif></td><td>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.
 </td></tr>
 
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td>NZBGet is a binary downloader, which downloads files from Usenet based on information given in nzb-files.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td>Provides NZB and Torrent postprocessing To CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.gif></td><td>par2cmdline is a program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td>Run custom shell-scripts after QTS NAS QPKG re-integration.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/SABnzbd.gif></td><td>SABnzbd is a program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.gif></td><td>SickGear provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.gif></td><td>A fast, easy and free Bittorrent client
+for macOS, Windows and Linux.
+</td></tr>
 </table>
-
-
-[![NZBGet](images/NZBGet.gif)](https://nzbget.net) 
-NBGet - lite Usenet article downloader
-
-[![nzbToMedia](images/nzbToMedia.gif)](https://github.com/clinton-hall/nzbToMedia) 
-nzbToMedia - post processing management
-
-[![Par2](images/Par2.gif)](https://github.com/Parchive/par2cmdline) 
-Par2 - repair corrupt files
-
-[![RunLast](images/RunLast.gif)](https://github.com/OneCDOnly/RunLast) 
-RunLast - run userscripts after QTS has finished booting-up
-
-[![SABnzbd](images/SABnzbd.gif)](https://sabnzbd.org/wiki) 
-SABnzbd - full-featured Usenet article downloader
-
-[![sha3sum](images/sha3sum.gif)](https://github.com/maandree/sha3sum) 
-sha3sum 
-
-[![SickGear](images/OSickGear.gif)](https://github.com/SickGear/SickGear/wiki) 
-SickGear - the most stable SickBeard fork
-
-[![SortMyQPKGs](images/SortMyQPKGs.gif)](https://github.com/OneCDOnly/SortMyQPKGs) 
-SortMyQPKGs
-
-[![Transmission](images/OTransmission.gif)](https://transmissionbt.com)
-Transmission - Bittorent client
