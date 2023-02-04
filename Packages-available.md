@@ -2,19 +2,28 @@
 </td></tr>
 <tr><td><p></td></tr>
 <tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td>Deluge is a fully-featured cross-platform ​BitTorrent client.
-</td></tr></table>
+</td></tr>
+</td></tr>
+<tr><td><p></td></tr>
+<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td>duf - drive information utility.
+</td></tr>
 
 
-|                     | |
-| : |:--:
-[![duf](images/duf.gif)](https://github.com/muesli/duf)|duf - drive information utility|
-`backup`|all|
 
 
-|   |   |
-|---|---|
-|__Bold Key__| Value1 |
-| Normal Key | Value2 |
+
+
+
+
+
+
+
+
+
+
+
+
+</table>
 
 Example:
 
