@@ -1,4 +1,5 @@
-<table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+<table border="0">
+<tr><td valign="center"><a href=https://www.clamav.net><img src=images/ClamAV.gif width=120></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
 </td></tr>
 
 <tr><td><p></td></tr>
