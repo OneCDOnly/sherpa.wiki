@@ -1,20 +1,20 @@
 <table border="0">
-<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></a></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>Install with: <code lang="bash">sherpa install clamav</code>
+<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></a></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>- An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>Install with: <code lang="bash">sherpa install clamav</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform. Use Deluge Web to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>- Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform. Use Deluge Web to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b><br>A fully-featured cross-platform ​BitTorrent client. This is the remote client to connect to a Deluge server instance.<br><br>Install with: <code lang="bash">sherpa install deluge-web</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b><br>- A fully-featured cross-platform ​BitTorrent client. This is the remote client to connect to a Deluge server instance.<br><br>Install with: <code lang="bash">sherpa install deluge-web</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td><b><a href=https://github.com/muesli/duf>duf</a></b><br>Disk Usage/Free Utility - a better 'df' alternative.<br><br>Install with: <code lang="bash">sherpa install duf</code>
+<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td><b><a href=https://github.com/muesli/duf>duf</a></b><br>- Disk Usage/Free Utility - a better 'df' alternative.<br><br>Install with: <code lang="bash">sherpa install duf</code>
 </td></tr>
 
 <tr><td><p></td></tr>
