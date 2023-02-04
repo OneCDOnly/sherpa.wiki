@@ -8,6 +8,8 @@ A mini-package-manager for QNAP NAS.
 
 Package management via **sherpa** provides extra features like easy application backup and upgrading, and operations may be automated via cron.
 
+<b>[Click here for available packages](https://github.com/OneCDOnly/sherpa/wiki/Packages-available)</b>
+
 
 ## Installation
 

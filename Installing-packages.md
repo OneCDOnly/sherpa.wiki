@@ -4,3 +4,5 @@ Example:
 ```
 sherpa install SABnzbd Mylar3
 ```
+
+<b>[Click here for available packages](https://github.com/OneCDOnly/sherpa/wiki/Packages-available)</b>
