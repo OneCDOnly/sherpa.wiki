@@ -1,3 +1,8 @@
+<style>
+td, th {
+   border: none!important;
+}
+</style>
 <table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td>ClamAV is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
 </td></tr>
 <tr><td><p></td></tr>
