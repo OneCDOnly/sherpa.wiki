@@ -21,25 +21,28 @@
 <tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.gif></td><td>Headphones is an automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.
 </td></tr>
 
+<tr><td><p></td></tr>
 
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.gif></td><td>Hides the QTS App Center rotating banner.
+</td></tr>
 
+<tr><td><p></td></tr>
 
+<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td>LazyLibrarian is a program to follow authors and grab metadata for all your digital reading needs.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.gif></td><td>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.
+</td></tr>
 
 </table>
 
-
-
-[![HideThatBanner](images/HideThatBanner.gif)](https://github.com/OneCDOnly/HideThatBanner)
-HideThatBanner
-
-[![LazyLibrarian](images/LazyLibrarian.gif)](https://lazylibrarian.gitlab.io) 
-LazyLibrarian
-
-[![Medusa](images/OMedusa.gif)](https://github.com/pymedusa/Medusa)
-Medusa - another SickBeard fork
-
-[![Mylar3](images/Mylar3.gif)](https://github.com/mylar3/mylar3)
-Mylar - comic book manager
 
 [![NZBGet](images/NZBGet.gif)](https://nzbget.net) 
 NBGet - lite Usenet article downloader
