@@ -19,84 +19,81 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.gif></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware</a></b><br>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.) Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.<br><br>Install with: <code lang="bash">sherpa install entware</code>
+<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.gif></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware</a></b><br>- A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.) Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.<br><br>Install with: <code lang="bash">sherpa install entware</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.gif></td><td><b><a href=https://github.com/rembo10/headphones>Headphones</a></b><br>An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.<br><br>Install with: <code lang="bash">sherpa install headphones</code>
+<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.gif></td><td><b><a href=https://github.com/rembo10/headphones>Headphones</a></b><br>- An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.<br><br>Install with: <code lang="bash">sherpa install headphones</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.gif></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner</a></b><br>Hides the QTS App Center rotating banner.<br><br>Install with: <code lang="bash">sherpa install hidethatbanner</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.gif></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner</a></b><br>- Hides the QTS App Center rotating banner.<br><br>Install with: <code lang="bash">sherpa install hidethatbanner</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian</a></b><br>A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code>
+<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian</a></b><br>- A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa</a></b><br>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install medusa</code>
+<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa</a></b><br>- Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install medusa</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.gif></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3</a></b><br>
-The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.<br><br>Install with: <code lang="bash">sherpa install mylar</code>
+<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.gif></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3</a></b><br>- The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.<br><br>Install with: <code lang="bash">sherpa install mylar</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td><b><a href=https://nzbget.net>NZBGet</a></b><br>
-A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>Install with: <code lang="bash">sherpa install nzbget</code>
+<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td><b><a href=https://nzbget.net>NZBGet</a></b><br>- A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>Install with: <code lang="bash">sherpa install nzbget</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra 2</a></b><br>
-A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.<br><br>Install with: <code lang="bash">sherpa install nzbhydra</code>
+<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra 2</a></b><br>- A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.<br><br>Install with: <code lang="bash">sherpa install nzbhydra</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia</a></b><br>Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
+<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia</a></b><br>- Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.gif></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2</a></b><br>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.<br><br>Install with: <code lang="bash">sherpa install par2</code>
+<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.gif></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2</a></b><br>- A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.<br><br>Install with: <code lang="bash">sherpa install par2</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast</a></b><br>Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br>Install with: <code lang="bash">sherpa install runlast</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast</a></b><br>- Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br>Install with: <code lang="bash">sherpa install runlast</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/SABnzbd.gif></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3</a></b><br>A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.<br><br>Install with: <code lang="bash">sherpa install sabnzbd</code>
+<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/SABnzbd.gif></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3</a></b><br>- A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.<br><br>Install with: <code lang="bash">sherpa install sabnzbd</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum</a></b><br>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><br>Install with: <code lang="bash">sherpa install sha3</code>
+<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum</a></b><br>- Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><br>Install with: <code lang="bash">sherpa install sha3</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.gif></td><td><b><a href=https://github.com/SickGear/SickGear/wiki>OSickGear</a></b><br>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.<br><br>Install with: <code lang="bash">sherpa install sickgear</code>
+<tr valign="center"><td><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.gif></td><td><b><a href=https://github.com/SickGear/SickGear/wiki>OSickGear</a></b><br>- Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.<br><br>Install with: <code lang="bash">sherpa install sickgear</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs</a></b><br>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs</a></b><br>- An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.gif></td><td><b><a href=https://transmissionbt.com>OTransmission</a></b><br>A fast, easy and free Bittorrent client for macOS, Windows and Linux.<br><br>Install with: <code lang="bash">sherpa install transmission</code>
+<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.gif></td><td><b><a href=https://transmissionbt.com>OTransmission</a></b><br>- A fast, easy and free Bittorrent client for macOS, Windows and Linux.<br><br>Install with: <code lang="bash">sherpa install transmission</code>
 </td></tr>
 </table>
