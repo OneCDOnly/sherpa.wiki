@@ -1,10 +1,10 @@
 <table border="0">
-<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.<p><p>Install with: <code lang="bash">sherpa install clamav</code>
+<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.<br><br>Install with: <code lang="bash">sherpa install clamav</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>A headless BitTorrent download server suitable for NAS. Use Deluge Web to connect to this server.<br><br>Install with: <pre><code lang="bash">sherpa install deluge-server</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>A headless BitTorrent download server suitable for NAS. Use Deluge Web to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
 </td></tr>
 
 <tr><td><p></td></tr>
