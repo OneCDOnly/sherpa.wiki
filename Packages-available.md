@@ -1,5 +1,5 @@
 <table border="0">
-<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.<br><br>Install with: <code lang="bash">sherpa install clamav</code>
+<tr valign="center"><td><a href=https://www.clamav.net target="_blank"><img src=images/ClamAV.gif width=80></td><td><b><a href=https://www.clamav.net target="_blank">ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.<br><br>Install with: <code lang="bash">sherpa install clamav</code>
 </td></tr>
 
 <tr><td><p></td></tr>
