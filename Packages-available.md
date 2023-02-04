@@ -43,7 +43,14 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td>NZBGet is a binary downloader, which downloads files from Usenet based on information given in nzb-files.
+<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td><b>NZBGet</b><br>
+A binary downloader, which downloads files from Usenet based on information given in nzb-files.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b>NZBHydra2</b><br>
+A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.
 </td></tr>
 
 <tr><td><p></td></tr>
