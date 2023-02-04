@@ -1,96 +1,97 @@
-<table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td>ClamAV is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+<table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td>Deluge is a fully-featured cross-platform ​BitTorrent client.
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge</a></b><br>A fully-featured cross-platform ​BitTorrent client.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td>Disk Usage/Free Utility - a better 'df' alternative.
+<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td><b><a href=https://github.com/muesli/duf>duf</a></b><br>Disk Usage/Free Utility - a better 'df' alternative.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.gif></td><td>Entware is a software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.
+<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.gif></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware</a></b><br>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.gif></td><td>Headphones is an automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.
+<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.gif></td><td><b><a href=https://github.com/rembo10/headphones>Headphones</a></b><br>An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.gif></td><td>Hides the QTS App Center rotating banner.
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.gif></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner</a></b><br>Hides the QTS App Center rotating banner.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td>LazyLibrarian is a program to follow authors and grab metadata for all your digital reading needs.
+<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian</a></b><br>A program to follow authors and grab metadata for all your digital reading needs.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.
+<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa</a></b><br>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.gif></td><td>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.
+<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.gif></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3</a></b><br>
+The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td><b>NZBGet</b><br>
+<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td><b><a href=https://nzbget.net>NZBGet</a></b><br>
 A binary downloader, which downloads files from Usenet based on information given in nzb-files.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2</a></b><br>
+<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra 2</a></b><br>
 A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td>Provides NZB and Torrent postprocessing To CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.
+<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia</a></b><br>Provides NZB and Torrent postprocessing To CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.gif></td><td>par2cmdline is a program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.
+<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.gif></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2</a></b><br>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td>Run custom shell-scripts after QTS NAS QPKG re-integration.
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast</a></b><br>Run custom shell-scripts after QTS NAS QPKG re-integration.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/SABnzbd.gif></td><td>SABnzbd is a program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.
+<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/SABnzbd.gif></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3</a></b><br>A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.
+<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum</a></b><br>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.gif></td><td>SickGear provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.
+<tr valign="center"><td><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.gif></td><td><b><a href=https://github.com/SickGear/SickGear/wiki>OSickGear</a></b><br>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs</a></b><br>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.gif></td><td>A fast, easy and free Bittorrent client
+<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.gif></td><td><b><a href=https://transmissionbt.com>OTransmission</a></b><br>A fast, easy and free Bittorrent client
 for macOS, Windows and Linux.
 </td></tr>
 </table>
