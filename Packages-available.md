@@ -1,16 +1,22 @@
-<style>
-td, th {
-   border: none!important;
-}
-</style>
 <table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td>ClamAV is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
 </td></tr>
 <tr><td><p></td></tr>
 <tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td>Deluge is a fully-featured cross-platform ​BitTorrent client.
 </td></tr></table>
 
-[![duf](images/duf.gif)](https://github.com/muesli/duf)
-duf - drive information utility
+
+|                     | |
+| : |:--:
+[![duf](images/duf.gif)](https://github.com/muesli/duf)|duf - drive information utility|
+`backup`|all|
+
+
+|   |   |
+|---|---|
+|__Bold Key__| Value1 |
+| Normal Key | Value2 |
+
+Example:
 
 [![Entware](images/Entware.gif)](https://github.com/Entware/Entware/wiki)
 Entware package manager
