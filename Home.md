@@ -24,7 +24,7 @@ Package management via **sherpa** provides extra features like easy application 
 
 ## Popular content
 
-  * [Multiple-actions explained](Multiple-actions-explained)
+  * [Multiple-actions](Multiple-actions)
   * [FAQ](FAQ)
   * [For previous users](For-previous-users)
   * [Actions](Actions)
