@@ -1,10 +1,15 @@
 <table border="0">
-<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.<br>Install with: `sherpa install clamav`
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge</a></b><br>A fully-featured cross-platform ​BitTorrent client.
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>A headless BitTorrent download server suitable for NAS. Use Deluge Web to connect to this server.
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b><br>A fully-featured cross-platform ​BitTorrent client. This is the remote client to connect to a Deluge server instance.
 </td></tr>
 
 <tr><td><p></td></tr>
