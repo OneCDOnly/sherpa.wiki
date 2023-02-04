@@ -1,10 +1,8 @@
-## Packages available
-
-[![ClamAV](images/ClamAV.gif)](https://www.clamav.net)
-ClamAV
-
-[![Deluge](images/Deluge-web.gif)](https://dev.deluge-torrent.org)
-Deluge - bittorent server and client
+<table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td>ClamAV is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+</td></tr>
+<tr><td><p></td></tr>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td>Deluge is a fully-featured cross-platform ​BitTorrent client.
+</td></tr></table>
 
 [![duf](images/duf.gif)](https://github.com/muesli/duf)
 duf - drive information utility
