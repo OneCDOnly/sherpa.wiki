@@ -1,10 +1,10 @@
 <table border="0">
-<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></a></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.<br><br>Install with: <code lang="bash">sherpa install clamav</code>
+<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif width=80></a></td><td><b><a href=https://www.clamav.net>ClamAV</a></b><br>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>Install with: <code lang="bash">sherpa install clamav</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>A headless BitTorrent download server suitable for NAS. Use Deluge Web to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform. Use Deluge Web to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -34,7 +34,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian</a></b><br>A program to follow authors and grab metadata for all your digital reading needs.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code>
+<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian</a></b><br>A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -62,7 +62,7 @@ A meta search for newznab indexers and torznab trackers. It provides easy access
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia</a></b><br>Provides NZB and Torrent postprocessing To CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
+<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia</a></b><br>Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
 </td></tr>
 
 <tr><td><p></td></tr>
