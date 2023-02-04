@@ -1,23 +1,25 @@
 <table border="0"><tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.gif></td><td>ClamAV is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
 </td></tr>
+
 <tr><td><p></td></tr>
+
 <tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.gif></td><td>Deluge is a fully-featured cross-platform ​BitTorrent client.
 </td></tr>
-</td></tr>
+
 <tr><td><p></td></tr>
-<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td>duf - drive information utility.
+
+<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td>Disk Usage/Free Utility - a better 'df' alternative.
 </td></tr>
 
+<tr><td><p></td></tr>
 
+<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.gif></td><td>Entware is a software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.
+</td></tr>
 
+<tr><td><p></td></tr>
 
-
-
-
-
-
-
-
+<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.gif></td><td>Headphones is an automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.
+</td></tr>
 
 
 
@@ -25,13 +27,7 @@
 
 </table>
 
-Example:
 
-[![Entware](images/Entware.gif)](https://github.com/Entware/Entware/wiki)
-Entware package manager
-
-[![Headphones](images/Headphones.gif)](https://github.com/rembo10/headphones)
-Headphones - music manager
 
 [![HideThatBanner](images/HideThatBanner.gif)](https://github.com/OneCDOnly/HideThatBanner)
 HideThatBanner
