@@ -39,7 +39,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa</a></b><br>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
+<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa</a></b><br>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install medusa</code>
 </td></tr>
 
 <tr><td><p></td></tr>
