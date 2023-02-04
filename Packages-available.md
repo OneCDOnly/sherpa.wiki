@@ -49,7 +49,7 @@ A binary downloader, which downloads files from Usenet based on information give
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b>NZBHydra2</b><br>
+<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2</a></b><br>
 A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.
 </td></tr>
 
