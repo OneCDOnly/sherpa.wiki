@@ -19,7 +19,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.gif></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware</a></b><br>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>Install with: <code lang="bash">sherpa install entware</code>
+<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.gif></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware</a></b><br>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.) Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.<br><br>Install with: <code lang="bash">sherpa install entware</code>
 </td></tr>
 
 <tr><td><p></td></tr>
