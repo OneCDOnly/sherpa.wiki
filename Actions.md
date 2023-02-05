@@ -25,4 +25,4 @@ Each of the above actions can also be applied to all packages (without needing t
 
 Example: to `upgrade` all installed and upgradable packages:
 
-`upgrade all`
+`sherpa upgrade all`
