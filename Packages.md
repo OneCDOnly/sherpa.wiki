@@ -69,6 +69,11 @@
 
 <tr><td><p></td></tr>
 
+<tr valign="center"><td><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td><td><b><a href=https://github.com/qnap-dev/QDK>QDK</a></b><br>- QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages. It also gives a package maintainer almost total control on how the package is installed on the NAS. The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages. QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it. It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.<br><br>Install with: <code lang="bash">sherpa install qdk</code>
+</td></tr>
+
+<tr><td><p></td></tr>
+
 <tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast</a></b><br>- Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br>Install with: <code lang="bash">sherpa install runlast</code>
 </td></tr>
 
