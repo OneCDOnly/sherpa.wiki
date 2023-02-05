@@ -54,7 +54,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra 2</a></b><br>- A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.<br><br>Install with: <code lang="bash">sherpa install nzbhydra</code>
+<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.gif></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra 2</a></b><br>- A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.<br><b>- For arm64 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install nzbhydra</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -84,7 +84,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum</a></b><br>- Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><br>Install with: <code lang="bash">sherpa install sha3</code>
+<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum</a></b><br>- Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><b>- For x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code>
 </td></tr>
 
 <tr><td><p></td></tr>
