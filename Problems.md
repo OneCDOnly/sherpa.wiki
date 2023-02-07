@@ -1,6 +1,6 @@
 This will happen from time-to-time as the environment changes. If it's not shown above in '**Known issues**' then you may have found something new, so please add to [this thread](https://forum.qnap.com/viewtopic.php?f=320&t=132373) with the details of the problem you encountered. Diagnose where you can and provide a solution if you're able. The functions in this script are a community effort. ;)
 
-Sometimes the debug log will be required. This is always created. You can view this with:
+Sometimes, the debug log will be required. You can view this with:
 
 ```
 sherpa log

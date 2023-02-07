@@ -14,7 +14,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td><b><a href=https://github.com/muesli/duf>duf</a></b><br>- Disk Usage/Free Utility - a better 'df' alternative.<br><br>Install with: <code lang="bash">sherpa install duf</code>
+<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td><b><a href=https://github.com/muesli/duf>duf</a></b><br>- Disk Usage/Free Utility - a better 'df' alternative.<br><b>- For arm64, x41, x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install duf</code>
 </td></tr>
 
 <tr><td><p></td></tr>
