@@ -4,7 +4,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server</a></b><br>- Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br>- Use <b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b> to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
+<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.gif></td><td><b><a href=https://dev.deluge-torrent.org>Deluge Server (CLI)</a></b><br>- Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br>- Use <b><a href=https://dev.deluge-torrent.org>Deluge Web</a></b> to connect to this server.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -14,7 +14,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td><b><a href=https://github.com/muesli/duf>duf</a></b><br>- Disk Usage/Free Utility - a better 'df' alternative.<br><b>- For arm64, x41, x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install duf</code>
+<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.gif></td><td><b><a href=https://github.com/muesli/duf>duf (CLI)</a></b><br>- Disk Usage/Free Utility - a better 'df' alternative.<br><b>- For arm64, x41, x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install duf</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -30,6 +30,11 @@
 <tr><td><p></td></tr>
 
 <tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.gif></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner</a></b><br>- Hides the QTS App Center rotating banner.<br><br>Install with: <code lang="bash">sherpa install hidethatbanner</code>
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/smxi/inxi><img src=images/inxi.gif></td><td><b><a href=https://github.com/smxi/inxi>inxi (CLI)</a></b><br>- A nice system information utility from @smxi.<br><br>Install with: <code lang="bash">sherpa install inxi</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -59,7 +64,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia</a></b><br>- Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
+<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia (CLI)</a></b><br>- Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -74,7 +79,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast</a></b><br>- Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br>Install with: <code lang="bash">sherpa install runlast</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b><br>- Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br>Install with: <code lang="bash">sherpa install runlast</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -84,7 +89,12 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum</a></b><br>- Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><b>- For x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code>
+<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum (CLI)</a></b><br>- Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><b>- For x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code>
+</td></tr>
+
+<tr><td><p></td></tr>
+
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.gif></td><td><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><br>- A mini-package-manager to install various 3rd-party apps into QNAP NAS.<br><br>Install with: <code lang="bash">sherpa install self</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -94,7 +104,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs</a></b><br>- An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (CLI)</a></b><br>- An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
 </td></tr>
 
 <tr><td><p></td></tr>
