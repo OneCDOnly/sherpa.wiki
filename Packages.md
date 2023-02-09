@@ -104,7 +104,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (web)</a></b><br>- An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b><br>- An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
 </td></tr>
 
 <tr><td><p></td></tr>
