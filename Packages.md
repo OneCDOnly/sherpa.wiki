@@ -24,17 +24,17 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.gif></td><td><b><a href=https://github.com/rembo10/headphones>Headphones (web)</a></b><br>- An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.<br><br>Install with: <code lang="bash">sherpa install headphones</code>
+<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td><b><a href=https://github.com/rembo10/headphones>Headphones (web)</a></b><br>- An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.<br><br>Install with: <code lang="bash">sherpa install headphones</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.gif></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><br>- Hides the QTS App Center rotating banner.<br><br>Install with: <code lang="bash">sherpa install hidethatbanner</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><br>- Hides the QTS App Center rotating banner.<br><br>Install with: <code lang="bash">sherpa install hidethatbanner</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/smxi/inxi><img src=images/inxi.gif></td><td><b><a href=https://github.com/smxi/inxi>inxi (CLI)</a></b><br>- A nice system information utility from @smxi.<br><br>Install with: <code lang="bash">sherpa install inxi</code>
+<tr valign="center"><td><a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td><b><a href=https://github.com/smxi/inxi>inxi (CLI)</a></b><br>- A nice system information utility from @smxi.<br><br>Install with: <code lang="bash">sherpa install inxi</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -44,7 +44,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.gif></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa (web)</a></b><br>- Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install medusa</code>
+<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa (web)</a></b><br>- Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install medusa</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -69,7 +69,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.gif></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 (CLI)</a></b><br>- A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.<br><br>Install with: <code lang="bash">sherpa install par2</code>
+<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 (CLI)</a></b><br>- A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.<br><br>Install with: <code lang="bash">sherpa install par2</code>
 </td></tr>
 
 <tr><td><p></td></tr>
