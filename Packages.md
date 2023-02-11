@@ -114,6 +114,6 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.gif></td><td><b><a href=https://github.com/barbequesauce/Watcher3>OWatcher 3 (web)</a></b><br>- An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client. Watcher also has basic post-processing capabilities such as renaming and moving.<br><br>Install with: <code lang="bash">sherpa install watcher</code>
+<tr valign="center"><td><a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td><b><a href=https://github.com/barbequesauce/Watcher3>OWatcher 3 (web)</a></b><br>- An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client. Watcher also has basic post-processing capabilities such as renaming and moving.<br><br>Install with: <code lang="bash">sherpa install watcher</code>
 </td></tr>
 </table>
