@@ -79,7 +79,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.gif></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b><br>- Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br>Install with: <code lang="bash">sherpa install runlast</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b><br>- Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br>Install with: <code lang="bash">sherpa install runlast</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -104,12 +104,12 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.gif></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b><br>- An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b><br>- An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.gif></td><td><b><a href=https://transmissionbt.com>OTransmission (web)</a></b><br>- A fast, easy and free Bittorrent client for macOS, Windows and Linux.<br><br>Install with: <code lang="bash">sherpa install transmission</code>
+<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td><b><a href=https://transmissionbt.com>OTransmission (web)</a></b><br>- A fast, easy and free Bittorrent client for macOS, Windows and Linux.<br><br>Install with: <code lang="bash">sherpa install transmission</code>
 </td></tr>
 
 <tr><td><p></td></tr>
