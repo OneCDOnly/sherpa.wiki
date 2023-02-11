@@ -84,7 +84,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/SABnzbd.gif></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3 (web)</a></b><br>- A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.<br><br>Install with: <code lang="bash">sherpa install sabnzbd</code>
+<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/SABnzbd.png></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3 (web)</a></b><br>- A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.<br><br>Install with: <code lang="bash">sherpa install sabnzbd</code>
 </td></tr>
 
 <tr><td><p></td></tr>
