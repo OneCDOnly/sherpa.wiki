@@ -39,7 +39,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.gif></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><br>- A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code>
+<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><br>- A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -49,12 +49,12 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.gif></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><br>- The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.<br><br>Install with: <code lang="bash">sherpa install mylar</code>
+<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><br>- The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.<br><br>Install with: <code lang="bash">sherpa install mylar</code>
 </td></tr>
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.gif></td><td><b><a href=https://nzbget.net>NZBGet (web)</a></b><br>- A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>Install with: <code lang="bash">sherpa install nzbget</code>
+<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.png></td><td><b><a href=https://nzbget.net>NZBGet (web)</a></b><br>- A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>Install with: <code lang="bash">sherpa install nzbget</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -64,7 +64,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.gif></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia (CLI)</a></b><br>- Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
+<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia (CLI)</a></b><br>- Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code>
 </td></tr>
 
 <tr><td><p></td></tr>
@@ -89,7 +89,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.gif></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum (CLI)</a></b><br>- Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><b>- For x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code>
+<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum (CLI)</a></b><br>- Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><b>- For x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code>
 </td></tr>
 
 <tr><td><p></td></tr>
