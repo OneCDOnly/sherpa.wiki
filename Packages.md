@@ -94,7 +94,7 @@
 
 <tr><td><p></td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.gif></td><td><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><br>- A mini-package-manager to install various 3rd-party apps into QNAP NAS.<br><br>Install with: <code lang="bash">sherpa install self</code>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><br>- A mini-package-manager to install various 3rd-party apps into QNAP NAS.<br><br>Install with: <code lang="bash">sherpa install self</code>
 </td></tr>
 
 <tr><td><p></td></tr>
