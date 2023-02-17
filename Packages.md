@@ -26,7 +26,7 @@
 <tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><br><br>- A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa (web)</a></b><br>- Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install medusa</code><p>
+<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td><b><a href=https://github.com/pymedusa/Medusa>OMedusa (web)</a></b><br><br>- Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br>Install with: <code lang="bash">sherpa install medusa</code><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><br><br>- The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.<br><br>Install with: <code lang="bash">sherpa install mylar</code><p>
