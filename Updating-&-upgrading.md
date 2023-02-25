@@ -6,7 +6,13 @@ When packages are available for upgrade, you'll see a notification like this:
 ```
 sherpa upgrade medusa nzbget
 ```
-  * To upgrade all installed packages (and the packaged applications), use the `upgrade all` action. No-need to specify any packages with this one:
+
+  * To upgrade all upgradable packages, use the `upgrade` action followed by the `upgradable` package group. Example:
+```
+sherpa upgrade upgradable
+```
+
+  * To upgrade all installed packages (and the packaged applications), use the `upgrade` action with the `all` group. No-need to specify any packages with this one:
 ```
 sherpa upgrade all
 ```
