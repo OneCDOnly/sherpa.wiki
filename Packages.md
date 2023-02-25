@@ -56,7 +56,7 @@
 <tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd (web)</a></b><br><br>A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.<br><br>Install with: <code lang="bash">sherpa install sabnzbd</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum (CLI)</a></b><br><br>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><br><b>⭐ For x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code><p>
+<tr valign="center"><td><a href=https://github.com/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://github.com/maandree/sha3sum>sha3sum (CLI)</a></b><br><br>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><br><b>⭐ x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><br><br>A mini-package-manager to install various 3rd-party apps into QNAP NAS.<br><br>Install with: <code lang="bash">sherpa install self</code><p>
