@@ -5,6 +5,8 @@
 <img src=images/26.png> test 26 text<br>
 <img src=images/28.png> test 28 text<br>
 <img src=images/32.png> test 32 text<br>
+<img src=images/32base.png> test 32 text<br>
+<img src=images/32cropped.png> test 32 text<br>
 
 </td></tr>
 
