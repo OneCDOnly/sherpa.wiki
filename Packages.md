@@ -1,10 +1,6 @@
 <table border="0">
 
 <tr valign="center"><td>
-<a href=https://www.clamav.net><img src=images/ClamAV.png width="500px"></a>
-
-<a href=https://www.clamav.net><img src=images/ClamAV.png width="300px"></a>
-
 <a href=https://www.clamav.net><img src=images/ClamAV.png width="200px"></a>
 <a href=https://www.clamav.net><img src=images/ClamAV.png width="100px"></a>
 
