@@ -63,16 +63,29 @@
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install medusa</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><br><br>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install mylar</code><p>
+<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><p>
+<blockquote>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.png></td><td><b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b><br><br>A binary downloader, which downloads files from Usenet based on notermation given in nzb-files.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br>▶ Login username: <code>nzbget</code>, password: <code>tegbzn6789</code><br><br>Install with: <code lang="bash">sherpa install nzbget</code><p>
+<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.png></td><td><b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b><p>
+<blockquote>A binary downloader, which downloads files from Usenet based on notermation given in nzb-files.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/note.png></sub>Login username:<code>nzbget</code>, password: <code>tegbzn6789</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.6 (web)</a></b><br><br>A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.<br><br><b>⭐ arm64 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install nzbhydra</code><p>
+<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.6 (web)</a></b><p>
+<blockquote>A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS only<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbhydra</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.11 (CLI)</a></b><br><br>Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install nzbtomedia</code><p>
+<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.11 (CLI)</a></b><p>
+<blockquote>Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbtomedia</code><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b><br><br>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.<br><br><b>⭐ arm64, x19, x31, x41 & x86-64 NAS only.</b><br><b>⭐ This package will appear as "Par2cmdline" in your App Center.</b><br><br>Install with: <code lang="bash">sherpa install par2</code><p>
