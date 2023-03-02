@@ -32,19 +32,35 @@
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install entware</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td><b><a href=https://github.com/rembo10/headphones>Headphones 3 (web)</a></b><br><br>An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br><img src=images/code.png>Install with: <code lang="bash">sherpa install headphones</code><p>
+<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td><b><a href=https://github.com/rembo10/headphones>Headphones 3 (web)</a></b><p>
+<blockquote>An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install headphones</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><br><br>Hides the QTS App Center rotating banner.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install hidethatbanner</code><p>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><p>
+<blockquote>Hides the QTS App Center rotating banner.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td><b><a href=https://github.com/smxi/inxi>inxi 3.3.23 (CLI)</a></b><br><br>A nice system notermation utility from @smxi.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install inxi</code><p>
+<tr valign="center"><td><a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td><b><a href=https://github.com/smxi/inxi>inxi 3.3.23 (CLI)</a></b><p>
+<blockquote>A nice system information utility from @smxi.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install inxi</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><br><br>A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install lazylibrarian</code><p>
+<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><p>
+<blockquote>A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.11 (web)</a></b><br><br>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><b>⭐ This package will appear as "OMedusa" in your App Center.</b><br><br>Install with: <code lang="bash">sherpa install medusa</code><p>
+<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.11 (web)</a></b><p>
+<blockquote>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/note.png></sub>This package will appear as "OMedusa" in your App Center<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install medusa</code><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><br><br>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install mylar</code><p>
