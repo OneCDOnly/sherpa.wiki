@@ -21,7 +21,7 @@
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td>
 <td><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
-<blockquote>Deluge is a fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.<br><br>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
+<blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.<br><br>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login password: <code>deluge</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><p>
@@ -55,7 +55,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td>
 <td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><p>
-<blockquote>Hides the QTS App Center rotating banner.</blockquote>
+<blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><p>
 </td></tr>
@@ -79,7 +79,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td>
 <td><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.11 (web)</a></b><p>
-<blockquote>Automatic Video Library Manager for TV Shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
+<blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OMedusa" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install medusa</code><p>
@@ -88,7 +88,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td>
 <td><b><a href=https://github.com/mylar3/mylar3>Mylar3 0.7.0 (web)</a></b><p>
-<blockquote>Mylar is an automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
+<blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><p>
@@ -131,7 +131,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td>
 <td><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b><p>
-<blockquote>pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
+<blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><p>
@@ -166,7 +166,7 @@
 <tr valign="center"><td>
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td>
 <td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><p>
-<blockquote>SABnzbd is a multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
+<blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><p>
 </td></tr>
