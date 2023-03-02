@@ -110,13 +110,22 @@
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qbittorrent</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td><td><b><a href=https://github.com/qnap-dev/QDK>QDK 2.13.3 (CLI)</a></b><br><br>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages. It also gives a package maintainer almost total control on how the package is installed on the NAS. The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it. It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install qdk</code><p>
+<tr valign="center"><td><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td><td><b><a href=https://github.com/qnap-dev/QDK>QDK 2.13.3 (CLI)</a></b><p>
+<blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages. It also gives a package maintainer almost total control on how the package is installed on the NAS. The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it. It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install qdk</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b><br><br>Run custom shell-scripts after QTS NAS QPKG re-integration.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install runlast</code><p>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b><p>
+<blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install runlast</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><br><br>A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install sabnzbd</code><p>
+<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><p>
+<blockquote>A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b><br><br>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><br><b>⭐ x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code><p>
