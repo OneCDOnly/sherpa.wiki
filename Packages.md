@@ -4,7 +4,7 @@
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=400></a>
 </td>
 <td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
-<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
+<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/limitation.png></sub>Requires a minimum of 1.5GiB installed RAM<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install clamav</code><p>
@@ -71,7 +71,7 @@
 <tr valign="center"><td>
 <a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td>
 <td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><p>
-<blockquote>A program to follow authors and grab metadata for all your digital reading needs. It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
+<blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><p>
 </td></tr>
@@ -79,7 +79,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td>
 <td><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.11 (web)</a></b><p>
-<blockquote>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
+<blockquote>Automatic Video Library Manager for TV Shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OMedusa" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install medusa</code><p>
@@ -106,7 +106,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png></td>
 <td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.6 (web)</a></b><p>
-<blockquote>A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
+<blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures only<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbhydra</code><p>
 </td></tr>
@@ -150,7 +150,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td>
 <td><b><a href=https://github.com/qnap-dev/QDK>QDK 2.13.3 (CLI)</a></b><p>
-<blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages. It also gives a package maintainer almost total control on how the package is installed on the NAS. The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it. It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
+<blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages.<br><br>It also gives a package maintainer almost total control on how the package is installed on the NAS.<br><br>The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it.<br><br>It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qdk</code><p>
 </td></tr>
@@ -166,8 +166,7 @@
 <tr valign="center"><td>
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td>
 <td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><p>
-<blockquote>SABnzbd is a multi-platform binary newsgroup downloader.
-The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly. NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
+<blockquote>SABnzbd is a multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><p>
 </td></tr>
@@ -216,7 +215,7 @@ The program works in the background and simplifies the downloading verifying and
 <tr valign="center"><td>
 <a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td>
 <td><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b><p>
-<blockquote>An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
+<blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install watcher</code><p>
