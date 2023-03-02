@@ -12,8 +12,11 @@
 </td></tr>
 
 <tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b><br><br>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.) Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.<br><br><img src=images/tick.png>Compatible with all NAS models.<br>
+
 > **Note**
-> This package will appear as "Entware-std" in your App Center.<br><br>Install with: <code lang="bash">sherpa install entware</code>
+> This package will appear as "Entware-std" in your App Center.
+
+<br><br>Install with: <code lang="bash">sherpa install entware</code>
 <p>
 </td></tr>
 
