@@ -1,13 +1,13 @@
 <table border="0">
 <tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.png width="700"></a></td><td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
-<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
+<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<p>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/limitation.png></sub>Requires a minimum of 1.5GiB installed RAM<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install clamav</code><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
-<blockquote>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br><br>Use the <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> web client to connect to this server.</blockquote>
+<blockquote>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<p>Use the <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> web client to connect to this server.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><p>
 </td></tr>
@@ -26,7 +26,7 @@
 </td></tr>
 
 <tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b><p>
-<blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.) Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
+<blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<p>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "Entware-std" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install entware</code><p>
