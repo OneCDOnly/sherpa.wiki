@@ -4,9 +4,9 @@
 > An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>
 > This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 
-<img src=images/tick.png><sup>Compatible with all NAS architectures<sup><br>
-<img src=images/warning.png>Requires a minimum of 1.5GiB installed RAM<br>
-<img src=images/note.png>Install with: <code>sherpa install clamav</code><p>
+<img src=images/tick.png><sup>Compatible with all NAS architectures</sup><br>
+<img src=images/warning.png><sup>Requires a minimum of 1.5GiB installed RAM</sup><br>
+<img src=images/note.png><sup>Install with: <code>sherpa install clamav</code></sup><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><br><br>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br><br>Use the <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> web client to connect to this server.<br><br><img src=images/tick.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install deluge-server</code><p>
