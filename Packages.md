@@ -88,13 +88,27 @@
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbtomedia</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b><br><br>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.<br><br><b>⭐ arm64, x19, x31, x41 & x86-64 NAS only.</b><br><b>⭐ This package will appear as "Par2cmdline" in your App Center.</b><br><br>Install with: <code lang="bash">sherpa install par2</code><p>
+<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b><p>
+<blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center<br>
+<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS only<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install par2</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b><br><br>pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br>▶ Login username: <code>pyload</code>, password: <code>pyload</code><br><br>Install with: <code lang="bash">sherpa install pyload</code><p>
+<tr valign="center"><td><a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b><p>
+<blockquote>pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/note.png></sub>Login username:<code>pyload</code>, password: <code>pyload</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td><b><a href=https://www.qbittorrent.org/>qBittorrent 4.4.5 (web)</a></b><br><br>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><b>⭐ This package will appear as "OqBittorrent" in your App Center.</b><br>▶ Login username: <code>admin</code>, password: <code>adminadmin</code><br><br>Install with: <code lang="bash">sherpa install qbittorrent</code><p>
+<tr valign="center"><td><a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td><b><a href=https://www.qbittorrent.org/>qBittorrent 4.4.5 (web)</a></b><p>
+<blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/note.png></sub>This package will appear as "OqBittorrent" in your App Center<br>
+<sub><img src=images/note.png></sub>Login username:<code>admin</code>, password: <code>adminadmin</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install qbittorrent</code><p>
 </td></tr>
 
 <tr valign="center"><td><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td><td><b><a href=https://github.com/qnap-dev/QDK>QDK 2.13.3 (CLI)</a></b><br><br>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages. It also gives a package maintainer almost total control on how the package is installed on the NAS. The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it. It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install qdk</code><p>
