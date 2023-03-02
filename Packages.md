@@ -1,109 +1,126 @@
 <table border="0">
 
-<tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.png width=400></a></td><td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
+<tr valign="center"><td>
+<a href=https://www.clamav.net><img src=images/ClamAV.png width=400></a></td><td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/limitation.png></sub>Requires a minimum of 1.5GiB installed RAM<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install clamav</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
 <blockquote>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br><br>Use the <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> web client to connect to this server.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
 <blockquote>A full-featured cross-platform ​BitTorrent client. This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login password: <code>deluge</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/muesli/duf><img src=images/duf.png></td><td><b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/muesli/duf><img src=images/duf.png></td><td><b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b><p>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
-<sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS only<br>
+<sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS architectures only<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b><p>
 <blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "Entware-std" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install entware</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td><b><a href=https://github.com/rembo10/headphones>Headphones 3 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td><b><a href=https://github.com/rembo10/headphones>Headphones 3 (web)</a></b><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install headphones</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><p>
 <blockquote>Hides the QTS App Center rotating banner.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td><b><a href=https://github.com/smxi/inxi>inxi 3.3.23 (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td><b><a href=https://github.com/smxi/inxi>inxi 3.3.23 (CLI)</a></b><p>
 <blockquote>A nice system information utility from @smxi.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install inxi</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><p>
 <blockquote>A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.11 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.11 (web)</a></b><p>
 <blockquote>Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OMedusa" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install medusa</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><p>
 <blockquote>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://nzbget.net><img src=images/NZBGet.png></td><td><b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://nzbget.net><img src=images/NZBGet.png></td><td><b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b><p>
 <blockquote>A binary downloader, which downloads files from Usenet based on notermation given in nzb-files.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login username:<code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.6 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png></td><td><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.6 (web)</a></b><p>
 <blockquote>A meta search for newznab indexers and torznab trackers. It provides easy access to newznab indexers and many torznab trackers via Jackett. You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
-<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS only<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures only<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbhydra</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.11 (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td><td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.11 (CLI)</a></b><p>
 <blockquote>Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbtomedia</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b><p>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
-<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS only<br>
+<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS architectures only<br>
 <sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b><p>
 <blockquote>pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td><b><a href=https://www.qbittorrent.org/>qBittorrent 4.4.5 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td><b><a href=https://www.qbittorrent.org/>qBittorrent 4.4.5 (web)</a></b><p>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OqBittorrent" in your App Center<br>
@@ -111,57 +128,65 @@
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qbittorrent</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td><td><b><a href=https://github.com/qnap-dev/QDK>QDK 2.13.3 (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td><td><b><a href=https://github.com/qnap-dev/QDK>QDK 2.13.3 (CLI)</a></b><p>
 <blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages. It also gives a package maintainer almost total control on how the package is installed on the NAS. The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it. It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qdk</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b><p>
 <blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install runlast</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><p>
 <blockquote>A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b><p>
 <blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
-<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS only<br>
+<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures only<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sha3</code><p>
 </td></tr>
 
-
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><p>
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.27.9 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.27.9 (web)</a></b><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OSickGear" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sickgear</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b><p>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td><b><a href=https://transmissionbt.com>Transmission 3.00 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td><b><a href=https://transmissionbt.com>Transmission 3.00 (web)</a></b><p>
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OTransmission" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install transmission</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b><p>
+<tr valign="center"><td>
+<a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b><p>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client. Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center<br>
