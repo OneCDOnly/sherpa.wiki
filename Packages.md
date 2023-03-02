@@ -1,4 +1,5 @@
 <table border="0">
+
 <tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.png width=400></a></td><td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
@@ -128,8 +129,12 @@
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b><br><br>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.<br><br><b>⭐ x86 & x86-64 NAS only.</b><br><br>Install with: <code lang="bash">sherpa install sha3</code><p>
+<tr valign="center"><td><a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png></td><td><b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b><p>
+<blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
+<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS only<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install sha3</code><p>
 </td></tr>
+
 
 <tr valign="center"><td><a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><p>
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
@@ -143,12 +148,24 @@
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sickgear</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b><br><br>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><br>Install with: <code lang="bash">sherpa install sortmyqpkgs</code><p>
+<tr valign="center"><td><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b><p>
+<blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td><b><a href=https://transmissionbt.com>Transmission 3.00 (web)</a></b><br><br>A fast, easy and free Bittorrent client for macOS, Windows and Linux.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><b>⭐ This package will appear as "OTransmission" in your App Center.</b><br><br>Install with: <code lang="bash">sherpa install transmission</code><p>
+<tr valign="center"><td><a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td><b><a href=https://transmissionbt.com>Transmission 3.00 (web)</a></b><p>
+<blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/note.png></sub>This package will appear as "OTransmission" in your App Center<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install transmission</code><p>
 </td></tr>
 
-<tr valign="center"><td><a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b><br><br>An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client. Watcher also has basic post-processing capabilities such as renaming and moving.<br><br><img src=images/ok.png>Compatible with all NAS architectures.<br><b>⭐ This package will appear as "OWatcher 3" in your App Center.</b><br><br>Install with: <code lang="bash">sherpa install watcher</code><p>
+<tr valign="center"><td><a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b><p>
+<blockquote>An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client. Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
+<sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install watcher</code><p>
 </td></tr>
+
 </table>
