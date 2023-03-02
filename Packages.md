@@ -90,9 +90,8 @@
 
 <tr valign="center"><td><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b><p>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
-<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center<br>
 <sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS only<br>
+<sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2</code><p>
 </td></tr>
 
