@@ -1,8 +1,6 @@
 <table border="0">
 <tr valign="center"><td><a href=https://www.clamav.net><img src=images/ClamAV.png width="700"></a></td><td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><br><br>
-<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.</blockquote><br><br>
-> This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
-
+<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
 <img src=images/tick.png><sup>Compatible with all NAS architectures</sup><br>
 <img src=images/warning.png><sup>Requires a minimum of 1.5GiB installed RAM</sup><br>
 <img src=images/note.png><sup>Install with: <code>sherpa install clamav</code></sup>
