@@ -15,6 +15,7 @@
 <tr valign="center"><td><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><br>
 <blockquote>A full-featured cross-platform ​BitTorrent client. This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
 <img src=images/ok.png><sup>Compatible with all NAS architectures</sup><br>
+<img src=images/note.png><sup>Login password: <code>deluge</code></sup><br>
 <img src=images/code.png><sup>Install with: <code>sherpa install deluge-web</code></sup>
 </td></tr>
 
