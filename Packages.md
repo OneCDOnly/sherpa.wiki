@@ -1,10 +1,10 @@
 <table border="0">
 
 <tr valign="center"><td>
-<a href=https://www.clamav.net><img src=images/ClamAV.png width="200px"></a>
-<a href=https://www.clamav.net><img src=images/ClamAV.png width="100px"></a>
-<a href=https://www.clamav.net><img src=images/ClamAV.png width="100px"></a>
-<a href=https://www.clamav.net><img src=images/ClamAV.png width="100px"></a>
+<a href=https://www.clamav.net><img src=images/ClamAV.png width="200px"></a><br>
+<a href=https://www.clamav.net><img src=images/ClamAV.png width="100px"></a><br>
+<a href=https://www.clamav.net><img src=images/ClamAV.png width="100px"></a><br>
+<a href=https://www.clamav.net><img src=images/ClamAV.png width="100px"></a><br>
 
 
 </td><td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
