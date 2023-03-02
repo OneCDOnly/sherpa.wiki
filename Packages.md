@@ -4,7 +4,7 @@
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=400></a>
 </td>
 <td><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
-<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates. The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
+<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways. It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/limitation.png></sub>Requires a minimum of 1.5GiB installed RAM<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install clamav</code><p>
@@ -13,7 +13,7 @@
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td>
 <td><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
-<blockquote>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server. In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br><br>Use the <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> web client to connect to this server.</blockquote>
+<blockquote>Deluge has been designed to run as both a normal standalone desktop application and as a ​client-server.<br><br>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br><br>Use the <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> web client to connect to this server.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><p>
 </td></tr>
@@ -21,7 +21,7 @@
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td>
 <td><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
-<blockquote>A full-featured cross-platform ​BitTorrent client. This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
+<blockquote>Deluge is a fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.<br><br>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login password: <code>deluge</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><p>
@@ -38,7 +38,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td>
 <td><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b><p>
-<blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages. It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
+<blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "Entware-std" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install entware</code><p>
@@ -46,8 +46,8 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td>
-<td><b><a href=https://github.com/rembo10/headphones>Headphones 3 (web)</a></b><p>
-<blockquote>An automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
+<td><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b><p>
+<blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install headphones</code><p>
 </td></tr>
@@ -71,7 +71,7 @@
 <tr valign="center"><td>
 <a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td>
 <td><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><p>
-<blockquote>A SickBeard, CouchPotato, Headphones-like application for ebooks, audiobooks and magazines.</blockquote>
+<blockquote>A program to follow authors and grab metadata for all your digital reading needs. It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><p>
 </td></tr>
@@ -87,8 +87,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td>
-<td><b><a href=https://github.com/mylar3/mylar3>Mylar 3 (web)</a></b><p>
-<blockquote>The python3 version of the automated Comic Book downloader (cbr/cbz) for use with various download clients.</blockquote>
+<td><b><a href=https://github.com/mylar3/mylar3>Mylar3 0.7.0 (web)</a></b><p>
+<blockquote>Mylar is an automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
+</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><p>
 </td></tr>
@@ -96,7 +97,7 @@
 <tr valign="center"><td>
 <a href=https://nzbget.net><img src=images/NZBGet.png></td>
 <td><b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b><p>
-<blockquote>A binary downloader, which downloads files from Usenet based on notermation given in nzb-files.</blockquote>
+<blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login username:<code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><p>
@@ -113,7 +114,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td>
 <td><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.11 (CLI)</a></b><p>
-<blockquote>Provides NZB and Torrent postprocessing to CouchPotatoServer, SickBeard/SickRage, HeadPhones, Mylar and Gamez.</blockquote>
+<blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbtomedia</code><p>
 </td></tr>
@@ -130,7 +131,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td>
 <td><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b><p>
-<blockquote>pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
+<blockquote>pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>Login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><p>
@@ -165,7 +166,8 @@
 <tr valign="center"><td>
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td>
 <td><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><p>
-<blockquote>A program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.</blockquote>
+<blockquote>SABnzbd is a multi-platform binary newsgroup downloader.
+The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly. NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><p>
 </td></tr>
@@ -214,7 +216,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td>
 <td><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b><p>
-<blockquote>An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client. Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
+<blockquote>An automated movie NZB & Torrent searcher and snatcher. You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install watcher</code><p>
