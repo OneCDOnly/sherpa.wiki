@@ -11,20 +11,21 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td>
-<td><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
+<a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
+<b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
 <blockquote>Designed to run as both a normal standalone desktop application and as a ​client-server.<br><br>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br><br>Use the <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> web client to connect to this server.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><p>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td>
-<td><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
+<td>
+<b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.<br><br>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>HTTP port: <code>8112</code>, login password: <code>deluge</code><br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><p>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
