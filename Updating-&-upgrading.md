@@ -17,7 +17,9 @@ sherpa upgrade upgradable
 sherpa upgrade all
 ```
 
-If your Python and/or Perl installation and modules require upgrading, this will be done automatically next time you run a `check` operation:
+If your Python and/or Perl installation and modules require upgrading, this will occur automatically the next time you run a `check` operation:
 ```
 sherpa check
 ```
+
+  * Updating packaged application is easy - just restart them via their App Center icon. Clicking 'stop' then 'start' will force an application update.
