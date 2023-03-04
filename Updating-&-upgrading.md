@@ -22,4 +22,4 @@ If your Python and/or Perl installation and modules require upgrading, this will
 sherpa check
 ```
 
-  * Updating packaged application is easy - just restart them via their App Center icon. Clicking 'stop' then 'start' will force an application update.
+  * Updating a packaged application is easy - just restart it via its App Center icon. Clicking 'stop' then 'start' will force an application update.
