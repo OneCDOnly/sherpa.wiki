@@ -189,7 +189,7 @@
 <a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td>
 <b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b><p>
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
-<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br><br><br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br><br>
 </td></tr>
 
 <tr valign="center"><td>
