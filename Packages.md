@@ -31,7 +31,7 @@
 <a href=https://github.com/muesli/duf><img src=images/duf.png></td><td>
 <b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b><p>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
-<sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS architectures only<br>
+<sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS architectures-only<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><br><br>
 </td></tr>
 
@@ -111,7 +111,7 @@
 <a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png></td><td>
 <b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.7 (web)</a></b><p>
 <blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
-<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures only<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5070</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbhydra</code><br><br>
 </td></tr>
@@ -128,7 +128,7 @@
 <a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td>
 <b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b><p>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
-<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS architectures only<br>
+<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only<br>
 <sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2</code><br><br>
 </td></tr>
@@ -181,7 +181,7 @@
 <a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png></td><td>
 <b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b><p>
 <blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
-<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures only<br>
+<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures-only<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sha3</code><br><br>
 </td></tr>
 
