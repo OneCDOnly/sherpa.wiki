@@ -3,8 +3,9 @@
 <tr valign="center"><td>
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=300></a>
 </td><td>
-<p><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></h4><p>
-<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.<br><br>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.</blockquote>
+<p><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
+<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
+<sub><img src=images/note.png></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/limitation.png></sub>Requires a minimum of 1.5GiB installed RAM.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install clamav</code><br><br>
@@ -13,7 +14,8 @@
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
 <b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
-<blockquote>Designed to run as both a normal standalone desktop application and as a ​client-server.<br><br>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.<br><br>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.</blockquote>
+<blockquote>Designed to run as both a normal standalone desktop application and as a ​client-server.<br><br>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
+<sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><br><br>
 </td></tr>
@@ -21,7 +23,8 @@
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td>
 <b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
-<blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.<br><br>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.</blockquote>
+<blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
+<sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8112</code>, login password: <code>deluge</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><br><br>
