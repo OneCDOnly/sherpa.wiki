@@ -23,7 +23,7 @@
 <b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.<br><br>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge</a></b> server instance.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>8112</code>, login password: <code>deluge</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8112</code>, login password: <code>deluge</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><br><br>
 </td></tr>
 
@@ -49,7 +49,7 @@
 <b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>8181</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8181</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install headphones</code><br><br>
 </td></tr>
 
@@ -74,7 +74,7 @@
 <b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b><p>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>5299</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>5299</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
 </td></tr>
 
@@ -84,7 +84,7 @@
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OMedusa" in your App Center<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>7075</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>7075</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install medusa</code><br><br>
 </td></tr>
 
@@ -94,7 +94,7 @@
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>8490</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8490</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><br><br>
 </td></tr>
 
@@ -103,7 +103,7 @@
 <b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b><p>
 <blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>6789</code>, login username:<code>nzbget</code>, password: <code>tegbzn6789</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>6789</code>, login username:<code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><br><br>
 </td></tr>
 
@@ -112,7 +112,7 @@
 <b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.7 (web)</a></b><p>
 <blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures only<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>5070</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>5070</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbhydra</code><br><br>
 </td></tr>
 
@@ -138,7 +138,7 @@
 <b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b><p>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><br><br>
 </td></tr>
 
@@ -148,7 +148,7 @@
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OqBittorrent" in your App Center<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>9080</code>, login username:<code>admin</code>, password: <code>adminadmin</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>9080</code>, login username:<code>admin</code>, password: <code>adminadmin</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qbittorrent</code><br><br>
 </td></tr>
 
@@ -173,7 +173,7 @@
 <b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b><p>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>8900</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8900</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><br><br>
 </td></tr>
 
@@ -198,7 +198,7 @@
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OSickGear" in your App Center<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>7181</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>7181</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sickgear</code><br><br>
 </td></tr>
 
@@ -216,7 +216,7 @@
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OTransmission" in your App Center<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>9991</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>9991</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install transmission</code><br><br>
 </td></tr>
 
@@ -226,7 +226,7 @@
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center<br>
-<sub><img src=images/note.png></sub>HTTP port: <code>5070</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>5070</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install watcher</code><br><br>
 </td></tr>
 
