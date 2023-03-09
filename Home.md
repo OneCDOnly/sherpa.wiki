@@ -13,7 +13,7 @@ Package management via **sherpa** provides extra features like easy application 
 
 ## Installation
 
-1) [Click here to download the **sherpa** QPKG](https://github.com/OneCDOnly/sherpa/releases/download/v221228/sherpa_221228.qpkg).
+1) [Click here to download the **sherpa** QPKG](https://github.com/OneCDOnly/sherpa/releases/download/v230227/sherpa_230227.qpkg).
 
 2) Install the QPKG manually through your QTS App Center UI.
 
