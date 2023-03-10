@@ -2,7 +2,9 @@ Actions may be specified in any order and any number of times, but the order the
 
 |action|package class|processing order
 | :-- |:--:|:--:
-`reassign`|all|first
+`rebuild`|all|first
+`reassign`|all|
+`download`|all|
 `backup`|all|
 `stop`|dependents|
 `stop`|standalones|
@@ -20,22 +22,5 @@ Actions may be specified in any order and any number of times, but the order the
 `restore`|dependents|
 `clean`|dependents|
 `start`|dependents|
-`restart`|dependents|last
-
-Example:
-
-```
-sherpa uninstall sab start sab restore sab backup sab
-```
-Translates to:
-
-`SABnzbd` will be backed-up, then uninstalled, then fail to restore and fail to start, because it's no-longer installed.
-
-Example:
-
-```
-sherpa restart sab restore sab reinstall sab
-```
-Translates to:
-
-`SABnzbd` will be reinstalled, its previously saved configuration restored (if one existed), and the restart will be ignored (as SABnzbd was already restarted during both the reinstall and the restore actions).
+`restart`|dependents|
+`"sign"`|all|last
