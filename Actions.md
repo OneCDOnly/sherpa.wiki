@@ -1,3 +1,5 @@
+`rebuild`
+
 `reassign`
 
 `backup`
@@ -19,6 +21,8 @@
 `start`
 
 `restart`
+
+`sign`
 
 ---
 Each of the above actions can also be applied to all packages (without needing to specify the package names) by adding ` all` to the end of the action.

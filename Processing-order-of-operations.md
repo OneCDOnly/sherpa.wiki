@@ -4,7 +4,6 @@ Actions may be specified in any order and any number of times, but the order the
 | :-- |:--:|:--:
 `rebuild`|all|first
 `reassign`|all|
-`download`|all|
 `backup`|all|
 `stop`|dependents|
 `stop`|standalones|
