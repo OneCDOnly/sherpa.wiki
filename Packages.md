@@ -197,7 +197,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
-<b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.27.10 (web)</a></b><p>
+<b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.27.12 (web)</a></b><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OSickGear" in your App Center.<br>
