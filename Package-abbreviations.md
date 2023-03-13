@@ -1,4 +1,4 @@
-These abbreviations are recognised by **sherpa** and may be used in-place of each package name:
+These abbreviations are recognised by **sherpa** and may be used in-place of each [package name](Packages):
 | package name | acceptable abbreviations |
 | ---: | :--- |
 | ClamAV | `av` `clam` `clamscan` `freshclam` `clamav` |

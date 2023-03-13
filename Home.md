@@ -9,7 +9,7 @@ A mini-package-manager for QNAP NAS. It's [FOSS](https://en.wikipedia.org/wiki/F
 
 Package management via **sherpa** provides extra features like easy application backup and upgrading, service and daemon management, self-checking and repair, and operations may be automated via cron.
 
-<b>[Click here for available packages](https://github.com/OneCDOnly/sherpa/wiki/Packages)</b>
+<b>[Click here for available packages](Packages)</b>
 
 The aim of this project is to support **all** QNAP NAS models and **all** QTS & QuTS hero versions. Please advise if you encounter any errors when running it on your NAS.
 
