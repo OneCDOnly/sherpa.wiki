@@ -5,18 +5,13 @@
 
 ## Description
 
-A mini-package-manager for QNAP NAS. It's [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) and is written entirely in BASH.
+A mini-package-manager for [QNAP NAS](https://www.qnap.com). It's [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), and written entirely in [BASH](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).
 
-Package management via **sherpa** provides extra features like easy application backup and upgrading, service and daemon management, self-checking and repair, and operations may be automated via cron.
+Package management via **sherpa** provides extra features like easy application installation, backup, upgrading, service and daemon management, self-checking and repair, and all operations may be automated via cron.
 
 <b>[Click here for available packages](Packages)</b>
 
-The aim of this project is to support **all** QNAP NAS models and **all** QTS & QuTS hero versions. Please advise if you encounter any errors when running it on your NAS.
-
-
-## Requirements
-
-- Any model QNAP NAS running QTS 4.0 or-later.
+The aim of this project is to support **all** QNAP NAS models and **all** QTS & QuTS hero versions from v4.0-onward. Please advise if you encounter any errors when running it on your NAS.
 
 
 ## Installation
@@ -38,23 +33,12 @@ $ sudo sherpa
 
 ... and follow the help from there.
 
-If `sudo` is unavailable in your version of QTS, SSH into your NAS as the 'admin' user instead, and run:
+If `sudo` is unavailable in your version of QTS, [SSH](https://www.qnap.com/en/how-to/faq/article/how-do-i-access-my-qnap-nas-using-ssh) into your NAS as the 'admin' user instead, and run:
 ```
 # sherpa
 ```
 
 
-## Popular content
+If you have suggestions, advice, comments or concerns, please either create a new [issue](https://github.com/OneCDOnly/sherpa/issues), or you are most welcome to start a new [discussion](https://github.com/OneCDOnly/sherpa/discussions) topic.
 
-  * [Installing packages](Installing-packages)
-  * [Updating & upgrading](Updating-&-upgrading)
-  * [Multiple-actions](Multiple-actions)
-  * [For previous users](For-previous-users)
-  * [Actions](Actions)
-  * [Package abbreviations](Package-abbreviations)
-  * [Notes](Notes)
-  * [Known issues](Known-issues)
-  * [Problems?](Problems)
-
-If you have suggestions for content, please create an [issue in this repository](https://github.com/OneCDOnly/sherpa/issues).
-
+This project is a community effort, and has been built with the combined efforts of many community members on the [QNAP](https://forum.qnap.com/viewtopic.php?f=320&t=132373) community forum. Thank you to everyone who has contributed.

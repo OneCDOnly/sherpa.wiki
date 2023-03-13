@@ -18,11 +18,9 @@ sherpa backup sab
 ```
 ... or use the QPKG service script:
 ```
-/etc/init.d/sabnzbd3.sh backup
+/etc/init.d/sabnzbd.sh backup
 ```
 Example: to restore SABnzbd:
 ```
-/etc/init.d/sabnzbd3.sh restore
+/etc/init.d/sabnzbd.sh restore
 ```
-
-* The information contained therein was constructed from the efforts of many community members on both the [QNAP](https://forum.qnap.com/viewtopic.php?f=320&t=132373) and [SABnzbd](https://forums.sabnzbd.org/) community forums. Thank you to everyone who has contributed.
