@@ -16,11 +16,11 @@ An attempt to define the types of sherpa service-script required to support pack
 
     Application is pre-installed via Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br><br>Example: Deluge-server, Deluge-web, NZBGet, qBittorrent, Transmission
 
-- type 4
+- <h1>type 4</h1>
 
     Application is pre-installed via Entware. Called as-required. No TCP ports. Backup unsupported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br><br>Example: ClamAV
 
-- type 5
+- <h6>type 5</h6>
 
     Application is installed from an online repository. Has TCP ports that can be queried. Backup supported.<br><br>Example: NZBHydra2
 
