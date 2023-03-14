@@ -14,7 +14,7 @@ An attempt to define the types of sherpa service-script required to support pack
 
 - type 3
 
-    Application is pre-installed via Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br>Example: Deluge-server, Deluge-web, NZBGet, qBittorrent, Transmission
+    Application is pre-installed via Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br><br>Example: Deluge-server, Deluge-web, NZBGet, qBittorrent, Transmission
 
 - type 4
 
