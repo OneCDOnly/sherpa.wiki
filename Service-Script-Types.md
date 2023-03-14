@@ -18,12 +18,12 @@ An attempt to define the types of sherpa service-script required to support pack
 
 - <h2>type 4</h2>
 
-    Application is pre-installed via Entware. Called as-required. No TCP ports. Backup unsupported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br><br>Example: ClamAV
+    Application is pre-installed via Entware. Called as-required. No TCP ports. Backup unsupported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br><br><b>Example:</b> ClamAV
 
 - <h2>type 5</h2>
 
-    Application is installed from an online repository. Has TCP ports that can be queried. Backup supported.<br><br>Example: NZBHydra2
+    Application is installed from an online repository. Has TCP ports that can be queried. Backup supported.<br><br><b>Example:</b> NZBHydra2
 
 - <h2>type 6</h2>
 
-    Application is installed from PyPI. Has a daemon that much be launched with a language interpreter. Has TCP ports that can be queried. Backup supported.<br><br>Example: pyLoad
+    Application is installed from PyPI. Has a daemon that much be launched with a language interpreter. Has TCP ports that can be queried. Backup supported.<br><br><b>Example:</b> pyLoad
