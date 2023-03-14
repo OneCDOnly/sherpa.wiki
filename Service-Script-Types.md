@@ -1,6 +1,6 @@
 An attempt to define the types of sherpa service-script required to support packaged applications:
 
-- [b]type 0 (or unspecified)[/b]
+- <b>type 0 (or unspecified)</b>
 
     Application is bundled within QPKG. Called as-required. No TCP ports. Is usually made available to QTS via syminks.<br><br>Example: inxi, sha3sum, SortMyQPKGs, Par2, Entware
 
