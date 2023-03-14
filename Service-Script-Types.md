@@ -4,25 +4,19 @@ An attempt to define the types of sherpa service-script required to support pack
     <blockquote>Application is bundled within QPKG. Called as-required. No TCP ports. Is usually made available to QTS via syminks.</blockquote><b>Examples:</b> inxi, sha3sum, SortMyQPKGs, Par2, Entware
 
 - <h2>type 1</h2>
-
-    Application is pulled/updated from an online repository before every start. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.<br><br><b>Examples:</b> HeadPhones, LazyLibrarian, Mylar3, Medusa, SickGear, Watcher3, SABnzbd
+    <blockquote>Application is pulled/updated from an online repository before every start. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Examples:</b> HeadPhones, LazyLibrarian, Mylar3, Medusa, SickGear, Watcher3, SABnzbd
 
 - <h2>type 2</h2>
-
-    Application is pulled/updated from an online repository before every start. Called as-required. No TCP ports. Offers online scripts to be run locally via an interpreter. Backup supported.<br><br><b>Example:</b> nzbToMedia
+    <blockquote>Application is pulled/updated from an online repository before every start. Called as-required. No TCP ports. Offers online scripts to be run locally via an interpreter. Backup supported.</blockquote><b>Example:</b> nzbToMedia
 
 - <h2>type 3</h2>
-
-    Application is pre-installed via Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br><br><b>Examples:</b> Deluge-server, Deluge-web, NZBGet, qBittorrent, Transmission
+    <blockquote>Application is pre-installed via Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.</blockquote><b>Examples:</b> Deluge-server, Deluge-web, NZBGet, qBittorrent, Transmission
 
 - <h2>type 4</h2>
-
-    Application is pre-installed via Entware. Called as-required. No TCP ports. Backup unsupported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.<br><br><b>Example:</b> ClamAV
+    <blockquote>Application is pre-installed via Entware. Called as-required. No TCP ports. Backup unsupported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.</blockquote><b>Example:</b> ClamAV
 
 - <h2>type 5</h2>
-
-    Application is installed from an online repository. Has a daemon. Has TCP ports that can be queried. Backup supported.<br><br><b>Example:</b> NZBHydra2
+    <blockquote>Application is installed from an online repository. Has a daemon. Has TCP ports that can be queried. Backup supported.</blockquote><b>Example:</b> NZBHydra2
 
 - <h2>type 6</h2>
-
-    Application is installed from PyPI. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.<br><br><b>Example:</b> pyLoad
+    <blockquote>Application is installed from PyPI. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Example:</b> pyLoad
