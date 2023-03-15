@@ -5,7 +5,7 @@
 
 ## Description
 
-A mini-package-manager for [QNAP NAS](https://www.qnap.com). It's [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), and written entirely in [BASH](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).
+A mini-package-manager for [QNAP NAS](https://www.qnap.com). It's [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), and written entirely in [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).
 
 Package management via **sherpa** provides extra features like easy application installation, backup, upgrading, service and daemon management, self-checking and repair, and all operations may be automated via cron.
 
