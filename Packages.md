@@ -3,7 +3,7 @@
 <tr valign="center"><td>
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=300></a>
 </td><td>
-<p><h3><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b></h3><p>
+<h2><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b></h2><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -22,7 +22,7 @@
 
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td>
-<p><h4><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b></h4><p>
+<h4><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b></h4><p>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
 <sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -32,7 +32,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/muesli/duf><img src=images/duf.png></td><td>
-<b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b><p>
+<h3><b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b></h3><p>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><br><br>
