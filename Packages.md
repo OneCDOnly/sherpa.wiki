@@ -13,7 +13,7 @@
 
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
-<h3><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b></h3><p>
+<sup><h3><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b></h3></sup><p>
 <blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
 <sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
