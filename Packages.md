@@ -13,7 +13,7 @@
 
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
-<b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b><p>
+<p><h3><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b></h3><p>
 <blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
 <sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -22,7 +22,7 @@
 
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td>
-<b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b><p>
+<p><h4><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b></h4><p>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
 <sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
