@@ -40,7 +40,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td>
-<b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b><p>
+<h3><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b></h3><p>
 <blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Entware-std" in your App Center.<br>
@@ -49,7 +49,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
-<b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b><p>
+<h3><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b></h3><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8181</code><br>
@@ -58,7 +58,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td>
-<b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b><p>
+<h3><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b></h3><p>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><br><br>
@@ -66,7 +66,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
-<b><a href=https://github.com/smxi/inxi>inxi 3.3.25 (CLI)</a></b><p>
+<h3><b><a href=https://github.com/smxi/inxi>inxi 3.3.25 (CLI)</a></b></h3><p>
 <blockquote>A nice system information utility from @smxi.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install inxi</code><br><br>
