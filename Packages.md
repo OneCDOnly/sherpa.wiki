@@ -3,7 +3,7 @@
 <tr valign="center"><td>
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=300></a>
 </td><td>
-<p><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b><p>
+<p><h2><b><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></b></h2><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
