@@ -3,7 +3,7 @@
 <tr valign="center"><td>
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=300></a>
 </td><td>
-<h3><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></h3><p>
+<h1><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></h1><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -13,7 +13,7 @@
 
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
-<h3><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b></h3><p>
+<h2><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b></h2><p>
 <blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
 <sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -32,7 +32,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/muesli/duf><img src=images/duf.png></td><td>
-<h3><b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b></h3><p>
+<h4><b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b></h4><p>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><br><br>
@@ -40,7 +40,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td>
-<h3><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b></h3><p>
+<h5><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b></h5><p>
 <blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Entware-std" in your App Center.<br>
@@ -49,7 +49,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
-<h3><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b></h3><p>
+<h6><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b></h6><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8181</code><br>
