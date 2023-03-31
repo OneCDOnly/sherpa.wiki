@@ -18,7 +18,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | nzbToMedia | `n2` `nt` `nzb2` `nzb2m` `nzbto` `nzbtom` `nzbtomedia` |
 | Par2 | `pr` `par` `par2` |
 | pyLoad | `py` `load` `pyload` |
-| OqBittorrent | `qb` `oqb` `bitorrent` `bittorrent` `qbittorrent` `oqbittorrent` |
+| OqBittorrent | `qb` `oqb` `qbit` `bitorrent` `bittorrent` `qbittorrent` `oqbittorrent` |
 | QDK | `qd` `qbuild` `qdk` |
 | RunLast | `rl` `run` `runlast` |
 | SABnzbd | `sb` `sb3` `sab` `sab3` `sabnzbd3` `sabnzbd` |
