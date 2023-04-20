@@ -16,6 +16,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | NZBGet | `ng` `nzb` `nzbg` `nget` `nzbget` |
 | NZBHydra2 | `nh` `hy` `nzbh` `hydra` `hydra2` `nzbhydra` `nzbhydra2` |
 | nzbToMedia | `n2` `nt` `nzb2` `nzb2m` `nzbto` `nzbtom` `nzbtomedia` |
+| OliveTin | `ot` `otin` `olive` `olivet` `olivetin` |
 | Par2 | `pr` `par` `par2` |
 | pyLoad | `py` `load` `pyload` |
 | OqBittorrent | `qb` `oqb` `qbit` `bitorrent` `bittorrent` `qbittorrent` `oqbittorrent` |

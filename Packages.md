@@ -128,6 +128,15 @@
 </td></tr>
 
 <tr valign="center"><td>
+<a href=https://github.com/OliveTin/OliveTin><img src=images/OliveTin.png></td><td>
+<h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2023.03.25 (web)</a></b></h2><p>
+<blockquote>OliveTin gives safe and simple access to predefined shell commands from a web interface.</blockquote>
+<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>1337</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install olivetin</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
 <a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td>
 <h2><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b></h2><p>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
