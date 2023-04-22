@@ -56,7 +56,7 @@
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
 <h2><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b></h2><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8181</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install headphones</code><br><br>
@@ -75,7 +75,7 @@
 <a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
 <h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.26 (CLI)</a></b></h2><p>
 <blockquote>A nice system information utility from @smxi.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install inxi</code><br><br>
 </td></tr>
@@ -84,7 +84,7 @@
 <a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td>
 <h2><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b></h2><p>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5299</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
@@ -94,7 +94,7 @@
 <a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td>
 <h2><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.13 (web)</a></b></h2><p>
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OMedusa" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7075</code><br>
@@ -106,7 +106,7 @@
 <h2><b><a href=https://github.com/mylar3/mylar3>Mylar3 0.7.1 (web)</a></b></h2><p>
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8490</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><br><br>
@@ -136,7 +136,7 @@
 <a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td><td>
 <h2><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.11 (CLI)</a></b></h2><p>
 <blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+    <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbtomedia</code><br><br>
 </td></tr>
@@ -155,7 +155,7 @@
 <a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png></td><td>
 <h2><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b></h2><p>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
-<sub><img src=images/note.png></sub>This package is maintained and developed by @QNAP_Stephane.<br>
+<sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
 <sub><img src=images/limitation.png></sub>arm64, x19, x31, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2</code><br><br>
@@ -165,7 +165,7 @@
 <a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td>
 <h2><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b></h2><p>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><br><br>
@@ -204,7 +204,7 @@
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td>
 <h2><b><a href=https://sabnzbd.org/wiki>SABnzbd 3.7.2 (web)</a></b></h2><p>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8900</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sabnzbd</code><br><br>
@@ -231,7 +231,7 @@
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
 <h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.28.0 (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OSickGear" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7181</code><br>
@@ -262,7 +262,7 @@
 <a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td>
 <h2><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b></h2><p>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5070</code><br>
