@@ -66,7 +66,7 @@
 <a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b></h2><p>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
-<sub><img src=images/note.png></sub>This package is maintained and developed by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><br><br>
 </td></tr>
@@ -84,7 +84,7 @@
 <a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td>
 <h2><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b></h2><p>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5299</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
@@ -195,7 +195,7 @@
 <a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b></h2><p>
 <blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
-<sub><img src=images/note.png></sub>This package is maintained and developed by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install runlast</code><br><br>
 </td></tr>
@@ -214,7 +214,7 @@
 <a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png></td><td>
 <h2><b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b></h2><p>
 <blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
-<sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
+<sub><img src=images/note.png></sub>This package is built from developer-compiled executables on Codeberg.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sha3</code><br><br>
 </td></tr>
@@ -223,7 +223,7 @@
 <a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b></h2><p>
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
-<sub><img src=images/note.png></sub>This package is maintained and developed by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br><br>
 </td></tr>
 
@@ -242,7 +242,7 @@
 <a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b></h2><p>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
-<sub><img src=images/note.png></sub>This package is maintained and developed by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><br><br>
 </td></tr>
