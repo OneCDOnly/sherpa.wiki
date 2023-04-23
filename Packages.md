@@ -5,10 +5,10 @@
 </td><td>
 <h2><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></h2><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
-<sub><img src=images/note.png></sub>This package is sourced from Entware.<br>
-<sub><img src=images/note.png></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
+<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/limitation.png></sub>Requires a minimum of 1.5GiB installed RAM.<br>
+<sub><img src=images/net.png></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install clamav</code><br><br>
 </td></tr>
 
@@ -16,7 +16,7 @@
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
 <h2><b><a href=https://dev.deluge-torrent.org>Deluge server 2.1.1 (CLI)</a></b></h2><p>
 <blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
-<sub><img src=images/note.png></sub>This package is sourced from Entware.<br>
+<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><br><br>
@@ -26,7 +26,7 @@
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td>
 <h2><b><a href=https://dev.deluge-torrent.org>Deluge UI 2.1.1 (web)</a></b></h2><p>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
-<sub><img src=images/note.png></sub>This package is sourced from Entware.<br>
+<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8112</code>, login password: <code>deluge</code><br>
@@ -46,7 +46,7 @@
 <a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td>
 <h2><b><a href=https://github.com/Entware/Entware/wiki>Entware 1.03a (CLI)</a></b></h2><p>
 <blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
-<sub><img src=images/note.png></sub>This package is maintained and developed by @zyxmon.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by @zyxmon.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Entware-std" in your App Center.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install entware</code><br><br>
@@ -66,7 +66,7 @@
 <a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b></h2><p>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
-<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><br><br>
 </td></tr>
@@ -75,7 +75,7 @@
 <a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
 <h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.26 (CLI)</a></b></h2><p>
 <blockquote>A nice system information utility from @smxi.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package is built from developer source-code on GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install inxi</code><br><br>
 </td></tr>
@@ -116,7 +116,7 @@
 <a href=https://nzbget.net><img src=images/NZBGet.png></td><td>
 <h2><b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b></h2><p>
 <blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
-<sub><img src=images/note.png></sub>This package is sourced from Entware.<br>
+<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>6789</code>, login username:<code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><br><br>
@@ -175,7 +175,7 @@
 <a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td>
 <h2><b><a href=https://www.qbittorrent.org/>qBittorrent 4.5.2 (web)</a></b></h2><p>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
-<sub><img src=images/note.png></sub>This package is sourced from Entware.<br>
+<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OqBittorrent" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9080</code>, login username:<code>admin</code>, password: <code>adminadmin</code><br>
@@ -195,7 +195,7 @@
 <a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b></h2><p>
 <blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
-<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install runlast</code><br><br>
 </td></tr>
@@ -223,7 +223,7 @@
 <a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b></h2><p>
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
-<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br><br>
 </td></tr>
 
@@ -242,7 +242,7 @@
 <a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b></h2><p>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
-<sub><img src=images/note.png></sub>This package is developed and maintained by @OneCDOnly.<br>
+<sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><br><br>
 </td></tr>
@@ -251,7 +251,7 @@
 <a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td>
 <h2><b><a href=https://transmissionbt.com>Transmission 3.00 (web)</a></b></h2><p>
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
-<sub><img src=images/note.png></sub>This package is sourced from Entware.<br>
+<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OTransmission" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9991</code><br>
