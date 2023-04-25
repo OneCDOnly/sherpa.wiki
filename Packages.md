@@ -165,7 +165,7 @@
 <a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td>
 <h2><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b></h2><p>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
-<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><br><br>
@@ -273,7 +273,7 @@
 <a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png></td><td>
 <h2><b><a href=https://github.com/huashengdun/webssh>WebSSH 1.6.2 (web)</a></b></h2><p>
 <blockquote>A simple web application to be used as an ssh client to connect to your ssh servers. It is written in Python, base on tornado, paramiko and xterm.js.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8010</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install webssh</code><br><br>
