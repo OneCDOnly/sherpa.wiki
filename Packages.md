@@ -271,7 +271,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png></td><td>
-<h2><b><a href=https://github.com/huashengdun/webssh>WebSSH (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/huashengdun/webssh>WebSSH 1.6.2 (web)</a></b></h2><p>
 <blockquote>A simple web application to be used as an ssh client to connect to your ssh servers. It is written in Python, base on tornado, paramiko and xterm.js.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
