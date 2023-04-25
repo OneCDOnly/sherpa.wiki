@@ -29,3 +29,4 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | SortMyQPKGs | `sm` `smq` `smqs` `sort` `sortmy` `sortmine` `sortpackages` `sortmypackages` `sortmyqpkgs` |
 | OTransmission | `tm` `tr` `ot` `trans` `otrans` `tmission` `transmission` `otransmission` |
 | OWatcher3 | `wt` `wat` `watch` `watcher` `watcher3` `owatcher3` |
+| WebSSH | `ws` `wssh` `webssh` |

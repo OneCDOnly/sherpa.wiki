@@ -18,4 +18,4 @@ An attempt to define the types of sherpa service-script required to support pack
     <blockquote>Application is installed from an online repository. Has a daemon. Has TCP ports that can be queried. Backup supported.</blockquote><b>Example:</b> NZBHydra2, OliveTin<br><br>
 
 - <h2>type 6</h2>
-    <blockquote>Application is installed from PyPI. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Example:</b> pyLoad<br><br>
+    <blockquote>Application is installed from PyPI. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Example:</b> pyLoad, WebSSH<br><br>
