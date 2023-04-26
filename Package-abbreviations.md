@@ -8,11 +8,11 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | duf | `df` `duf` |
 | Entware | `ew` `ent` `opkg` `entware` |
 | Headphones | `hp` `hp3` `head` `phones` `hphones` `headphones3` `headphones` |
-| HideThatBanner | `hb` `htb` `hide` `hidebanner` `hidethatbanner` |
+| HideThatBanner | `hb` `htb` `hide` `banner` `hidebanner` `hidethatbanner` |
 | inxi | `in` `xi` `inxi` |
 | LazyLibrarian | `ll` `lazy` `lazylibrarian` |
 | OMedusa | `om` `med` `omed` `medusa` `omedusa` |
-| Mylar3 | `my` `omy` `myl` `mylar` `mylar3` |
+| Mylar3 | `my` `myl` `mylar` `mylar3` |
 | NZBGet | `ng` `nzb` `nzbg` `nget` `nzbget` |
 | NZBHydra2 | `nh` `hy` `nzbh` `hydra` `hydra2` `nzbhydra` `nzbhydra2` |
 | nzbToMedia | `n2` `nt` `nzb2` `nzb2m` `nzbto` `nzbtom` `nzbtomedia` |
@@ -25,8 +25,8 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | SABnzbd | `sb` `sb3` `sab` `sab3` `sabnzbd3` `sabnzbd` |
 | sha3sum | `s3` `sha` `sha3` `sha3sum` |
 | sherpa | `sh` `self` `sherpa` |
-| OSickGear | `sg` `os` `osg` `sickg` `gear` `ogear` `osickg` `sickgear` `osickgear` |
+| OSickGear | `sg` `os` `osg` `sick` `gear` `sickg` `ogear` `osickg` `sickgear` `osickgear` |
 | SortMyQPKGs | `sm` `smq` `smqs` `sort` `sortmy` `sortmine` `sortpackages` `sortmypackages` `sortmyqpkgs` |
 | OTransmission | `tm` `tr` `ot` `trans` `otrans` `tmission` `transmission` `otransmission` |
-| OWatcher3 | `wt` `wat` `watch` `watcher` `watcher3` `owatcher3` |
-| WebSSH | `ws` `ssh` `wssh` `webssh` |
+| OWatcher3 | `wt` `wat` `owat` `watch` `watcher` `watcher3` `owatcher3` |
+| WebSSH | `ws` `ssh` `web` `wssh` `webssh` |
