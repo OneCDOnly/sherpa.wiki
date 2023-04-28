@@ -272,7 +272,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png></td><td>
 <h2><b><a href=https://github.com/huashengdun/webssh>WebSSH 1.6.2 (web)</a></b></h2><p>
-<blockquote>A simple web application to be used as an ssh client to connect to your ssh servers. It is written in Python, base on tornado, paramiko and xterm.js.</blockquote>
+<blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, base on tornado, paramiko and xterm.js.</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8010</code><br>
