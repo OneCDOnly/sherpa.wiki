@@ -38,7 +38,7 @@
 <h2><b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b></h2><p>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
-<sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><br><br>
 </td></tr>
 
