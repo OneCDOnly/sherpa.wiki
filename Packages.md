@@ -53,6 +53,16 @@
 </td></tr>
 
 <tr valign="center"><td>
+<a href=https://github.com/nicolargo/glances><img src=images/Glances.png></td><td>
+<h2><b><a href=https://github.com/nicolargo/glances>Glances 3.4.0.1 (web & CLI)</a></b></h2><p>
+<blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>61208</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install glances</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
 <h2><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b></h2><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>

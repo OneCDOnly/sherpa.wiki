@@ -7,6 +7,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Deluge-web | `dw` `del-web` `deluge-web` |
 | duf | `df` `duf` |
 | Entware | `ew` `ent` `opkg` `entware` |
+| Glances | `gl` `glan` `glance` `glances` |
 | Headphones | `hp` `hp3` `head` `phones` `hphones` `headphones3` `headphones` |
 | HideThatBanner | `hb` `htb` `hide` `banner` `hidebanner` `hidethatbanner` |
 | inxi | `in` `xi` `inxi` |
