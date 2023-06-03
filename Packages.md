@@ -183,7 +183,7 @@
 
 <tr valign="center"><td>
 <a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td>
-<h2><b><a href=https://www.qbittorrent.org/>qBittorrent 4.5.2 (web)</a></b></h2><p>
+<h2><b><a href=https://www.qbittorrent.org/>qBittorrent 4.5.3 (web)</a></b></h2><p>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -259,7 +259,7 @@
 
 <tr valign="center"><td>
 <a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td>
-<h2><b><a href=https://transmissionbt.com>Transmission 3.00 (web)</a></b></h2><p>
+<h2><b><a href=https://transmissionbt.com>Transmission 4.0.3 (web)</a></b></h2><p>
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
