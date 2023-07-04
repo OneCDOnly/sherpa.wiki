@@ -102,7 +102,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td>
-<h2><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.15 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.17 (web)</a></b></h2><p>
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -144,7 +144,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png></td><td>
-<h2><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.11 (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/clinton-hall/nzbToMedia>nzbToMedia 12.1.12 (CLI)</a></b></h2><p>
 <blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS.</blockquote>
     <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
