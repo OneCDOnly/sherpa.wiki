@@ -273,7 +273,7 @@
 <h2><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b></h2><p>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5070</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install watcher</code><br><br>
