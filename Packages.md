@@ -82,6 +82,15 @@
 </td></tr>
 
 <tr valign="center"><td>
+<a href=https://github.com/OneCDOnly/IncreaseTimeouts><img src=images/IncreaseTimeouts.png></td><td>
+<h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts>IncreaseTimeouts (QTS)</a></b></h2><p>
+<blockquote>increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.</blockquote>
+<sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install increasetimeouts</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
 <a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
 <h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.26 (CLI)</a></b></h2><p>
 <blockquote>A nice system information utility from @smxi.</blockquote>
