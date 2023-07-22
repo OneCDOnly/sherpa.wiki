@@ -92,7 +92,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
-<h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.26 (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.28 (CLI)</a></b></h2><p>
 <blockquote>A nice system information utility from @smxi.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer source-code on GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
