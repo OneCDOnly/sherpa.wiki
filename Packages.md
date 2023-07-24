@@ -93,7 +93,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
 <h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.28 (CLI)</a></b></h2><p>
-<blockquote>A nice system information utility from @smxi.</blockquote>
+<blockquote>inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer source-code on GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install inxi</code><br><br>
@@ -291,7 +291,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png></td><td>
 <h2><b><a href=https://github.com/huashengdun/webssh>WebSSH 1.6.2 (web)</a></b></h2><p>
-<blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, base on tornado, paramiko and xterm.js.</blockquote>
+<blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8010</code><br>
