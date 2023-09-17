@@ -11,6 +11,11 @@ sherpa upgrade medusa nzbget
 ```
 sherpa upgrade upgradable
 ```
+... or, use the even shorter:
+```
+sherpa upgrade new
+```
+... it does the same thing.
 
   * To upgrade all installed packages (and the packaged applications), use the `upgrade` action with the `all` group. No-need to specify any packages with this one:
 ```
