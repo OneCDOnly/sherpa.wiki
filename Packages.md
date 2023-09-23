@@ -143,7 +143,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png></td><td>
-<h2><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.1.11 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.2.0 (web)</a></b></h2><p>
 <blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
