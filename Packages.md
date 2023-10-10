@@ -162,7 +162,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/OliveTin/OliveTin><img src=images/OliveTin.png></td><td>
-<h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2023.03.25 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2023.10.09 (web)</a></b></h2><p>
 <blockquote>Safe and simple access to predefined shell commands from a web interface.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only.<br>
@@ -178,6 +178,16 @@
 <sub><img src=images/limitation.png></sub>arm64, x19, x31, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
+<a href=https://github.com/animetosho/par2cmdline-turbo><img src=images/Par2.png></td><td>
+<h2><b><a href=https://github.com/animetosho/par2cmdline-turbo>Par2turbo 1.1.0 (CLI)</a></b></h2><p>
+<blockquote>This is a simple fork of par2cmdline which replaces core computation routines with ParPar’s processing backend, improving par2cmdline’s performance on x86/ARM platforms.</blockquote>
+<sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
+<sub><img src=images/limitation.png></sub>arm64, x31, x41 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/note.png></sub>This package will appear as "Par2turbo" in your App Center.<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install par2turbo</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
@@ -221,7 +231,7 @@
 
 <tr valign="center"><td>
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td>
-<h2><b><a href=https://sabnzbd.org/wiki>SABnzbd 4.0.3 (web)</a></b></h2><p>
+<h2><b><a href=https://sabnzbd.org/wiki>SABnzbd 4.1.0 (web)</a></b></h2><p>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -248,7 +258,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
-<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.29.4 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.2 (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
