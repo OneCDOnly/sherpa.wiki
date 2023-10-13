@@ -162,7 +162,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/OliveTin/OliveTin><img src=images/OliveTin.png></td><td>
-<h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2023.10.09 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2023.10.12 (web)</a></b></h2><p>
 <blockquote>Safe and simple access to predefined shell commands from a web interface.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only.<br>
@@ -186,7 +186,7 @@
 <blockquote>This is a simple fork of par2cmdline which replaces core computation routines with ParPar’s processing backend, improving par2cmdline’s performance on x86/ARM platforms.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
 <sub><img src=images/limitation.png></sub>arm64, x31, x41 & x86-64 NAS architectures-only.<br>
-<sub><img src=images/note.png></sub>This package will appear as "Par2turbo" in your App Center.<br>
+<sub><img src=images/note.png></sub>This package will appear as "Par2 Turbo" in your App Center.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2turbo</code><br><br>
 </td></tr>
 
