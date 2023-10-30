@@ -111,7 +111,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td>
-<h2><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.17 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.18 (web)</a></b></h2><p>
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
