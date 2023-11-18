@@ -3,7 +3,7 @@
 <tr valign="center"><td>
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=500></a>
 </td><td>
-<h2><a href=https://www.clamav.net>ClamAV 0.104.2 (QTS)</a></h2><p>
+<h2><a href=https://www.clamav.net>ClamAV 0.104.4 (QTS)</a></h2><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -202,7 +202,7 @@
 
 <tr valign="center"><td>
 <a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td>
-<h2><b><a href=https://www.qbittorrent.org/>qBittorrent 4.5.3 (web)</a></b></h2><p>
+<h2><b><a href=https://www.qbittorrent.org/>qBittorrent 4.5.4 (web)</a></b></h2><p>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -258,7 +258,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
-<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.2 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.4 (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
