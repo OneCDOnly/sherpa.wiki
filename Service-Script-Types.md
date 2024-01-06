@@ -22,4 +22,4 @@ An attempt to define the types of sherpa service-script required to support pack
     <blockquote>Application is installed from PyPI. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup may be supported.</blockquote><b>Examples:</b> Glances, pyLoad, WebSSH<br><br>
 
 - <h2>type 7</h2>
-    <blockquote>Application is installed from PyPI. Called as-required with a language interpreter. No TCP ports. Backup unsupported.</blockquote><b>Examples:</b> gpt-engineer<br><br>
+    <blockquote>Application is installed from PyPI. Called as-required with a language interpreter. No TCP ports. Backup unsupported.</blockquote><b>Example:</b> gpt-engineer<br><br>
