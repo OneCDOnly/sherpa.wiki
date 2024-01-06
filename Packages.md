@@ -64,7 +64,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
-<h2><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.0 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.1 (web)</a></b></h2><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
