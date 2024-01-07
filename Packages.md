@@ -3,7 +3,7 @@
 <tr valign="center"><td>
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=500></a>
 </td><td>
-<h2><a href=https://www.clamav.net>ClamAV 0.104.4 (QTS)</a></h2><p>
+<h2><a href=https://www.clamav.net>ClamAV 0.104.4 (OS)</a></h2><p>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -74,7 +74,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td>
-<h2><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (QTS)</a></b></h2><p>
+<h2><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (OS)</a></b></h2><p>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -83,7 +83,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/IncreaseTimeouts><img src=images/IncreaseTimeouts.png></td><td>
-<h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts>IncreaseTimeouts (QTS)</a></b></h2><p>
+<h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts>IncreaseTimeouts (OS)</a></b></h2><p>
 <blockquote>increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -269,7 +269,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td>
-<h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (QTS)</a></b></h2><p>
+<h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (OS)</a></b></h2><p>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
