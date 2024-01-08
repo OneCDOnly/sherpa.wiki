@@ -8,6 +8,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | duf | `df` `duf` |
 | Entware | `ew` `ent` `opkg` `entware` |
 | Glances | `gl` `glan` `glance` `glances` |
+| gpt-engineer | `gp` `gpt` `gpt-engineer` |
 | Headphones | `hp` `hp3` `head` `phones` `hphones` `headphones3` `headphones` |
 | HideThatBanner | `hb` `htb` `hide` `banner` `hidebanner` `hidethatbanner` |
 | IncreaseTimeouts | `in` `increase` `increasetimeouts` |
@@ -20,6 +21,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | nzbToMedia | `n2` `nt` `nzb2` `nzb2m` `nzbto` `nzbtom` `nzbtomedia` |
 | OliveTin | `ot` `otin` `olive` `olivet` `olivetin` |
 | Par2 | `pr` `par` `par2` |
+| Par2turbo | `prt` `part` `par2t` `parturbo` `par2turbo` |
 | pyLoad | `py` `load` `pyload` |
 | OqBittorrent | `qb` `oqb` `qbit` `bitorrent` `bittorrent` `qbittorrent` `oqbittorrent` |
 | QDK | `qd` `qbuild` `qdk` |
