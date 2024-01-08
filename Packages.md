@@ -91,8 +91,8 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
-<h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.31 (CLI)</a></b></h2><p>
+<a href=https://codeberg.org/smxi/inxi><img src=images/inxi.png></td><td>
+<h2><b><a href=https://codeberg.org/smxi/inxi>inxi 3.3.31 (CLI)</a></b></h2><p>
 <blockquote>inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer source-code on Codeberg.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
