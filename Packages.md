@@ -92,9 +92,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/smxi/inxi><img src=images/inxi.png></td><td>
-<h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.28 (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/smxi/inxi>inxi 3.3.31 (CLI)</a></b></h2><p>
 <blockquote>inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs.</blockquote>
-<sub><img src=images/note.png></sub>This package is built from developer source-code on GitHub.<br>
+<sub><img src=images/note.png></sub>This package is built from developer source-code on Codeberg.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install inxi</code><br><br>
 </td></tr>
