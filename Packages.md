@@ -288,6 +288,15 @@
 </td></tr>
 
 <tr valign="center"><td>
+<a href=https://www.rarlab.com/><img src=images/Unrar.png></td><td>
+<h2><b><a href=https://www.rarlab.com/>Unrar 6.21 beta 1 (CLI)</a></b></h2><p>
+<blockquote>The 'unrar' utility, for unpacking RAR files.</blockquote>
+<sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
+<sub><img src=images/limitation.png></sub>arm64, x41 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install unrar</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
 <a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td>
 <h2><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b></h2><p>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
