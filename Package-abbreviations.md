@@ -32,5 +32,6 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | OSickGear | `sg` `os` `osg` `sick` `gear` `sickg` `ogear` `osickg` `sickgear` `osickgear` |
 | SortMyQPKGs | `sm` `smq` `smqs` `sort` `sortmy` `sortmine` `sortpackages` `sortmypackages` `sortmyqpkgs` |
 | OTransmission | `tm` `tr` `ot` `trans` `otrans` `tmission` `transmission` `otransmission` |
+| Unrar | `un` `unr` `unrar` |
 | OWatcher3 | `wt` `wat` `owat` `watch` `watcher` `watcher3` `owatcher3` |
 | WebSSH | `ws` `ssh` `web` `wssh` `webssh` |
