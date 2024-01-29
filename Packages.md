@@ -121,12 +121,13 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Lidarr/Lidarr><img src=images/OLidarr.png></td><td>
-<h2><b><a href=https://github.com/Lidarr/Lidarr>OLidarr 2.0.7.3849 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Lidarr/Lidarr>Lidarr 2.0.7.3849 (web)</a></b></h2><p>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/note.png></sub>This package will appear as "OLidarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8686</code><br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install olidarr</code><br><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install lidarr</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
@@ -242,12 +243,13 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Readarr/Readarr><img src=images/OReadarr.png></td><td>
-<h2><b><a href=https://github.com/Readarr/Readarr>OReadarr 0.3.14.2358 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Readarr/Readarr>Readarr 0.3.14.2358 (web)</a></b></h2><p>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/note.png></sub>This package will appear as "OReadarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8787</code><br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install oreadarr</code><br><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install readarr</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
@@ -299,12 +301,13 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
-<h2><b><a href=https://github.com/Sonarr/Sonarr>OSonarr 4.0.1.929 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr 4.0.1.929 (web)</a></b></h2><p>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/note.png></sub>This package will appear as "OSonarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8989</code><br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install osonarr</code><br><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install sonarr</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
@@ -318,12 +321,13 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png></td><td>
-<h2><b><a href=https://github.com/Tautulli/Tautulli>OTautulli 2.13.4 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Tautulli/Tautulli>Tautulli 2.13.4 (web)</a></b></h2><p>
 <blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/note.png></sub>This package will appear as "OTautulli" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install otautulli</code><br><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install tautulli</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
@@ -369,12 +373,13 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png></td><td>
-<h2><b><a href=https://github.com/Whisparr/Whisparr>OWhisparr 2.0.0.355 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Whisparr/Whisparr>Whisparr 2.0.0.355 (web)</a></b></h2><p>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/note.png></sub>This package will appear as "OWhisparr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>6969</code><br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install owhisparr</code><br><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install whisparr</code><br><br>
 </td></tr>
 
 </table>
