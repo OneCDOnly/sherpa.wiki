@@ -100,6 +100,16 @@
 </td></tr>
 
 <tr valign="center"><td>
+<a href=https://github.com/Casvt/Kapowarr><img src=images/Kapowarr.png></td><td>
+<h2><b><a href=https://github.com/Casvt/Kapowarr>Kapowarr (web)</a></b></h2><p>
+<blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>5656</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install kapowarr</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
 <a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td>
 <h2><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b></h2><p>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
@@ -107,6 +117,16 @@
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5299</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
+<a href=https://github.com/Lidarr/Lidarr><img src=images/OLidarr.png></td><td>
+<h2><b><a href=https://github.com/Lidarr/Lidarr>OLidarr (web)</a></b></h2><p>
+<blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8686</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install olidarr</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
@@ -221,6 +241,16 @@
 </td></tr>
 
 <tr valign="center"><td>
+<a href=https://github.com/Readarr/Readarr><img src=images/OReadarr.png></td><td>
+<h2><b><a href=https://github.com/Readarr/Readarr>OReadarr (web)</a></b></h2><p>
+<blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8787</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install oreadarr</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b></h2><p>
 <blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
@@ -268,12 +298,32 @@
 </td></tr>
 
 <tr valign="center"><td>
+<a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
+<h2><b><a href=https://github.com/Sonarr/Sonarr>OSonarr 4.0.1.929 (web)</a></b></h2><p>
+<blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8989</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install osonarr</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (OS)</a></b></h2><p>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
+<a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png></td><td>
+<h2><b><a href=https://github.com/Tautulli/Tautulli>OTautulli 2.13.4 (web)</a></b></h2><p>
+<blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install otautulli</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
@@ -315,6 +365,16 @@
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8010</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install webssh</code><br><br>
+</td></tr>
+
+<tr valign="center"><td>
+<a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png></td><td>
+<h2><b><a href=https://github.com/Whisparr/Whisparr>OWhisparr 2.0.0.355 (web)</a></b></h2><p>
+<blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>6969</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install owhisparr</code><br><br>
 </td></tr>
 
 </table>
