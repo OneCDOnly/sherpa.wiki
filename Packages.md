@@ -126,7 +126,7 @@
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
-<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OLidarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8686</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lidarr</code><br><br>
@@ -251,7 +251,7 @@
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
-<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OReadarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8787</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install readarr</code><br><br>
@@ -295,7 +295,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
-<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.4 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.9 (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -310,7 +310,7 @@
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
-<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OSonarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8989</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sonarr</code><br><br>
@@ -384,7 +384,7 @@
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
-<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWhisparr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>6969</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install whisparr</code><br><br>
