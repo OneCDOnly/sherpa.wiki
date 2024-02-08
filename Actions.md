@@ -1,3 +1,5 @@
+`status`
+
 `rebuild`
 
 `reassign`
@@ -5,6 +7,8 @@
 `backup`
 
 `stop`
+
+`disable`
 
 `uninstall`
 
@@ -14,15 +18,21 @@
 
 `install`
 
+`enable-auto-upgrade`
+
+`disable-auto-upgrade`
+
+`sign`
+
 `restore`
 
 `clean`
 
-`start`
+`enable`
 
 `restart`
 
-`sign`
+`start`
 
 ---
 Each of the above actions can also be applied to all packages (without needing to specify the package names) by adding `all` to the action.

@@ -2,24 +2,34 @@ Actions may be specified in any order and any number of times, but the order the
 
 |action|package class|processing order
 | :-- |:--:|:--:
-`rebuild`|all|first
+`status`|all|first
+`rebuild`|all|
 `reassign`|all|
 `backup`|all|
 `stop`|dependents|
+`disable`|dependents|
 `stop`|independents|
+`disable`|independents|
 `uninstall`|all|
 `upgrade`|independents|
 `reinstall`|independents|
 `install`|independents|
+`enable-auto-upgrade`|independents|
+`disable-auto-upgrade`|independents|
+`sign`|independents|
 `restore`|independents|
-~~`clean`~~|~~independents~~|skipped
-`start`|independents|
+`clean`|independents|
+`enable`|independents|
 `restart`|independents|
+`start`|independents|
 `upgrade`|dependents|
 `reinstall`|dependents|
 `install`|dependents|
+`enable-auto-upgrade`|dependents|
+`disable-auto-upgrade`|dependents|
+`sign`|dependents|
 `restore`|dependents|
 `clean`|dependents|
-`start`|dependents|
+`enable`|dependents|
 `restart`|dependents|
-`"sign"`|all|last
+`start`|dependents|last
