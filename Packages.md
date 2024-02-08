@@ -38,7 +38,7 @@
 <h2><b><a href=https://github.com/muesli/duf>duf 0.8.1 (CLI)</a></b></h2><p>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
-<sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><br><br>
 </td></tr>
 
@@ -87,6 +87,7 @@
 <blockquote>increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.3.0-and-later only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install increasetimeouts</code><br><br>
 </td></tr>
 
@@ -104,7 +105,7 @@
 <h2><b><a href=https://github.com/Casvt/Kapowarr>Kapowarr 1.0.0-beta-4 (web)</a></b></h2><p>
 <blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5656</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install kapowarr</code><br><br>
 </td></tr>
@@ -114,7 +115,7 @@
 <h2><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b></h2><p>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5299</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
 </td></tr>
@@ -124,7 +125,8 @@
 <h2><b><a href=https://github.com/Lidarr/Lidarr>Lidarr 2.0.7.3849 (web)</a></b></h2><p>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OLidarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8686</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lidarr</code><br><br>
@@ -147,7 +149,7 @@
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8490</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><br><br>
 </td></tr>
@@ -167,7 +169,7 @@
 <h2><b><a href=https://github.com/theotherp/nzbhydra2>NZBHydra2 5.3.7 (web)</a></b></h2><p>
 <blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5076</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbhydra</code><br><br>
 </td></tr>
@@ -186,7 +188,7 @@
 <h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2024.02.01 (web)</a></b></h2><p>
 <blockquote>Safe and simple access to predefined shell commands from a web interface.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>1337</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install olivetin</code><br><br>
 </td></tr>
@@ -196,7 +198,8 @@
 <h2><b><a href=https://github.com/Parchive/par2cmdline>Par2 0.8.1 (CLI)</a></b></h2><p>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
-<sub><img src=images/limitation.png></sub>x19 & x86 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>x19 & x86 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.2.5-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Par2cmdline" in your App Center.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2</code><br><br>
 </td></tr>
@@ -206,7 +209,8 @@
 <h2><b><a href=https://github.com/animetosho/par2cmdline-turbo>Par2turbo 1.1.0 (CLI)</a></b></h2><p>
 <blockquote>This is a simple fork of par2cmdline which replaces core computation routines with ParPar’s processing backend, improving par2cmdline’s performance on x86/ARM platforms.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
-<sub><img src=images/limitation.png></sub>arm64, x31, x41 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x31, x41 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.2.5-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Par2 Turbo" in your App Center.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install par2turbo</code><br><br>
 </td></tr>
@@ -216,7 +220,7 @@
 <h2><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b></h2><p>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
-<sub><img src=images/limitation.png></sub>arm64, x19, x41, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x19, x41, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><br><br>
 </td></tr>
@@ -246,7 +250,8 @@
 <h2><b><a href=https://github.com/Readarr/Readarr>Readarr 0.3.14.2358 (web)</a></b></h2><p>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OReadarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8787</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install readarr</code><br><br>
@@ -276,7 +281,7 @@
 <h2><b><a href=https://codeberg.org/maandree/sha3sum>sha3sum (CLI)</a></b></h2><p>
 <blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on Codeberg.<br>
-<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sha3</code><br><br>
 </td></tr>
 
@@ -304,7 +309,8 @@
 <h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr 4.0.1.929 (web)</a></b></h2><p>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OSonarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8989</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sonarr</code><br><br>
@@ -324,7 +330,7 @@
 <h2><b><a href=https://github.com/Tautulli/Tautulli>Tautulli 2.13.4 (web)</a></b></h2><p>
 <blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OTautulli" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install tautulli</code><br><br>
@@ -346,7 +352,8 @@
 <h2><b><a href=https://www.rarlab.com/>Unrar 6.21 beta 1 (CLI)</a></b></h2><p>
 <blockquote>The 'unrar' utility, for unpacking RAR files.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
-<sub><img src=images/limitation.png></sub>arm64, x41 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x41 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>QTS 4.3.3-and-later only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install unrar</code><br><br>
 </td></tr>
 
@@ -366,7 +373,7 @@
 <h2><b><a href=https://github.com/huashengdun/webssh>WebSSH 1.6.2 (web)</a></b></h2><p>
 <blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8010</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install webssh</code><br><br>
 </td></tr>
@@ -376,7 +383,8 @@
 <h2><b><a href=https://github.com/Whisparr/Whisparr>Whisparr 2.0.0.355 (web)</a></b></h2><p>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>QTS 5.0.0-and-later only.<br>
 <sub><img src=images/note.png></sub>This package will appear as "OWhisparr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>6969</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install whisparr</code><br><br>
