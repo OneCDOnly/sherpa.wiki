@@ -10,7 +10,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Glances | `gl` `glan` `glance` `glances` |
 | Headphones | `hp` `hp3` `head` `phones` `hphones` `headphones3` `headphones` |
 | HideThatBanner | `hb` `htb` `hide` `banner` `hidebanner` `hidethatbanner` |
-| IncreaseTimeouts | `in` `increase` `increasetimeouts` |
+| IncreaseTimeouts | `in` `increase` `increase-timeouts` `increasetimeouts` |
 | inxi | `in` `xi` `inxi` |
 | Kapowarr | `ka` `kap` `kapo` `kapow` `kapowar` `kapowarr` |
 | LazyLibrarian | `ll` `lazy` `lazylibrarian` |
