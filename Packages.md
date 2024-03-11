@@ -268,7 +268,7 @@
 
 <tr valign="center"><td>
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td>
-<h2><b><a href=https://sabnzbd.org/wiki>SABnzbd 4.2.2 (web)</a></b></h2><p>
+<h2><b><a href=https://sabnzbd.org/wiki>SABnzbd 4.2.3 (web)</a></b></h2><p>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
