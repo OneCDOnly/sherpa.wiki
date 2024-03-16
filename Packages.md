@@ -127,7 +127,6 @@
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OLidarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8686</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lidarr</code><br><br>
 </td></tr>
@@ -138,7 +137,6 @@
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OMedusa" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7075</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install medusa</code><br><br>
 </td></tr>
@@ -231,7 +229,6 @@
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OqBittorrent" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9080</code>, login username:<code>admin</code>, password: <code>adminadmin</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qbittorrent</code><br><br>
 </td></tr>
@@ -252,7 +249,6 @@
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OReadarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8787</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install readarr</code><br><br>
 </td></tr>
@@ -299,7 +295,6 @@
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OSickGear" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7181</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sickgear</code><br><br>
 </td></tr>
@@ -311,7 +306,6 @@
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OSonarr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8989</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sonarr</code><br><br>
 </td></tr>
@@ -331,7 +325,6 @@
 <blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OTautulli" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install tautulli</code><br><br>
 </td></tr>
@@ -342,7 +335,6 @@
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OTransmission" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9991</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install transmission</code><br><br>
 </td></tr>
@@ -363,7 +355,6 @@
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OWatcher 3" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5070</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install watcher</code><br><br>
 </td></tr>
@@ -385,7 +376,6 @@
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
-<sub><img src=images/note.png></sub>This package will appear as "OWhisparr" in your App Center.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>6969</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install whisparr</code><br><br>
 </td></tr>
