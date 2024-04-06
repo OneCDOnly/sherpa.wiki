@@ -147,7 +147,7 @@
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x41, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8490</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><br><br>
 </td></tr>
@@ -218,7 +218,7 @@
 <h2><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b></h2><p>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
-<sub><img src=images/limitation.png></sub>arm64, x19, x41, x86 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><br><br>
 </td></tr>
