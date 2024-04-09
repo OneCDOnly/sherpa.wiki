@@ -183,7 +183,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/OliveTin/OliveTin><img src=images/OliveTin.png></td><td>
-<h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2024.03.24 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/OliveTin/OliveTin>OliveTin 2024.04.09 (web)</a></b></h2><p>
 <blockquote>Safe and simple access to predefined shell commands from a web interface.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS-architectures only.<br>
