@@ -122,7 +122,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Lidarr/Lidarr><img src=images/OLidarr.png></td><td>
-<h2><b><a href=https://github.com/Lidarr/Lidarr>Lidarr 2.1.7.4030 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Lidarr/Lidarr>Lidarr 2.2.5.4141 (web)</a></b></h2><p>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
@@ -244,7 +244,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Readarr/Readarr><img src=images/OReadarr.png></td><td>
-<h2><b><a href=https://github.com/Readarr/Readarr>Readarr 0.3.18.2411 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Readarr/Readarr>Readarr 0.3.23.2506 (web)</a></b></h2><p>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
@@ -291,7 +291,7 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
-<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.10 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.17 (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
