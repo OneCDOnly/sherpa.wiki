@@ -301,7 +301,8 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
-<h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr 4.0.4.1491 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr 4.0.4.1491 (web) ![GitHub Release](https://img.shields.io/github/v/release/Sonarr/Sonarr)
+</a></b></h2><p>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
