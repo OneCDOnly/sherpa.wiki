@@ -42,8 +42,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td>
-<h2><b><a href=https://github.com/Entware/Entware/wiki>Entware (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png> Entware (CLI)</a></b></h2><p>
 <img alt="Release" src="https://img.shields.io/badge/Release-1.03a-blue?style=for-the-badge"><br>
 <blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by @zyxmon.<br>
@@ -53,8 +52,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/nicolargo/glances><img src=images/Glances.png></td><td>
-<h2><b><a href=https://github.com/nicolargo/glances>Glances (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/nicolargo/glances><img src=images/Glances.png> Glances (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=for-the-badge"><br>
 <blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -64,8 +62,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
-<h2><b><a href=https://github.com/rembo10/headphones>Headphones3 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/rembo10/headphones><img src=images/Headphones.png> Headphones3 (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge"><br>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -75,8 +72,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td>
-<h2><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (OS)</a></b></h2><p>
+<h2><b><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png> HideThatBanner (OS)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-240205-blue?style=for-the-badge"><br>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
@@ -85,8 +81,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/OneCDOnly/IncreaseTimeouts><img src=images/IncreaseTimeouts.png></td><td>
-<h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts>IncreaseTimeouts (OS)</a></b></h2><p>
+<h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts><img src=images/IncreaseTimeouts.png> IncreaseTimeouts (OS)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-240126-blue?style=for-the-badge"><br>
 <blockquote>increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
@@ -96,8 +91,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://codeberg.org/smxi/inxi><img src=images/inxi.png></td><td>
-<h2><b><a href=https://codeberg.org/smxi/inxi>inxi 3.3.31 (CLI)</a></b></h2><p>
+<h2><b><a href=https://codeberg.org/smxi/inxi><img src=images/inxi.png> inxi 3.3.31 (CLI)</a></b></h2><p>
 <blockquote>inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer source-code on Codeberg.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
