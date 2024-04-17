@@ -223,8 +223,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td>
-<h2><b><a href=https://github.com/pyload/pyload>pyLoad 0.5.0 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/pyload/pyload>pyLoad (web)</a></b></h2><p>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
+<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
