@@ -4,8 +4,8 @@
 <a href=https://www.clamav.net><img src=images/ClamAV.png width=500></a>
 </td><td>
 <h2><a href=https://www.clamav.net>ClamAV (OS)</a></h2><p>
-<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge"><br>
+<blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/limitation.png></sub>Requires a minimum of 1.5GiB installed RAM.<br>
@@ -16,8 +16,8 @@
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
 <h2><b><a href=https://dev.deluge-torrent.org>Deluge server (CLI)</a></b></h2><p>
-<blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
+<blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -27,8 +27,8 @@
 <tr valign="center"><td>
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td>
 <h2><b><a href=https://dev.deluge-torrent.org>Deluge UI (web)</a></b></h2><p>
-<blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
+<blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -39,8 +39,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/muesli/duf><img src=images/duf.png></td><td>
 <h2><b><a href=https://github.com/muesli/duf>duf (CLI)</a></b></h2><p>
-<blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <img alt="Version" src="https://img.shields.io/badge/Version-0.8.1-blue?style=for-the-badge"><br>
+<blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
 <sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><br><br>
@@ -49,8 +49,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png></td><td>
 <h2><b><a href=https://github.com/Entware/Entware/wiki>Entware (CLI)</a></b></h2><p>
-<blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <img alt="Release" src="https://img.shields.io/badge/Release-1.03a-blue?style=for-the-badge"><br>
+<blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by @zyxmon.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/note.png></sub>This package will appear as "Entware-std" in your App Center.<br>
@@ -60,8 +60,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/nicolargo/glances><img src=images/Glances.png></td><td>
 <h2><b><a href=https://github.com/nicolargo/glances>Glances (web)</a></b></h2><p>
-<blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=for-the-badge"><br>
+<blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>61208</code><br>
@@ -71,8 +71,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
 <h2><b><a href=https://github.com/rembo10/headphones>Headphones3 (web)</a></b></h2><p>
-<blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge"><br>
+<blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8181</code><br>
@@ -82,8 +82,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (OS)</a></b></h2><p>
-<blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <img alt="Version" src="https://img.shields.io/badge/Version-240205-blue?style=for-the-badge"><br>
+<blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><br><br>
@@ -233,7 +233,8 @@
 
 <tr valign="center"><td>
 <a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png></td><td>
-<h2><b><a href=https://www.qbittorrent.org/>qBittorrent 4.5.4 (web)</a></b></h2><p>
+<h2><b><a href=https://www.qbittorrent.org/>qBittorrent (web)</a></b></h2><p>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.5.4-blue?style=for-the-badge"><br>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -347,7 +348,8 @@
 
 <tr valign="center"><td>
 <a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td>
-<h2><b><a href=https://transmissionbt.com>Transmission 4.0.3 (web)</a></b></h2><p>
+<h2><b><a href=https://transmissionbt.com>Transmission (web)</a></b></h2><p>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.3-blue?style=for-the-badge"><br>
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
