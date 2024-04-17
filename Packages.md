@@ -327,6 +327,7 @@
 <a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (OS)</a></b></h2><p>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sortmyqpkgs?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><br><br>
@@ -334,8 +335,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png></td><td>
-<h2><b><a href=https://github.com/Tautulli/Tautulli>Tautulli 2.13.4 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Tautulli/Tautulli>Tautulli (web)</a></b></h2><p>
 <blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
