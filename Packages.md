@@ -1,7 +1,7 @@
 <table border="0">
 
 <tr valign="center"><td>
-<a href=https://www.clamav.net><img src=images/ClamAV.png width=1200></a>
+<a href=https://www.clamav.net><img src=images/ClamAV.png></a>
 </td><td>
 <h2><a href=https://www.clamav.net>ClamAV (OS)</a></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge"><br>
@@ -317,7 +317,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
-<h2><b><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png> SickGear (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png width=100> SickGear (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge"><br>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
