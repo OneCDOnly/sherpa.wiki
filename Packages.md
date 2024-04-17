@@ -34,7 +34,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/muesli/duf><img src=images/duf.png> duf (CLI)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-0.8.1-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.8.1-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
 <sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
@@ -43,7 +43,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png> Entware (CLI)</a></b></h2><p>
-<img alt="Release" src="https://img.shields.io/badge/Release-1.03a-blue?style=for-the-badge&logo=pkgsrc"><br>
+<img alt="Release" src="https://img.shields.io/badge/Static_Release-1.03a-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by @zyxmon.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
