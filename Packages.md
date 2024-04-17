@@ -326,8 +326,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
-<h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png> Sonarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge"><br>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
