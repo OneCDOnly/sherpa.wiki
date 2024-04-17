@@ -244,8 +244,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif></td><td>
 <h2><b><a href=https://github.com/qnap-dev/QDK>QDK (CLI)</a></b></h2><p>
-<blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages.<br><br>It also gives a package maintainer almost total control on how the package is installed on the NAS.<br><br>The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it.<br><br>It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/qnap-dev/qdk?style=for-the-badge"><br>
+<blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages.<br><br>It also gives a package maintainer almost total control on how the package is installed on the NAS.<br><br>The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it.<br><br>It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained and developed by edhongcy@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qdk</code><br><br>
@@ -254,8 +254,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/Readarr/Readarr><img src=images/OReadarr.png></td><td>
 <h2><b><a href=https://github.com/Readarr/Readarr>Readarr (web)</a></b></h2><p>
-<blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge"><br>
+<blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
@@ -275,8 +275,8 @@
 <tr valign="center"><td>
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td>
 <h2><b><a href=https://sabnzbd.org/wiki>SABnzbd (web)</a></b></h2><p>
-<blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge"><br>
+<blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8900</code><br>
@@ -295,8 +295,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b></h2><p>
-<blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sherpa?style=for-the-badge"><br>
+<blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br><br>
 </td></tr>
@@ -304,8 +304,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
 <h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear (web)</a></b></h2><p>
-<blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge"><br>
+<blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7181</code><br>
@@ -315,8 +315,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
 <h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr (web)</a></b></h2><p>
-<blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge"><br>
+<blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
@@ -327,8 +327,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (OS)</a></b></h2><p>
-<blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sortmyqpkgs?style=for-the-badge"><br>
+<blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><br><br>
@@ -337,8 +337,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png></td><td>
 <h2><b><a href=https://github.com/Tautulli/Tautulli>Tautulli (web)</a></b></h2><p>
-<blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge"><br>
+<blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
@@ -388,8 +388,8 @@
 <tr valign="center"><td>
 <a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png></td><td>
 <h2><b><a href=https://github.com/Whisparr/Whisparr>Whisparr (web)</a></b></h2><p>
-<blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-2.0.0.355-blue?style=for-the-badge"><br>
+<blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
