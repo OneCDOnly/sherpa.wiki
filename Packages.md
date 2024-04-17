@@ -321,7 +321,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <div>
   <img style="vertical-align:middle" src=images/OSickGear.png>
-  <span style="">SickGear (web)</span>
+  <span style="">SickGear ()</span>
 </div>
 
 <a href=https://github.com/SickGear/SickGear/wiki><img style="vertical-align:middle" src=images/OSickGear.png width=50> SickGear (web)</a></b></h2><p>
