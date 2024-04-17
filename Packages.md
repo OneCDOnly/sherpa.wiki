@@ -369,9 +369,7 @@ sh /share/Public/sherpa.qpkg</pre><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png><b>Whisparr (web)</b></a><p>
----
-<hr>
+<h2><b><a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png> Whisparr (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
