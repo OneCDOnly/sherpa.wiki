@@ -40,7 +40,7 @@
 <a href=https://github.com/muesli/duf><img src=images/duf.png></td><td>
 <h2><b><a href=https://github.com/muesli/duf>duf (CLI)</a></b></h2><p>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
-<img alt="Release" src="https://img.shields.io/badge/Release-0.8.1-blue?style=for-the-badge"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-0.8.1-blue?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
 <sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install duf</code><br><br>
@@ -59,8 +59,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/nicolargo/glances><img src=images/Glances.png></td><td>
-<h2><b><a href=https://github.com/nicolargo/glances>Glances 3.4.0.5 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/nicolargo/glances>Glances (web)</a></b></h2><p>
 <blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=for-the-badge">
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>61208</code><br>
@@ -69,8 +70,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
-<h2><b><a href=https://github.com/rembo10/headphones>Headphones3 0.6.1 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/rembo10/headphones>Headphones3 (web)</a></b></h2><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge">
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8181</code><br>
@@ -81,6 +83,7 @@
 <a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/HideThatBanner>HideThatBanner (OS)</a></b></h2><p>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
+<img alt="Version" src="https://img.shields.io/badge/Version-240205-blue?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install hidethatbanner</code><br><br>
