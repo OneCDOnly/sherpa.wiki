@@ -286,7 +286,7 @@
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with:<br>
 <pre>curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
-sh /share/Public/sherpa.qpkg</pre>
+sh /share/Public/sherpa.qpkg</pre><br>
 </td></tr>
 
 <tr valign="center"><td>
