@@ -210,7 +210,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/pyload/pyload><img src=images/pyLoad.png> pyLoad-ng (web)</a></b></h2><p>
-<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge&logo=github"><br>
+<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge&logo=pypi"><br>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
@@ -356,7 +356,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png> WebSSH (web)</a></b></h2><p>
-<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/webssh?style=for-the-badge"><br>
+<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/webssh?style=for-the-badge&logo=pypi"><br>
 <blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
