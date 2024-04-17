@@ -1,7 +1,7 @@
 <table border="0">
 
 <tr valign="center"><td>
-<a href=https://www.clamav.net><img src=images/ClamAV.png width=700></a>
+<a href=https://www.clamav.net><img src=images/ClamAV.png width=1000></a>
 </td><td>
 <h2><a href=https://www.clamav.net>ClamAV (OS)</a></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge"><br>
