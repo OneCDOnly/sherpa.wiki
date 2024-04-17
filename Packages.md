@@ -304,6 +304,7 @@
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br><br>
+<sub><img src=images/code.png></sub>Install with: <code>curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg; sh /share/Public/sherpa.qpkg</code><br><br>
 </td></tr>
 
 <tr valign="center"><td>
