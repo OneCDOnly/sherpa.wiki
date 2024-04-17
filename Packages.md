@@ -171,7 +171,7 @@
 <blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/net.png></sub>HTTP port: <code>6789</code>, login username:<code>nzbget</code>, password: <code>tegbzn6789</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>6789</code>, login username: <code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><br><br>
 </td></tr>
 
@@ -236,7 +236,7 @@
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
-<sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username: <code>pyload</code>, password: <code>pyload</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install pyload</code><br><br>
 </td></tr>
 
@@ -247,7 +247,7 @@
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/net.png></sub>HTTP port: <code>9080</code>, login username:<code>admin</code>, password: <code>adminadmin</code><br>
+<sub><img src=images/net.png></sub>HTTP port: <code>9080</code>, login username: <code>admin</code>, password: <code>adminadmin</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install qbittorrent</code><br><br>
 </td></tr>
 
