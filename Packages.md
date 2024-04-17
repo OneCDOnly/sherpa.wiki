@@ -110,9 +110,10 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Casvt/Kapowarr><img src=images/Kapowarr.png></td><td>
-<h2><b><a href=https://github.com/Casvt/Kapowarr>Kapowarr 1.0.0-beta-4 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Casvt/Kapowarr>Kapowarr (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/casvt/kapowarr?style=for-the-badge"><br>
 <blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5656</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install kapowarr</code><br><br>
