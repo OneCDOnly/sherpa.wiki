@@ -220,7 +220,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png> qBittorrent (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.5.4-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.5.4-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
