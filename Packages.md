@@ -61,7 +61,7 @@
 <a href=https://github.com/nicolargo/glances><img src=images/Glances.png></td><td>
 <h2><b><a href=https://github.com/nicolargo/glances>Glances (web)</a></b></h2><p>
 <blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=for-the-badge">
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>61208</code><br>
@@ -72,7 +72,7 @@
 <a href=https://github.com/rembo10/headphones><img src=images/Headphones.png></td><td>
 <h2><b><a href=https://github.com/rembo10/headphones>Headphones3 (web)</a></b></h2><p>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge">
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8181</code><br>
@@ -384,8 +384,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png></td><td>
-<h2><b><a href=https://github.com/Whisparr/Whisparr>Whisparr 2.0.0.355 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Whisparr/Whisparr>Whisparr (web)</a></b></h2><p>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-2.0.0.355-blue?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
