@@ -22,7 +22,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png>Deluge UI (web)</a></b></h2><p>
+<h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png> Deluge UI (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
@@ -109,7 +109,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<h2><b><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png>LazyLibrarian (web)</a></b></h2><p>
+<h2><b><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png> LazyLibrarian (web)</a></b></h2><p>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
