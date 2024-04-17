@@ -271,6 +271,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://codeberg.org/maandree/sha3sum><img src=images/sha3sum.png> sha3sum (CLI)</a></b></h2><p>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.0.0-blue?style=for-the-badge&logo=codeberg"><br>
 <blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on Codeberg.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
