@@ -162,7 +162,8 @@
 
 <tr valign="center"><td>
 <a href=https://nzbget.net><img src=images/NZBGet.png></td><td>
-<h2><b><a href=https://nzbget.net>NZBGet 21.1 (web)</a></b></h2><p>
+<h2><b><a href=https://nzbget.net>NZBGet (web)</a></b></h2><p>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-21.1-blue?style=for-the-badge"><br>
 <blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -223,9 +224,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/pyload/pyload><img src=images/pyLoad.png></td><td>
-<h2><b><a href=https://github.com/pyload/pyload>pyLoad (web)</a></b></h2><p>
-<blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
+<h2><b><a href=https://github.com/pyload/pyload>pyLoad-ng (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge"><br>
+<blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9665</code>, login username:<code>pyload</code>, password: <code>pyload</code><br>
@@ -380,7 +381,8 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png></td><td>
-<h2><b><a href=https://github.com/huashengdun/webssh>WebSSH 1.6.2 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/huashengdun/webssh>WebSSH (web)</a></b></h2><p>
+<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/webssh?style=for-the-badge"><br>
 <blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
