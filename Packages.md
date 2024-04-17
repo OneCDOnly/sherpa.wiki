@@ -307,8 +307,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png></td><td>
-<h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs>SortMyQPKGs (OS)</a></b></h2><p>
+<h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png> SortMyQPKGs (OS)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sortmyqpkgs?style=for-the-badge"><br>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
@@ -317,8 +316,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png></td><td>
-<h2><b><a href=https://github.com/Tautulli/Tautulli>Tautulli (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png> Tautulli (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge"><br>
 <blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -328,8 +326,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://transmissionbt.com><img src=images/OTransmission.png></td><td>
-<h2><b><a href=https://transmissionbt.com>Transmission (web)</a></b></h2><p>
+<h2><b><a href=https://transmissionbt.com><img src=images/OTransmission.png> Transmission (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.3-blue?style=for-the-badge"><br>
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
@@ -339,8 +336,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://www.rarlab.com/><img src=images/Unrar.png></td><td>
-<h2><b><a href=https://www.rarlab.com/>Unrar 6.21 beta 1 (CLI)</a></b></h2><p>
+<h2><b><a href=https://www.rarlab.com/><img src=images/Unrar.png> Unrar 6.21 beta 1 (CLI)</a></b></h2><p>
 <blockquote>The 'unrar' utility, for unpacking RAR files.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
 <sub><img src=images/limitation.png></sub>arm64, x41 & x86-64 NAS-architectures only.<br>
@@ -349,8 +345,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png></td><td>
-<h2><b><a href=https://github.com/barbequesauce/Watcher3>Watcher 3 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png> Watcher 3 (web)</a></b></h2><p>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -359,8 +354,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png></td><td>
-<h2><b><a href=https://github.com/huashengdun/webssh>WebSSH (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/huashengdun/webssh><img src=images/WebSSH.png> WebSSH (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/webssh?style=for-the-badge"><br>
 <blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
@@ -370,8 +364,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png></td><td>
-<h2><b><a href=https://github.com/Whisparr/Whisparr>Whisparr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png> Whisparr (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-2.0.0.355-blue?style=for-the-badge"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
