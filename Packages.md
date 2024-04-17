@@ -92,6 +92,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/IncreaseTimeouts><img src=images/IncreaseTimeouts.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts>IncreaseTimeouts (OS)</a></b></h2><p>
+<img alt="Version" src="https://img.shields.io/badge/Version-240126-blue?style=for-the-badge"><br>
 <blockquote>increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -275,6 +276,7 @@
 <tr valign="center"><td>
 <a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast>RunLast (CLI)</a></b></h2><p>
+<img alt="Version" src="https://img.shields.io/badge/Version-230224-blue?style=for-the-badge"><br>
 <blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
