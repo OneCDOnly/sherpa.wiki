@@ -2,7 +2,7 @@
 
 <tr valign="center"><td>
 <h2><a href=https://www.clamav.net><img src=images/ClamAV.png> ClamAV (OS)</a></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -13,7 +13,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png> Deluge server (CLI)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
@@ -23,7 +23,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png> Deluge UI (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
@@ -43,7 +43,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/Entware/Entware/wiki><img src=images/Entware.png> Entware (CLI)</a></b></h2><p>
-<img alt="Release" src="https://img.shields.io/badge/Release-1.03a-blue?style=for-the-badge"><br>
+<img alt="Release" src="https://img.shields.io/badge/Release-1.03a-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>A software repository for embedded devices which use the Linux kernel, primarily routers and network attached storages.<br><br>It has long been the practice of manufacturers for these devices to "overpower" them relative to the functions they are designed to perform. (It's generally more profitable to provide the extra computational margin than bear the cost of increased support for those who more heavily tax them.)<br><br>Installing Entware can allow users to take advantage of this extra computing power by adding software to the device which permits it to perform new tasks or provide other features besides those they were marketed for, or simply to perform those functions better.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by @zyxmon.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -151,7 +151,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://nzbget.net><img src=images/NZBGet.png> NZBGet (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-21.1-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-21.1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -328,7 +328,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <h2><b><a href=https://transmissionbt.com><img src=images/OTransmission.png> Transmission (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.3-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.3-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
