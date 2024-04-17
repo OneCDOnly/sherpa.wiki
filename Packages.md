@@ -34,7 +34,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/muesli/duf><img src=images/duf.png> duf (CLI)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-0.8.1-blue?style=for-the-badge"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-0.8.1-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
 <sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
@@ -63,7 +63,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/rembo10/headphones><img src=images/Headphones.png> Headphones3 (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge&logo=github"><br>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -73,7 +73,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/OneCDOnly/HideThatBanner><img src=images/HideThatBanner.png> HideThatBanner (OS)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-240205-blue?style=for-the-badge"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-240205-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -82,7 +82,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts><img src=images/IncreaseTimeouts.png> IncreaseTimeouts (OS)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-240126-blue?style=for-the-badge"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-240126-blue?style=for-the-badge&logo=github"><br>
 <blockquote>increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -100,7 +100,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/Casvt/Kapowarr><img src=images/Kapowarr.png> Kapowarr (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/casvt/kapowarr?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/casvt/kapowarr?style=for-the-badge&logo=github"><br>
 <blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
@@ -119,7 +119,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/Lidarr/Lidarr><img src=images/OLidarr.png> Lidarr (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/lidarr/lidarr?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/lidarr/lidarr?style=for-the-badge&logo=github"><br>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
@@ -130,7 +130,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png> Medusa (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/pymedusa/medusa?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/pymedusa/medusa?style=for-the-badge&logo=github"><br>
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -140,7 +140,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png> Mylar3 (web)</a></b></h2><p>
-<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/mylar3/mylar3?style=for-the-badge"><br>
+<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/mylar3/mylar3?style=for-the-badge&logo=github"><br>
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -161,7 +161,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/theotherp/nzbhydra2><img src=images/NZBHydra2.png> NZBHydra2 (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/theotherp/nzbhydra2?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/theotherp/nzbhydra2?style=for-the-badge&logo=github"><br>
 <blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
@@ -171,7 +171,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png> nzbToMedia (CLI)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/clinton-hall/nzbtomedia?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/clinton-hall/nzbtomedia?style=for-the-badge&logo=github"><br>
 <blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -180,7 +180,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/OliveTin/OliveTin><img src=images/OliveTin.png> OliveTin (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/olivetin/olivetin?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/olivetin/olivetin?style=for-the-badge&logo=github"><br>
 <blockquote>Safe and simple access to predefined shell commands from a web interface.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x19, x31, x41 & x86-64 NAS-architectures only.<br>
@@ -210,7 +210,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/pyload/pyload><img src=images/pyLoad.png> pyLoad-ng (web)</a></b></h2><p>
-<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge"><br>
+<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge&logo=github"><br>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><img src=images/note.png></sub>This package installs packages from PyPI.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
@@ -230,7 +230,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.png> QDK (CLI)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/qnap-dev/qdk?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/qnap-dev/qdk?style=for-the-badge&logo=github"><br>
 <blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages.<br><br>It also gives a package maintainer almost total control on how the package is installed on the NAS.<br><br>The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it.<br><br>It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained and developed by edhongcy@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -239,7 +239,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/Readarr/Readarr><img src=images/OReadarr.png> Readarr (web)</a></b></h2><p>
-<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge"><br>
+<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge&logo=github"><br>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
@@ -250,7 +250,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png> RunLast (CLI)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-230224-blue?style=for-the-badge"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-230224-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -259,7 +259,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png> SABnzbd (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge&logo=github"><br>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -277,7 +277,7 @@
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png> sherpa (CLI)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sherpa?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sherpa?style=for-the-badge&logo=github"><br>
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br><br>
@@ -288,7 +288,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png> SickGear (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge&logo=github"><br>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -298,7 +298,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png> Sonarr (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge&logo=github"><br>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
@@ -309,7 +309,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png> SortMyQPKGs (OS)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sortmyqpkgs?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sortmyqpkgs?style=for-the-badge&logo=github"><br>
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -318,7 +318,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png> Tautulli (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge&logo=github"><br>
 <blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
@@ -366,7 +366,7 @@ sh /share/Public/sherpa.qpkg</pre><br><br>
 
 <tr valign="center"><td>
 <h2><b><a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png> Whisparr (web)</a></b></h2><p>
-<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-2.0.0.355-blue?style=for-the-badge"><br>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
