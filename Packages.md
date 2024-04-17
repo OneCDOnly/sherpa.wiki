@@ -139,7 +139,8 @@
 </td></tr>
 
 <tr valign="center"><td>
-<h2><b><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png> Mylar3 0.8.0 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png> Mylar3 (web)</a></b></h2><p>
+<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/mylar3/mylar3?style=for-the-badge"><br>
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
