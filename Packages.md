@@ -291,8 +291,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
-<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear 3.30.17 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
+<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?include_prereleases&style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7181</code><br>
@@ -301,8 +302,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
-<h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr (web) <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?include_prereleases&style=for-the-badge"></a></b></h2><p>
+<h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr (web)</a></b></h2><p>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
+<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?include_prereleases&style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
