@@ -1,4 +1,4 @@
-<table border="0">
+<table>
 
 <tr><td>
 <h2><a href=https://www.clamav.net><img src=images/ClamAV.png> ClamAV (OS)</a></h2><p>
