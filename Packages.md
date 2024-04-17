@@ -99,8 +99,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/Casvt/Kapowarr><img src=images/Kapowarr.png></td><td>
-<h2><b><a href=https://github.com/Casvt/Kapowarr>Kapowarr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Casvt/Kapowarr><img src=images/Kapowarr.png> Kapowarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/casvt/kapowarr?style=for-the-badge"><br>
 <blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -110,8 +109,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png></td><td>
-<h2><b><a href=https://lazylibrarian.gitlab.io>LazyLibrarian (web)</a></b></h2><p>
+<h2><b><a href=https://lazylibrarian.gitlab.io><img src=images/LazyLibrarian.png>LazyLibrarian (web)</a></b></h2><p>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
@@ -120,8 +118,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/Lidarr/Lidarr><img src=images/OLidarr.png></td><td>
-<h2><b><a href=https://github.com/Lidarr/Lidarr>Lidarr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Lidarr/Lidarr><img src=images/OLidarr.png> Lidarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/lidarr/lidarr?style=for-the-badge"><br>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -132,8 +129,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td>
-<h2><b><a href=https://github.com/pymedusa/Medusa>Medusa (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png> Medusa (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/pymedusa/medusa?style=for-the-badge"><br>
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -143,8 +139,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png></td><td>
-<h2><b><a href=https://github.com/mylar3/mylar3>Mylar3 0.8.0 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/mylar3/mylar3><img src=images/Mylar3.png> Mylar3 0.8.0 (web)</a></b></h2><p>
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
@@ -154,8 +149,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://nzbget.net><img src=images/NZBGet.png></td><td>
-<h2><b><a href=https://nzbget.net>NZBGet (web)</a></b></h2><p>
+<h2><b><a href=https://nzbget.net><img src=images/NZBGet.png> NZBGet (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-21.1-blue?style=for-the-badge"><br>
 <blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
