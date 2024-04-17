@@ -52,7 +52,8 @@
 </td></tr>
 
 <tr valign="center"><td>
-<h2><b><a href=https://github.com/nicolargo/glances><img src=images/Glances.png> Glances (web)</a></b></h2><p>
+<a href=https://github.com/nicolargo/glances><img src=images/Glances.png>
+<h2><b><a href=https://github.com/nicolargo/glances><img src=images/Glances.png> Glances (web)</b></h2></a><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=for-the-badge&logo=github"><br>
 <blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
