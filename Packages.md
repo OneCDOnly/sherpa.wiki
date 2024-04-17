@@ -130,9 +130,10 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Lidarr/Lidarr><img src=images/OLidarr.png></td><td>
-<h2><b><a href=https://github.com/Lidarr/Lidarr>Lidarr 2.2.5.4141 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Lidarr/Lidarr>Lidarr (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/lidarr/lidarr?style=for-the-badge"><br>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
-<sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
+<sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8686</code><br>
@@ -141,7 +142,8 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/pymedusa/Medusa><img src=images/OMedusa.png></td><td>
-<h2><b><a href=https://github.com/pymedusa/Medusa>Medusa 1.0.21 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/pymedusa/Medusa>Medusa (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/pymedusa/medusa?style=for-the-badge"><br>
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
