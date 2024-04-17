@@ -17,7 +17,7 @@
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
 <h2><b><a href=https://dev.deluge-torrent.org>Deluge server (CLI)</a></b></h2><p>
 <blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
-<sub><img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -28,7 +28,7 @@
 <a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td>
 <h2><b><a href=https://dev.deluge-torrent.org>Deluge UI (web)</a></b></h2><p>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
-<sub><img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
@@ -249,7 +249,7 @@
 <a href=https://github.com/Readarr/Readarr><img src=images/OReadarr.png></td><td>
 <h2><b><a href=https://github.com/Readarr/Readarr>Readarr (web)</a></b></h2><p>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
-<sub><img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge"><br>
+<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
@@ -270,7 +270,7 @@
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td>
 <h2><b><a href=https://sabnzbd.org/wiki>SABnzbd (web)</a></b></h2><p>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
-<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8900</code><br>
@@ -290,7 +290,7 @@
 <a href=https://github.com/OneCDOnly/sherpa><img src=images/sherpa.png></td><td>
 <h2><b><a href=https://github.com/OneCDOnly/sherpa>sherpa (CLI)</a></b></h2><p>
 <blockquote>A mini-package-manager to install various 3rd-party apps into QNAP NAS.</blockquote>
-<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sherpa?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sherpa?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br><br>
 </td></tr>
@@ -299,7 +299,7 @@
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
 <h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
-<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7181</code><br>
@@ -310,7 +310,7 @@
 <a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
 <h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr (web)</a></b></h2><p>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
-<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge"><br>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
