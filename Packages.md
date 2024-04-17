@@ -1,9 +1,7 @@
 <table border="0">
 
 <tr valign="center"><td>
-<a href=https://www.clamav.net><img src=images/ClamAV.png></a>
-</td><td>
-<h2><a href=https://www.clamav.net>ClamAV (OS)</a></h2><p>
+<h2><a href=https://www.clamav.net><img src=images/ClamAV.png> ClamAV (OS)</a></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge"><br>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
@@ -14,8 +12,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png></td><td>
-<h2><b><a href=https://dev.deluge-torrent.org>Deluge server (CLI)</a></b></h2><p>
+<h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png> Deluge server (CLI)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
 <blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
@@ -25,8 +22,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png></td><td>
-<h2><b><a href=https://dev.deluge-torrent.org>Deluge UI (web)</a></b></h2><p>
+<h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png>Deluge UI (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge"><br>
 <blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
@@ -37,8 +33,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<a href=https://github.com/muesli/duf><img src=images/duf.png></td><td>
-<h2><b><a href=https://github.com/muesli/duf>duf (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/muesli/duf><img src=images/duf.png> duf (CLI)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-0.8.1-blue?style=for-the-badge"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><img src=images/note.png></sub>This package is built from developer-compiled executables on GitHub.<br>
