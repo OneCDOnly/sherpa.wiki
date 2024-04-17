@@ -305,11 +305,14 @@
 <sub><img src=images/note.png></sub>This package is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br><br>
 <sub><img src=images/code.png></sub>Install with:
-<code>curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg; sh /share/Public/sherpa.qpkg</code><br><br>
-```
-curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg
+<code>
+curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
 sh /share/Public/sherpa.qpkg
-```
+</code><br><br>
+<pre>
+curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
+sh /share/Public/sherpa.qpkg
+</pre><br><br>
 </td></tr>
 
 <tr valign="center"><td>
