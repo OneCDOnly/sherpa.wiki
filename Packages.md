@@ -191,7 +191,8 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png> Par2 0.8.1 (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/Parchive/par2cmdline><img src=images/Par2.png> Par2 (CLI)</a></b></h2><p>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.8.1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
 <sub><img src=images/limitation.png></sub>x19 & x86 NAS-architectures only.<br>
@@ -201,7 +202,8 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/animetosho/par2cmdline-turbo><img src=images/Par2.png> Par2turbo 1.1.0 (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/animetosho/par2cmdline-turbo><img src=images/Par2.png> Par2turbo (CLI)</a></b></h2><p>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-1.1.0-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>This is a simple fork of par2cmdline which replaces core computation routines with ParPar’s processing backend, improving par2cmdline’s performance on x86/ARM platforms.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained by @QNAP_Stephane.<br>
 <sub><img src=images/limitation.png></sub>arm64, x31, x41 & x86-64 NAS-architectures only.<br>
