@@ -244,8 +244,9 @@
 
 <tr valign="center"><td>
 <a href=https://github.com/Readarr/Readarr><img src=images/OReadarr.png></td><td>
-<h2><b><a href=https://github.com/Readarr/Readarr>Readarr 0.3.23.2506 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Readarr/Readarr>Readarr (web)</a></b></h2><p>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
+<sub><img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitLab, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
@@ -264,8 +265,9 @@
 
 <tr valign="center"><td>
 <a href=https://sabnzbd.org/wiki><img src=images/sabnzbd.png></td><td>
-<h2><b><a href=https://sabnzbd.org/wiki>SABnzbd 4.2.3 (web)</a></b></h2><p>
+<h2><b><a href=https://sabnzbd.org/wiki>SABnzbd (web)</a></b></h2><p>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
+<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8900</code><br>
@@ -293,7 +295,7 @@
 <a href=https://github.com/SickGear/SickGear/wiki><img src=images/OSickGear.png></td><td>
 <h2><b><a href=https://github.com/SickGear/SickGear/wiki>SickGear (web)</a></b></h2><p>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
-<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?include_prereleases&style=for-the-badge"><br>
+<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>7181</code><br>
@@ -304,7 +306,7 @@
 <a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png></td><td>
 <h2><b><a href=https://github.com/Sonarr/Sonarr>Sonarr (web)</a></b></h2><p>
 <blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
-<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?include_prereleases&style=for-the-badge"><br>
+<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge"><br>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
