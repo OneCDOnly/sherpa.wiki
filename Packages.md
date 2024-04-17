@@ -219,7 +219,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<h2><b><a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png>  qBittorrent (web)</a></b></h2><p>
+<h2><b><a href=https://www.qbittorrent.org/><img src=images/OqBittorrent.png> qBittorrent (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.5.4-blue?style=for-the-badge"><br>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
@@ -229,7 +229,7 @@
 </td></tr>
 
 <tr valign="center"><td>
-<h2><b><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.gif> QDK (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/qnap-dev/QDK><img src=images/QDK.png> QDK (CLI)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/qnap-dev/qdk?style=for-the-badge"><br>
 <blockquote>QDK is used to build QPKG files/applications for QNAP Turbo NAS. A QPKG file makes it easy for anyone to install and remove packages.<br><br>It also gives a package maintainer almost total control on how the package is installed on the NAS.<br><br>The major design goal of QDK is to make it easy for the package maintainer to create simple QPKG files and at the same time also support more advanced packages.<br><br>QDK started out as a simple modification of the first official release of the QPKG SDK, but now supersedes it.<br><br>It includes many new features like architecture check at installation, support for digital signatures, different compression algorithms, a comprehensive option to check that other required QPKG packages are installed (or that conflicting packages are not installed), and a powerful build script.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained and developed by edhongcy@GitHub.<br>
