@@ -12,27 +12,6 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-server.png> Deluge server (CLI)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge&logo=pkgsrc"><br>
-<blockquote>In Thinclient mode a Deluge daemon handles all the BitTorrent activity and is able to run on headless machines with the user-interfaces connecting remotely from any other platform.</blockquote>
-<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
-<sub><img src=images/note.png></sub>Use the <b><a href=https://dev.deluge-torrent.org>Deluge UI</a></b> web client to connect to this server.<br>
-<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-server</code><br><br>
-</td></tr>
-
-<tr><td>
-<h2><b><a href=https://dev.deluge-torrent.org><img src=images/Deluge-web.png> Deluge UI (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-2.1.1-blue?style=for-the-badge&logo=pkgsrc"><br>
-<blockquote>A fully-featured cross-platform ​BitTorrent client.<br><br>It is ​Free Software, licensed under the ​GNU GPLv3+ and adheres to ​freedesktop standards enabling it to work across many desktop environments.</blockquote>
-<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
-<sub><img src=images/note.png></sub>This is the web client to connect to a local or remote <b><a href=https://dev.deluge-torrent.org>Deluge server</a></b> instance.<br>
-<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
-<sub><img src=images/net.png></sub>HTTP port: <code>8112</code>, login password: <code>deluge</code><br>
-<sub><img src=images/code.png></sub>Install with: <code>sherpa install deluge-web</code><br><br>
-</td></tr>
-
-<tr><td>
 <h2><b><a href=https://github.com/muesli/duf><img src=images/duf.png> duf (CLI)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.8.1-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
