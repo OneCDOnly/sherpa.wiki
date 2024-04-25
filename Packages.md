@@ -131,10 +131,11 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://nzbget.net><img src=images/NZBGet.png> NZBGet (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-21.1-blue?style=for-the-badge&logo=pkgsrc"><br>
+<h2><b><a href=https://nzbget.com><img src=images/NZBGet.png> NZBGet (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/nzbgetcom/nzbget?style=for-the-badge&logo=github"><br>
 <blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
-<sub><img src=images/note.png></sub>This package is installed through Entware.<br>
+<sub><img src=images/note.png></sub>This package is maintained and developed by nzbget@nzbget.com<br>
+<sub><img src=images/note.png></sub>Support is available <a href=https://github.com/nzbgetcom/nzbget>here</a><br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>6789</code>, login username: <code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><br><br>

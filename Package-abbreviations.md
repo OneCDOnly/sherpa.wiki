@@ -17,7 +17,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | OLidarr | `li` `lid` `olid` `lidar` `lidarr` `olidarr` |
 | OMedusa | `om` `med` `omed` `medusa` `omedusa` |
 | Mylar3 | `my` `myl` `mylar` `mylar3` |
-| NZBGet | `ng` `nzb` `nzbg` `nget` `nzbget` |
+| nzbget | `ng` `nzb` `nzbg` `nget` `nzbget` |
 | NZBHydra2 | `nh` `hy` `nzbh` `hydra` `hydra2` `nzbhydra` `nzbhydra2` |
 | nzbToMedia | `n2` `nt` `nzb2` `nzb2m` `nzbto` `nzbtom` `nzbtomedia` |
 | OliveTin | `ot` `otin` `olive` `olivet` `olivetin` |
