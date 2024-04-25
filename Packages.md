@@ -133,9 +133,9 @@
 <tr><td>
 <h2><b><a href=https://nzbget.com><img src=images/NZBGet.png> NZBGet (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/nzbgetcom/nzbget?style=for-the-badge&logo=github"><br>
-<blockquote>A binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.</blockquote>
+<blockquote>NZBGet is a binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.<br><br>NZBGet can run on almost any device - classic PC, NAS, media player, SAT-receiver, WLAN-router, etc. The download area provides precompiled binaries for Windows, macOS, and Linux. For other platforms the program can be compiled from sources.<br><br>This is a fork of the original NZBGet project formerly maintained by <a href=https://github.com/hugbug>hugbug</a>. The nzbget.com project is an extension of the original, and is maintained in honor of and with respect to its maintainer of many years. We hope to continue where the <a href=https://github.com/hugbug>hugbug</a> left off by providing a useful downloader for the benefit of the Usenet community.</blockquote>
 <sub><img src=images/note.png></sub>This package is maintained and developed by nzbget@nzbget.com<br>
-<sub><img src=images/note.png></sub>Support is available <a href=https://github.com/nzbgetcom/nzbget>here</a><br>
+<sub><img src=images/note.png></sub>Support is available <a href=https://github.com/nzbgetcom/nzbget>here</a>.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>6789</code>, login username: <code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbget</code><br><br>
