@@ -8,11 +8,11 @@ Good news!
 
 - A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet from-scratch. We'll backup (and restore) the original `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf`.
 
-To upgrade from the sherpa NZBGet QPKG requires some manual work. Suggest waiting until your download queue is empty before upgrading.
+Due-to differences between the old and new QPKGs, upgrading to the new QPKG requires some manual work. Suggest waiting until your NZBGet download queue is empty before upgrading.
 
 When you're ready, follow the commands below.
 
-First, the original sherpa NZBGet QPKG must be backed-up and uninstalled:
+First, backup the original configuration, then uninstall the existing NZBGet QPKG:
 ```
 /etc/init.d/nzbget.sh backup;
 /etc/init.d/nzbget.sh stop;
@@ -30,4 +30,4 @@ tar -zvxf $(getcfg SHARE_DEF defVolMP -f /etc/config/def_share.info)/.qpkg_confi
 ```
 That's all!
 
-From here, you'll need to configure the new QPKG via the web UI. Good luck!
+From here, you'll need to configure the new QPKG via the web UI. Use the restored `config.ini` file if you need to see your previous settings. Good luck!
