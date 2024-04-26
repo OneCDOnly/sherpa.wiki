@@ -10,7 +10,8 @@ Good news!
 > [!WARNING]
 > A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet from-scratch. We'll backup (and restore) the original `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf`.
 
-Due-to differences between the old and new QPKGs, upgrading to the new QPKG requires some manual work. Suggest waiting until your NZBGet download queue is empty before upgrading.
+> [!CAUTION]
+> Due-to differences between the old and new QPKGs, upgrading to the new QPKG requires some manual work. Suggest waiting until your NZBGet download queue is empty before upgrading.
 
 When you're ready, follow the commands below.
 
@@ -37,4 +38,4 @@ From here, you'll need to configure the new QPKG via the web UI.
 > [!TIP]
 > Use the restored `config.ini` file if you need to refer to your previous settings.
 
-If you have any issues, I'm here to help. [Create a new issue](https://github.com/OneCDOnly/sherpa/issues/new), and we'll fix it. :)
+If you have any issues, I'm here to help. [Create a new issue](https://github.com/OneCDOnly/sherpa/issues/new), and we'll fix it together. :)
