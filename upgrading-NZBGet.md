@@ -16,7 +16,19 @@ First, the original sherpa NZBGet QPKG must be backed-up and uninstalled:
 $(getcfg NZBGet Install_Path -f /etc/config/qpkg.conf)/.uninstall.sh;
 rmcfg NZBGet -f /etc/config/qpkg.conf;
 ```
-Now, let's install the new NZBGet QPKG:
+Now, install the new NZBGet QPKG, then deactivate it:
 ```
 sherpa install nzbget
+sherpa stop nzbget
+```
+Then, restore the configuration file:
+```
+cd $(getcfg NZBGet Install_path -f /etc/config/qpkg.conf)/nzbget
+tar -zvxf $(getcfg SHARE_DEF defVolMP -f /etc/config/def_share.info)/.qpkg_config_backup/NZBGet.config.tar.gz './config.ini'
+mv nzbget.conf nzbget.conf.orig
+mv config.ini nzbget.conf
+```
+Finally, start NZBGet:
+```
+sherpa start nzbget
 ```
