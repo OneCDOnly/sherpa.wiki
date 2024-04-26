@@ -1,8 +1,6 @@
 ![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
 
-Good news!
-
-- There's a new developer-created QPKG for the [current NZBGet fork](https://github.com/nzbgetcom/nzbget), and sherpa will now manage this one instead of the native sherpa QPKG. This means we'll have access to the latest NZBGet version, and all the new features and bugfixes contained-within.
+There's a new developer-created QPKG for the [current NZBGet fork](https://github.com/nzbgetcom/nzbget), and sherpa will now manage this one instead of the native sherpa QPKG. This means we'll have access to the latest NZBGet version, and all the new features and bugfixes contained-within.
 
 - The original sherpa QPKG version is `240426` and the new QPKG version is `24.0`.
 
