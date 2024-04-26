@@ -154,7 +154,7 @@
 <tr><td>
 <h2><b><a href=https://github.com/clinton-hall/nzbToMedia><img src=images/nzbToMedia.png> nzbToMedia (CLI)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/clinton-hall/nzbtomedia?style=for-the-badge&logo=github"><br>
-<blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS.</blockquote>
+<blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS. This script is based on sabToSickBeard (written by Nic Wolfe and supplied with SickBeard).</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install nzbtomedia</code><br><br>
