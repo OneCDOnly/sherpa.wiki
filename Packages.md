@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
+
 <table>
 
 <tr><td>
