@@ -25,8 +25,7 @@ Then, restore the configuration file:
 ```
 cd $(getcfg NZBGet Install_path -f /etc/config/qpkg.conf)/nzbget
 tar -zvxf $(getcfg SHARE_DEF defVolMP -f /etc/config/def_share.info)/.qpkg_config_backup/NZBGet.config.tar.gz './config.ini'
-mv nzbget.conf nzbget.conf.orig
-mv config.ini nzbget.conf
+mv nzbget.conf nzbget.conf.orig && mv config.ini nzbget.conf
 ```
 Finally, start NZBGet:
 ```
