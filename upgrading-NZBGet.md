@@ -2,11 +2,11 @@
 
 Good news!
 
-- There's a new developer-created QPKG for the [current NZBGet fork](https://github.com/nzbgetcom/nzbget), and sherpa will offer this one instead of the native sherpa QPKG. This means we'll have access to the latest NZBGet version and all the new features and bugfixes contained-within.
+- There's a new developer-created QPKG for the [current NZBGet fork](https://github.com/nzbgetcom/nzbget), and sherpa will now manage this one instead of the native sherpa QPKG. This means we'll have access to the latest NZBGet version and all the new features and bugfixes contained-within.
 
 - The downside is the new QPKG service-script contains only the standard init functions. So, the `backup`, `restore`, `clean`, `status`, etc... functions are no-longer available. Not a big deal. :)
 
-- A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet from-scratch. We'll backup the original `config.ini` anyway.
+- A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet from-scratch. We'll backup (and restore) the original `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf`.
 
 To upgrade from the sherpa NZBGet QPKG requires some manual work. Suggest waiting until your download queue is empty before upgrading.
 
