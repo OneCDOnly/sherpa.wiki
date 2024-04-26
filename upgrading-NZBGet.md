@@ -21,7 +21,7 @@ rmcfg NZBGet -f /etc/config/qpkg.conf;
 ```
 Now, install the new NZBGet QPKG:
 ```
-sherpa install nzbget
+sherpa install nzbget;
 ```
 Then, restore the original configuration file:
 ```
@@ -30,4 +30,4 @@ tar -zvxf $(getcfg SHARE_DEF defVolMP -f /etc/config/def_share.info)/.qpkg_confi
 ```
 That's all!
 
-From here, you'll need to configure the new QPKG via the web UI. Use the restored `config.ini` file if you need to see your previous settings. Good luck!
+From here, you'll need to configure the new QPKG via the web UI. Use the restored `config.ini` file if you need to refer to your previous settings. Good luck!
