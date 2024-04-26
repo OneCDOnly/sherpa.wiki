@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/page_status-needs_review-orange?style=for-the-badge)
+
 `status`
 
 `rebuild`
