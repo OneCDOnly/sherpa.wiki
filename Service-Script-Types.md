@@ -1,19 +1,21 @@
+![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
+
 An attempt to define the types of service-script required to support <b>sherpa</b> packaged applications:
 
 - <h2>type 0 (or unspecified)</h2>
-    <blockquote>Application is bundled within QPKG. Called as-required. No TCP ports. Is usually made available to QTS via syminks.</blockquote><b>Examples:</b> Entware, inxi, Par2, Par2turbo, sha3sum, SortMyQPKGs, Unrar<br><br>
+    <blockquote>Application is bundled within developer-maintained QPKG. Static release. Called on-demand. No TCP ports. Is usually made available to QTS via syminks.</blockquote><b>Examples:</b> Entware, inxi, Par2, Par2turbo, sha3sum, SortMyQPKGs, Unrar<br><br>
 
 - <h2>type 1</h2>
     <blockquote>Application source is pulled/updated from an online repository before every start. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Examples:</b> HeadPhones, LazyLibrarian, Medusa, Mylar3, SABnzbd, SickGear, Watcher3, Kapowarr, Tautulli<br><br>
 
 - <h2>type 2</h2>
-    <blockquote>Application source is pulled/updated from an online repository before every start. Called as-required. No TCP ports. Offers online scripts to be run locally via an interpreter. Backup supported.</blockquote><b>Example:</b> nzbToMedia<br><br>
+    <blockquote>Application source is pulled/updated from an online repository before every start. Called on-demand. No TCP ports. Offers online scripts to be run locally via an interpreter. Backup supported.</blockquote><b>Example:</b> nzbToMedia<br><br>
 
 - <h2>type 3</h2>
-    <blockquote>Application is installed from Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.</blockquote><b>Examples:</b> NZBGet, qBittorrent, Transmission<br><br>
+    <blockquote>Application is installed from Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.</blockquote><b>Examples:</b> qBittorrent, Transmission<br><br>
 
 - <h2>type 4</h2>
-    <blockquote>Application is installed from Entware. Called as-required. No TCP ports. Backup unsupported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.</blockquote><b>Example:</b> ClamAV<br><br>
+    <blockquote>Application is installed from Entware. Called on-demand. No TCP ports. Backup unsupported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.</blockquote><b>Example:</b> ClamAV<br><br>
 
 - <h2>type 5</h2>
     <blockquote>Application release archive is pulled/updated from an online repository. Has a daemon. Has TCP ports that can be queried. Backup supported.</blockquote><b>Examples:</b> OliveTin, Sonarr, Lidarr, Readarr<br><br>
@@ -22,7 +24,10 @@ An attempt to define the types of service-script required to support <b>sherpa</
     <blockquote>Application is installed from PyPI. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup may be supported.</blockquote><b>Examples:</b> Glances, pyLoad, WebSSH<br><br>
 
 - <h2>type 7</h2>
-    <blockquote>Application is installed from PyPI. Called as-required with a language interpreter. No TCP ports. Backup unsupported.</blockquote><b>Example:</b> gpt-engineer<br><br>
+    <blockquote>Application is installed from PyPI. Called on-demand with a language interpreter. No TCP ports. Backup unsupported.</blockquote><b>Example:</b> gpt-engineer<br><br>
 
 - <h2>type 8</h2>
     <blockquote>A mix of type 1 and type 5: application release archive is pulled/updated from an online repository. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Examples:</b> NZBHydra2<br><br>
+
+- <h2>type 9</h2>
+    <blockquote>Application is bundled within developer-maintained QPKG. Static release. Has a daemon. Has TCP ports that can be queried. Backup unsupported.</blockquote><b>Examples:</b> NZBGet<br><br>
