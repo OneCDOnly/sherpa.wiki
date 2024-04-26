@@ -15,7 +15,7 @@ Good news!
 
 When you're ready, follow the commands below.
 
-1. First, backup the original configuration, then uninstall the existing NZBGet QPKG:
+1. First, backup the original settings file, then uninstall the existing NZBGet QPKG:
 ```
 /etc/init.d/nzbget.sh backup;
 /etc/init.d/nzbget.sh stop;
@@ -26,7 +26,7 @@ rmcfg NZBGet -f /etc/config/qpkg.conf;
 ```
 sherpa install nzbget;
 ```
-3. Then, restore the original configuration file:
+3. Then, restore the original settings file:
 ```
 cd $(getcfg NZBGet Install_path -f /etc/config/qpkg.conf)/nzbget;
 tar -zvxf $(getcfg SHARE_DEF defVolMP -f /etc/config/def_share.info)/.qpkg_config_backup/NZBGet.config.tar.gz './config.ini';
