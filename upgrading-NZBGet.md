@@ -8,7 +8,7 @@ Good news!
 > The downside is the new QPKG service-script contains only the standard init functions. So, the `backup`, `restore`, `clean`, `status`, etc... functions are no-longer available. Not a big deal. :)
 
 > [!WARNING]
-> A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet from-scratch. We'll backup (and restore) the original `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf`.
+> A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet application from-scratch. We'll backup (and restore) the original settings file `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf`.
 
 > [!CAUTION]
 > Due-to differences between the old and new QPKGs, upgrading to the new QPKG requires some manual work. Suggest waiting until your NZBGet download queue is empty before upgrading.
