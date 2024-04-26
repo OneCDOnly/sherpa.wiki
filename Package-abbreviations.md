@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
+
 These abbreviations are recognised by **sherpa** and may be used in-place of each [package name](Packages):
 
 | package name | acceptable abbreviations |
