@@ -1,4 +1,4 @@
-![Static Badge](https://img.shields.io/badge/page_status-under%20construction%2C%20please%20ignore-orange?style=for-the-badge)
+![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
 
 Good news!
 
