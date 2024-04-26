@@ -38,4 +38,4 @@ From here, you'll need to configure the new QPKG via the web UI.
 > [!TIP]
 > Use the restored `config.ini` file if you need to refer to your previous settings.
 
-If you have any issues, I'm here to help. [Create a new issue](https://github.com/OneCDOnly/sherpa/issues/new), and we'll fix it together. :)
+If you have any issues, I'm here to help. [Create a new issue](https://github.com/OneCDOnly/sherpa/issues/new), and we'll fix it together. 🤓
