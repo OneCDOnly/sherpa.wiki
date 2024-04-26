@@ -284,7 +284,7 @@ sh /share/Public/sherpa.qpkg</pre><br>
 <tr><td>
 <h2><b><a href=https://github.com/Sonarr/Sonarr><img src=images/OSonarr.png> Sonarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge&logo=github"><br>
-<blockquote>an Internet PVR for Usenet and Torrents.</blockquote>
+<blockquote>Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
@@ -304,7 +304,7 @@ sh /share/Public/sherpa.qpkg</pre><br>
 <tr><td>
 <h2><b><a href=https://github.com/Tautulli/Tautulli><img src=images/OTautulli.png> Tautulli (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge&logo=github"><br>
-<blockquote>A Python based monitoring and tracking tool for Plex Media Server.</blockquote>
+<blockquote>A python based web application for monitoring, analytics and notifications for <a href=https://plex.tv>Plex Media Server</a>.<br><br>This project is based on code from <a href=https://github.com/rembo10/headphones>Headphones</a> and <a href=https://github.com/ecleese/plexWatchWeb>PlexWatchWeb</a>.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
@@ -314,7 +314,7 @@ sh /share/Public/sherpa.qpkg</pre><br>
 <tr><td>
 <h2><b><a href=https://transmissionbt.com><img src=images/OTransmission.png> Transmission (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.3-blue?style=for-the-badge&logo=pkgsrc"><br>
-<blockquote>A fast, easy and free Bittorrent client for macOS, Windows and Linux.</blockquote>
+<blockquote>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client. Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
 <sub><img src=images/note.png></sub>This package is installed through Entware.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>9991</code><br>
@@ -354,7 +354,7 @@ sh /share/Public/sherpa.qpkg</pre><br>
 <tr><td>
 <h2><b><a href=https://github.com/Whisparr/Whisparr><img src=images/OWhisparr.png> Whisparr (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
-<blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.</blockquote>
+<blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available. Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
 <sub><img src=images/note.png></sub>This package pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><img src=images/limitation.png></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.4.1-and-later only.<br>
