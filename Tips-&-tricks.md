@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/page_status-needs_review-orange?style=for-the-badge)
+
 Something a little more involved:
 
 ```
@@ -8,7 +10,6 @@ Package abbreviations can be used. Let's shorten all those package names to:
 ```
 sherpa restart ll nzbg upgrade trans my install sg restart nzb2
 ```
-
 
 For a list of all actions, see: [Actions](Actions), or type:
 ```

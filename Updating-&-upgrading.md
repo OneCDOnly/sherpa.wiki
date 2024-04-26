@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
+
 * When packages are available for upgrade, you'll see a notification like this:
 
 ![screenshot of upgrade notification](images/packages-upgradable-screenshot.png)

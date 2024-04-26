@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
+
 Actions may be specified in any order and any number of times, but the order they will be processed by **sherpa** is shown below:
 
 |action|package class|processing order
