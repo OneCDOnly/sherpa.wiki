@@ -3,7 +3,6 @@
 ![logo](images/sherpa.wiki.png)
 sherpa: a mini-package-manager for QNAP NAS
 ============================================
-
 [![Latest Release](https://img.shields.io/github/v/release/OneCDOnly/sherpa?logo=github&label=latest%20release)](https://github.com/OneCDOnly/sherpa/releases/latest) ![Static Badge](https://img.shields.io/badge/release_status-beta-orange?logo=github) ![Project Launch](https://img.shields.io/date/1494050732?logo=github&label=project%20launch)
 
 The world's first multi-action CLI package-manager!
@@ -20,7 +19,6 @@ Package management via **sherpa** provides features like easy application backup
 <b>[Click here for installable packages](Packages)</b>
 
 The aim of this project is to support **all** QNAP NAS models and **all** QTS & QuTS hero versions from v4.0-onward. Please advise if you encounter any errors when running it on your NAS.
-
 ## Installation
 - [SSH](https://www.qnap.com/en/how-to/faq/article/how-do-i-access-my-qnap-nas-using-ssh) into your NAS, and install the QPKG manually at the command-prompt:
 ```
