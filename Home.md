@@ -28,13 +28,13 @@ sudo sh /share/Public/sherpa.qpkg
 ## Usage
 - At the command-prompt, run:
 ```
-$ sudo sherpa
+sudo sherpa
 ```
 ... and follow the help from there.
 
 If `sudo` is unavailable in your version of QTS, [SSH](https://www.qnap.com/en/how-to/faq/article/how-do-i-access-my-qnap-nas-using-ssh) into your NAS as the 'admin' user instead, and run:
 ```
-# sherpa
+sherpa
 ```
 If you have suggestions, advice, comments or concerns, please either create a new [issue](https://github.com/OneCDOnly/sherpa/issues/new), or you are most welcome to start a new [discussion](https://github.com/OneCDOnly/sherpa/discussions/new/choose) topic.
 
