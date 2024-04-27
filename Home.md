@@ -1,7 +1,6 @@
 ![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
 
 ![logo](images/sherpa.wiki.png)
-
 sherpa: a mini-package-manager for QNAP NAS
 ============================================
 
