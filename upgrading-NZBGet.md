@@ -2,6 +2,8 @@
 
 There's a new developer-created QPKG for the [current NZBGet fork](https://github.com/nzbgetcom/nzbget), and sherpa will now manage this one instead of the native sherpa QPKG. This means we'll have access to the latest NZBGet version, and all the new features and bugfixes contained-within.
 
+The notes shown below are only required if you're upgrading from the sherpa NZBGet QPKG to the new developer QPKG. If you didn't have NZBGet installed before, it's safe to ignore all this and install NZBGet in the usual way.
+
 > [!NOTE]
 > The final sherpa QPKG version is `240426` and the new developer's QPKG version is `24.0`.
 
@@ -18,7 +20,7 @@ There's a new developer-created QPKG for the [current NZBGet fork](https://githu
 >
 > Suggest waiting until your NZBGet download queue is empty before upgrading.
 
-When you're ready, follow the commands below.
+When you're ready, follow the commands below:
 
 1. First, backup the original settings file, then uninstall the existing NZBGet QPKG:
 ```
