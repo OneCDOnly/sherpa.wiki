@@ -28,7 +28,7 @@ sudo sh /share/Public/sherpa.qpkg
 ## Usage
 - At the command-prompt, run:
 ```
-sudo sherpa
+$ sudo sherpa
 ```
 ... and follow the help from there.
 
