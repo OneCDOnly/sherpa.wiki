@@ -2,15 +2,16 @@
 
 There's a new developer-created QPKG for the [current NZBGet fork](https://github.com/nzbgetcom/nzbget), and sherpa will now manage this one instead of the native sherpa QPKG. This means we'll have access to the latest NZBGet version, and all the new features and bugfixes contained-within.
 
-- The original sherpa QPKG version is `240426` and the new QPKG version is `24.0`.
-
 > [!NOTE]
-> The downside is the new QPKG service-script contains only the standard init functions. So, the `backup`, `restore`, `clean`, `status`, etc... functions are no-longer available. Not a big deal. :)
+> The final sherpa QPKG version is `240426` and the new developer's QPKG version is `24.0`.
 
 > [!WARNING]
-> A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet application from-scratch. We'll backup (and restore) the original settings file `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf` and has the same structure as `config.ini`.
+> The downside is the new QPKG service-script contains only the standard init functions. So, the `backup`, `restore`, `clean`, `status`, etc... functions are no-longer available. Not a big deal. :)
 
 > [!CAUTION]
+> A bigger deal is the `config.ini` from the original NZBGet has several settings incompatible with the new QPKG, so you'll need to setup the new NZBGet application from-scratch. We'll backup (and restore) the original settings file `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf` and has the same structure as `config.ini`.
+
+> [!IMPORTANT]
 > Due-to differences between the old and new QPKGs, upgrading to the new QPKG requires some manual work. Suggest waiting until your NZBGet download queue is empty before upgrading.
 
 When you're ready, follow the commands below.
