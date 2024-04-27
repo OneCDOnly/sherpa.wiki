@@ -16,7 +16,7 @@ The notes shown below are only required if you're upgrading from the sherpa NZBG
 > We'll backup (and restore) the original settings file `config.ini` anyway so it can be used as a reference. The new QPKG settings file is called `nzbget.conf` and has the same structure as `config.ini`.
 
 > [!IMPORTANT]
-> Due-to differences between the old and new QPKGs, upgrading to the new QPKG requires some manual work.
+> Due-to differences between the old and new QPKGs, upgrading to the new QPKG requires some manual work. Removal of the existing NZBGet QPKG **cannot** be done with sherpa.
 >
 > Suggest waiting until your NZBGet download queue is empty before upgrading.
 
