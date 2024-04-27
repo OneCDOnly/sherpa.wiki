@@ -7,7 +7,6 @@ sherpa: a mini-package-manager for QNAP NAS
 
 [![Latest Release](https://img.shields.io/github/v/release/OneCDOnly/sherpa?logo=github&label=latest%20release)](https://github.com/OneCDOnly/sherpa/releases/latest) ![Static Badge](https://img.shields.io/badge/release_status-beta-orange?logo=github) ![Project Launch](https://img.shields.io/date/1494050732?logo=github&label=project%20launch)
 
-
 The world's first multi-action CLI package-manager!
 
 It's [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), and written entirely in [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).
@@ -23,32 +22,23 @@ Package management via **sherpa** provides features like easy application backup
 
 The aim of this project is to support **all** QNAP NAS models and **all** QTS & QuTS hero versions from v4.0-onward. Please advise if you encounter any errors when running it on your NAS.
 
-
 ## Installation
-
 - [SSH](https://www.qnap.com/en/how-to/faq/article/how-do-i-access-my-qnap-nas-using-ssh) into your NAS, and install the QPKG manually at the command-prompt:
 ```
 curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
 sudo sh /share/Public/sherpa.qpkg
 ```
-
 ## Usage
-
-
 - At the command-prompt, run:
-
 ```
 sudo sherpa
 ```
-
 ... and follow the help from there.
-
 
 If `sudo` is unavailable in your version of QTS, [SSH](https://www.qnap.com/en/how-to/faq/article/how-do-i-access-my-qnap-nas-using-ssh) into your NAS as the 'admin' user instead, and run:
 ```
 # sherpa
 ```
-
 If you have suggestions, advice, comments or concerns, please either create a new [issue](https://github.com/OneCDOnly/sherpa/issues/new), or you are most welcome to start a new [discussion](https://github.com/OneCDOnly/sherpa/discussions/new/choose) topic.
 
 This project is a community effort, and has been built with the combined efforts of many community members on the [QNAP](https://forum.qnap.com/viewtopic.php?f=320&t=132373) community forum. Thank you to everyone who has contributed. 🤓
