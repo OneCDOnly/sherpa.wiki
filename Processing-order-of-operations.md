@@ -7,12 +7,14 @@ Actions may be specified in any order and any number of times, but the order the
 `status`|all|first
 `rebuild`|all|
 `reassign`|all|
-`backup`|all|
 `stop`|dependents|
+`backup`|dependents|
 `disable`|dependents|
+`uninstall`|dependents|
 `stop`|independents|
+`backup`|independents|
 `disable`|independents|
-`uninstall`|all|
+`uninstall`|independents|
 `upgrade`|independents|
 `reinstall`|independents|
 `install`|independents|
