@@ -3,6 +3,16 @@
 <table>
 
 <tr><td>
+<h2><a href=https://github.com/morpheus65535/bazarr><img src=images/Bazarr.png> Bazarr (web)</a></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/morpheus65535/bazarr?style=for-the-badge&logo=github"><br>
+<blockquote>Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.<br><br>Be aware that Bazarr doesn't scan disk to detect series and movies: It only takes care of the series and movies that are indexed in Sonarr and Radarr.</blockquote>
+<sub><img src=images/note.png></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>6767</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install bazarr</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><a href=https://www.clamav.net><img src=images/ClamAV.png> ClamAV (OS)</a></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
@@ -337,7 +347,7 @@ sh /share/Public/sherpa.qpkg</pre><br>
 <h2><b><a href=https://github.com/barbequesauce/Watcher3><img src=images/OWatcher3.png> Watcher 3 (web)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
-<sub><img src=images/note.png></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup. However, this project has been discontinued, and is on its final version.<br>
+<sub><img src=images/note.png></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup. However, this project has been discontinued, and is the final version.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5070</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install watcher</code><br><br>
