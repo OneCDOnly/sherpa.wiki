@@ -334,6 +334,22 @@ sh /share/Public/sherpa.qpkg</pre><br>
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/Unmanic/unmanic><img src=images/Unmanic.png> Unmanic (web)</a></b></h2><p>
+<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/unmanic?style=for-the-badge&logo=python"><br>
+<blockquote>Unmanic is a simple tool for optimising your file library. You can use it to convert your files into a single, uniform format, manage file movements based on timestamps, or execute custom commands against a file based on its file size.<br><br>Simply configure Unmanic pointing it at your library and let it automatically manage that library for you.<br><br>Unmanic provides you with the following main functions:
+
+	A scheduler built in to scan your whole library for files that do not conform to your configured file presets. Files found requiring processing are then queued.
+    A file/directory monitor. When a file is modified, or a new file is added in your library, Unmanic is able to again test that against your configured file presets. Like the first function, if this file requires processing, it is added to a queue for processing.
+    A handler to manage running multiple file manipulation tasks at a time.
+    A Web UI to easily configure, manage and monitor the progress of your library optimisation.
+</blockquote>
+<sub><img src=images/note.png></sub>This QPKG installs packages from PyPI.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
+<sub><img src=images/net.png></sub>HTTP port: <code>8888</code><br>
+<sub><img src=images/code.png></sub>Install with: <code>sherpa install unmanic</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://www.rarlab.com/><img src=images/Unrar.png> Unrar (CLI)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-6.21_beta_1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The 'unrar' utility, for unpacking RAR files.</blockquote>

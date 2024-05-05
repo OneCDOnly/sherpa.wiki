@@ -39,6 +39,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | SortMyQPKGs | `sm` `smq` `smqs` `sort` `sortmy` `sortmine` `sortpackages` `sortmypackages` `sortmyqpkgs` |
 | OTautulli | `ta` `tt` `tau` `taut` `otaut` `tautulli` `otautulli` |
 | OTransmission | `tm` `tr` `ot` `trans` `otrans` `tmission` `transmission` `otransmission` |
+| Unmanic | `um` `unm` `unman` `manic` `unmanic` |
 | Unrar | `un` `unr` `unrar` |
 | OWatcher3 | `wt` `wat` `owat` `watch` `watcher` `owatcher` `watcher3` `owatcher` `owatcher3` |
 | WebSSH | `ws` `ssh` `web` `wssh` `webssh` |
