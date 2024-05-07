@@ -25,6 +25,7 @@ Actions may be specified in any order and any number of times, but the order the
 `enable`|independents|
 `restart`|independents|
 `start`|independents|
+`sign`|independents|
 `upgrade`|dependents|
 `reinstall`|dependents|
 `install`|dependents|
@@ -32,7 +33,7 @@ Actions may be specified in any order and any number of times, but the order the
 `disable-auto-upgrade`|dependents|
 `restore`|dependents|
 `clean`|dependents|
+`sign`|dependents|
 `enable`|dependents|
 `restart`|dependents|
-`start`|dependents|
-`sign`|all|last
+`start`|dependents|last
