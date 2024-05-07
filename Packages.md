@@ -284,7 +284,6 @@
 curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
 sh /share/Public/sherpa.qpkg;
 ```
-<br>
 </td></tr>
 
 <tr><td>
