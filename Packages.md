@@ -279,8 +279,13 @@
 <sub><img src=images/note.png></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with:<br>
-<pre>curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
-sh /share/Public/sherpa.qpkg;</pre><br>
+
+```
+curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
+sh /share/Public/sherpa.qpkg;
+```
+
+<br>
 </td></tr>
 
 <tr><td>
