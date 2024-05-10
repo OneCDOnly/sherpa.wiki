@@ -7,7 +7,7 @@ sherpa restart LazyLibrarian NZBGet upgrade Transmission Mylar3 install SickGear
 ```
 
 > [!TIP]
-> Package abbreviations can be used. Let's shorten all those package names to:
+> Package abbreviations may be used. Let's shorten all those package names to:
 > ```
 > sherpa restart ll nzbg upgrade trans my install sg restart nzb2
 > ```
