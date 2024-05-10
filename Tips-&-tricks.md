@@ -6,7 +6,7 @@ Something a little more involved:
 sherpa restart LazyLibrarian NZBGet upgrade Transmission Mylar3 install SickGear restart nzbToMedia
 ```
 
-> [!PROTIP]
+> [!TIP]
 > Package abbreviations can be used. Let's shorten all those package names to:
 > ```
 > sherpa restart ll nzbg upgrade trans my install sg restart nzb2
