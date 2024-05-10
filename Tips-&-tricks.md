@@ -6,10 +6,11 @@ Something a little more involved:
 sherpa restart LazyLibrarian NZBGet upgrade Transmission Mylar3 install SickGear restart nzbToMedia
 ```
 
-Package abbreviations can be used. Let's shorten all those package names to:
-```
-sherpa restart ll nzbg upgrade trans my install sg restart nzb2
-```
+> [!PROTIP]
+> Package abbreviations can be used. Let's shorten all those package names to:
+> ```
+> sherpa restart ll nzbg upgrade trans my install sg restart nzb2
+> ```
 
 For a list of all actions, see: [Actions](Actions), or type:
 ```
