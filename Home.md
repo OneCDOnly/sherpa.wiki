@@ -19,13 +19,13 @@ Package management via **sherpa** provides features like easy application backup
 <b>[Click here for installable packages](Packages)</b>
 
 The aim of this project is to support **all** QNAP NAS models and **all** QTS & QuTS hero versions from v4.0-onward. Please advise if you encounter any errors when running it on your NAS.
-## Installation
+## ![#c5f015](images/lime.png) Installation
 - [SSH](https://www.qnap.com/en/how-to/faq/article/how-do-i-access-my-qnap-nas-using-ssh) into your NAS, and install the QPKG manually at the command-prompt:
 ```
 curl -skL https://tinyurl.com/get-sherpa > /share/Public/sherpa.qpkg;
 sudo sh /share/Public/sherpa.qpkg;
 ```
-## Usage
+## ![#c5f015](images/lime.png) Usage
 - At the command-prompt, run:
 ```
 sudo sherpa
