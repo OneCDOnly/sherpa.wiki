@@ -7,7 +7,7 @@
 
 The world's first multi-action CLI package-manager!
 
-It's [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), and written entirely in [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).
+It's [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), and written entirely in [Bash 3.2](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).
 
 Package management via **sherpa** provides features like easy application backup, upgrading, service and daemon management, multi-threaded operation, self-checking and repair, and all operations may be automated via cron.
 
