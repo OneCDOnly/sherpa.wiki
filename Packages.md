@@ -105,7 +105,7 @@
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.0.0-blue?style=for-the-badge&logo=gitlab"><br>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><img src=images/note.png></sub>This QPKG pulls developer source-code from GitLab, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>5299</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
 </td></tr>
@@ -137,7 +137,7 @@
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><img src=images/note.png></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>8490</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install mylar</code><br><br>
 </td></tr>
@@ -321,7 +321,7 @@ sh /share/Public/sherpa.qpkg;
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge&logo=github"><br>
 <blockquote>A python based web application for monitoring, analytics and notifications for <a href=https://plex.tv>Plex Media Server</a>.<br><br>This project is based on code from <a href=https://github.com/rembo10/headphones>Headphones</a> and <a href=https://github.com/ecleese/plexWatchWeb>PlexWatchWeb</a>.</blockquote>
 <sub><img src=images/note.png></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>4141</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install tautulli</code><br><br>
 </td></tr>
