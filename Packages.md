@@ -75,7 +75,7 @@
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts><img src=images/IncreaseTimeouts.png> IncreaseTimeouts (OS)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-240126-blue?style=for-the-badge&logo=github"><br>
-<blockquote>Increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.</blockquote>
+<blockquote>Increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.<br><br>This modification should only be needed on low-resource NAS that take a while to boot.</blockquote>
 <sub><img src=images/note.png></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/limitation.png></sub>QTS 4.3.0-and-later only.<br>
@@ -248,7 +248,7 @@
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast><img src=images/RunLast.png> RunLast (CLI)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-230224-blue?style=for-the-badge&logo=github"><br>
-<blockquote>Run custom shell-scripts after QTS NAS QPKG re-integration.</blockquote>
+<blockquote>Run custom shell-scripts, only after all installed QPKGs have started.</blockquote>
 <sub><img src=images/note.png></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install runlast</code><br><br>
@@ -311,7 +311,7 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/SortMyQPKGs><img src=images/SortMyQPKGs.png> SortMyQPKGs (OS)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/onecdonly/sortmyqpkgs?style=for-the-badge&logo=github"><br>
-<blockquote>An automatic sorter for installed QPKGs to ensure they launch in a preset sequence when your NAS next boots-up.</blockquote>
+<blockquote>An automatic sorter for installed QPKGs to ensure they launch in a compatible sequence when your NAS next boots-up.</blockquote>
 <sub><img src=images/note.png></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install sortmyqpkgs</code><br><br>
