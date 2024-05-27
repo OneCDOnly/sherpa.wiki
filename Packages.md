@@ -46,7 +46,7 @@
 <h2><b><a href=https://github.com/nicolargo/glances><sub><sub><img src=images/Glances.png></sub></sub> Glances (web)</a></b></h2><p>
 <sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=flat-square&logo=github"></sub></sub> arm64, x86 and x86-64 models-only.<br>
 <sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?filter=v3.4.0.5&style=flat-square&logo=github"></sub></sub> x19, x31 and x41 models-only.<br>
-<blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC.<br><br>The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
+<blockquote>Glances is an open-source system cross-platform monitoring tool.<br><br>It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc.<br><br>It also supports container monitoring, it supports different container management systems such as Docker, LXC.<br><br>The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface.<br><br>It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>61208</code><br>
@@ -85,7 +85,7 @@
 <tr><td>
 <h2><b><a href=https://codeberg.org/smxi/inxi><sub><sub><img src=images/inxi.png></sub></sub> inxi (CLI)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-3.3.34-blue?style=for-the-badge&logo=codeberg"><br>
-<blockquote>inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs.</blockquote>
+<blockquote>inxi is a full featured CLI system information tool.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer source-code on Codeberg.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install inxi</code><br><br>
@@ -167,7 +167,7 @@
 <tr><td>
 <h2><b><a href=https://github.com/clinton-hall/nzbToMedia><sub><sub><img src=images/nzbToMedia.png></sub></sub> nzbToMedia (CLI)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/clinton-hall/nzbtomedia?style=for-the-badge&logo=github"><br>
-<blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS. This script is based on sabToSickBeard (written by Nic Wolfe and supplied with SickBeard).</blockquote>
+<blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS.<br><br>This script is based on sabToSickBeard (written by Nic Wolfe and supplied with SickBeard).</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install nzbtomedia</code><br><br>
@@ -186,7 +186,7 @@
 <tr><td>
 <h2><b><a href=https://github.com/Parchive/par2cmdline><sub><sub><img src=images/Par2.png></sub></sub> Par2 (CLI)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.8.1-blue?style=for-the-badge&logo=pkgsrc"><br>
-<blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary. It can be used with any kind of file.</blockquote>
+<blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary.<br><br>It can be used with any kind of file.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained by @QNAP_Stephane.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>x19 & x86 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.2.5-and-later only.<br>
@@ -237,7 +237,7 @@
 <tr><td>
 <h2><b><a href=https://github.com/Readarr/Readarr><sub><sub><img src=images/OReadarr.png></sub></sub> Readarr (web)</a></b></h2><p>
 <img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge&logo=github"><br>
-<blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
+<blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
@@ -300,7 +300,7 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://github.com/Sonarr/Sonarr><sub><sub><img src=images/OSonarr.png></sub></sub> Sonarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge&logo=github"><br>
-<blockquote>Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.</blockquote>
+<blockquote>Sonarr is a PVR for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them.<br><br>It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
@@ -330,7 +330,7 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://transmissionbt.com><sub><sub><img src=images/OTransmission.png></sub></sub> Transmission (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.4-blue?style=for-the-badge&logo=pkgsrc"><br>
-<blockquote>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client. Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
+<blockquote>Transmission is a fast, easy, and free BitTorrent client.<br><br>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client.<br><br>Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9991</code><br>
@@ -340,7 +340,7 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://github.com/Unmanic/unmanic><sub><sub><img src=images/Unmanic.png></sub></sub> Unmanic (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/unmanic?style=for-the-badge&logo=python"><br>
-<blockquote>Unmanic is a simple tool for optimising your file library. You can use it to convert your files into a single, uniform format, manage file movements based on timestamps, or execute custom commands against a file based on its file size.<br><br>Simply configure Unmanic pointing it at your library and let it automatically manage that library for you.<br><br>Unmanic provides you with the following main functions:<br><br>
+<blockquote>Unmanic is a simple tool for optimising your file library.<br><br>You can use it to convert your files into a single, uniform format, manage file movements based on timestamps, or execute custom commands against a file based on its file size.<br><br>Simply configure Unmanic pointing it at your library and let it automatically manage that library for you.<br><br>Unmanic provides you with the following main functions:<br><br>
 - A scheduler built in to scan your whole library for files that do not conform to your configured file presets. Files found requiring processing are then queued.<br><br>
 - A file/directory monitor. When a file is modified, or a new file is added in your library, Unmanic is able to again test that against your configured file presets. Like the first function, if this file requires processing, it is added to a queue for processing.<br><br>
 - A handler to manage running multiple file manipulation tasks at a time.<br><br>
@@ -375,7 +375,7 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://github.com/huashengdun/webssh><sub><sub><img src=images/WebSSH.png></sub></sub> WebSSH (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/webssh?style=for-the-badge&logo=python"><br>
-<blockquote>A simple web application to be used as an SSH client to connect to your SSH servers. It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
+<blockquote>A simple web application to be used as an SSH client to connect to your SSH servers.<br><br>It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs packages from PyPI.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8010</code><br>
@@ -385,7 +385,7 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://github.com/Whisparr/Whisparr><sub><sub><img src=images/OWhisparr.png></sub></sub> Whisparr (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
-<blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available. Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
+<blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them.<br><br>It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.<br><br>Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
