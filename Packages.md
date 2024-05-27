@@ -44,10 +44,11 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/nicolargo/glances><img src=images/Glances.png> Glances (web)</a></b></h2><p>
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=for-the-badge&logo=github"><br>
+<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=flat-square&logo=github"></sub> arm64, x86 and x86-64 only.<br>
+<sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?filter=v3.4.0.5&style=flat-square&logo=github"></sub> x19, x31 and x41 only.<br>
 <blockquote>Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
 <sub><img src=images/note.png></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
-<sub><img src=images/limitation.png></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><img src=images/ok.png></sub>Compatible with all NAS architectures.<br>
 <sub><img src=images/net.png></sub>HTTP port: <code>61208</code><br>
 <sub><img src=images/code.png></sub>Install with: <code>sherpa install glances</code><br><br>
 </td></tr>
