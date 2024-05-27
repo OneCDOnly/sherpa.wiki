@@ -6,7 +6,7 @@
 <h2><a href=https://github.com/morpheus65535/bazarr><sub><sub><img src=images/Bazarr.png></sub></sub> Bazarr (web)</a></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/morpheus65535/bazarr?style=for-the-badge&logo=github"><br>
 <blockquote>Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.<br><br>Be aware that Bazarr doesn't scan disk to detect series and movies: It only takes care of the series and movies that are indexed in Sonarr and Radarr.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>6767</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install bazarr</code><br><br>
@@ -47,7 +47,7 @@
 <sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=flat-square&logo=github"></sub></sub> arm64, x86 and x86-64 models-only.<br>
 <sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?filter=v3.4.0.5&style=flat-square&logo=github"></sub></sub> x19, x31 and x41 models-only.<br>
 <blockquote>Glances is an open-source system cross-platform monitoring tool.<br><br>It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc.<br><br>It also supports container monitoring, it supports different container management systems such as Docker, LXC.<br><br>The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface.<br><br>It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>61208</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install glances</code><br><br>
@@ -57,7 +57,7 @@
 <h2><b><a href=https://github.com/rembo10/headphones><sub><sub><img src=images/Headphones.png></sub></sub> Headphones3 (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge&logo=github"><br>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8181</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install headphones</code><br><br>
@@ -95,7 +95,7 @@
 <h2><b><a href=https://github.com/Casvt/Kapowarr><sub><sub><img src=images/Kapowarr.png></sub></sub> Kapowarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/casvt/kapowarr?style=for-the-badge&logo=github"><br>
 <blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5656</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install kapowarr</code><br><br>
@@ -105,7 +105,7 @@
 <h2><b><a href=https://lazylibrarian.gitlab.io><sub><sub><img src=images/LazyLibrarian.png></sub></sub> LazyLibrarian (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.0.0-blue?style=for-the-badge&logo=gitlab"><br>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitLab, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitLab.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5299</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
@@ -115,7 +115,7 @@
 <h2><b><a href=https://github.com/Lidarr/Lidarr><sub><sub><img src=images/OLidarr.png></sub></sub> Lidarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/lidarr/lidarr?style=for-the-badge&logo=github"><br>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8686</code><br>
@@ -126,7 +126,7 @@
 <h2><b><a href=https://github.com/pymedusa/Medusa><sub><sub><img src=images/OMedusa.png></sub></sub> Medusa (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/pymedusa/medusa?style=for-the-badge&logo=github"><br>
 <blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7075</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install medusa</code><br><br>
@@ -137,7 +137,7 @@
 <img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/mylar3/mylar3?style=for-the-badge&logo=github"><br>
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8490</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install mylar</code><br><br>
@@ -158,7 +158,7 @@
 <h2><b><a href=https://github.com/theotherp/nzbhydra2><sub><sub><img src=images/NZBHydra2.png></sub></sub> NZBHydra2 (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/theotherp/nzbhydra2?style=for-the-badge&logo=github"><br>
 <blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5076</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install nzbhydra</code><br><br>
@@ -168,7 +168,7 @@
 <h2><b><a href=https://github.com/clinton-hall/nzbToMedia><sub><sub><img src=images/nzbToMedia.png></sub></sub> nzbToMedia (CLI)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/clinton-hall/nzbtomedia?style=for-the-badge&logo=github"><br>
 <blockquote>Provides an efficient way to handle postprocessing for CouchPotatoServer and SickBeard (and its forks) when using one of the popular NZB download clients like SABnzbd and NZBGet on low performance systems like a NAS.<br><br>This script is based on sabToSickBeard (written by Nic Wolfe and supplied with SickBeard).</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install nzbtomedia</code><br><br>
 </td></tr>
@@ -177,7 +177,7 @@
 <h2><b><a href=https://github.com/OliveTin/OliveTin><sub><sub><img src=images/OliveTin.png></sub></sub> OliveTin (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/olivetin/olivetin?style=for-the-badge&logo=github"><br>
 <blockquote>Safe and simple access to predefined shell commands from a web interface.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31, x41 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>1337</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install olivetin</code><br><br>
@@ -238,7 +238,7 @@
 <h2><b><a href=https://github.com/Readarr/Readarr><sub><sub><img src=images/OReadarr.png></sub></sub> Readarr (web)</a></b></h2><p>
 <img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge&logo=github"><br>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8787</code><br>
@@ -258,7 +258,7 @@
 <h2><b><a href=https://sabnzbd.org/wiki><sub><sub><img src=images/sabnzbd.png></sub></sub> SABnzbd (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge&logo=github"><br>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8900</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sabnzbd</code><br><br>
@@ -291,7 +291,7 @@ sh /share/Public/sherpa.qpkg;
 <h2><b><a href=https://github.com/SickGear/SickGear/wiki><sub><sub><img src=images/OSickGear.png></sub></sub> SickGear (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge&logo=github"><br>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7181</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sickgear</code><br><br>
@@ -301,7 +301,7 @@ sh /share/Public/sherpa.qpkg;
 <h2><b><a href=https://github.com/Sonarr/Sonarr><sub><sub><img src=images/OSonarr.png></sub></sub> Sonarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge&logo=github"><br>
 <blockquote>Sonarr is a PVR for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them.<br><br>It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8989</code><br>
@@ -321,7 +321,7 @@ sh /share/Public/sherpa.qpkg;
 <h2><b><a href=https://github.com/Tautulli/Tautulli><sub><sub><img src=images/OTautulli.png></sub></sub> Tautulli (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge&logo=github"><br>
 <blockquote>A python based web application for monitoring, analytics and notifications for <a href=https://plex.tv>Plex Media Server</a>.<br><br>This project is based on code from <a href=https://github.com/rembo10/headphones>Headphones</a> and <a href=https://github.com/ecleese/plexWatchWeb>PlexWatchWeb</a>.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>4141</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install tautulli</code><br><br>
@@ -366,7 +366,7 @@ sh /share/Public/sherpa.qpkg;
 <h2><b><a href=https://github.com/barbequesauce/Watcher3><sub><sub><img src=images/OWatcher3.png></sub></sub> Watcher 3 (web)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup. However, this project has been discontinued, and is the final version.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub. However, this project has been discontinued, and this is the final version.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5070</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install watcher</code><br><br>
@@ -386,7 +386,7 @@ sh /share/Public/sherpa.qpkg;
 <h2><b><a href=https://github.com/Whisparr/Whisparr><sub><sub><img src=images/OWhisparr.png></sub></sub> Whisparr (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them.<br><br>It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.<br><br>Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub, and is updated on every startup.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>6969</code><br>
