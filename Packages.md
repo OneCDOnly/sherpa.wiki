@@ -216,7 +216,7 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://www.qbittorrent.org><sub><sub><img src=images/OqBittorrent.png></sub></sub> qBittorrent (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/qbittorrent/qBittorrent><sub><sub><img src=images/OqBittorrent.png></sub></sub> qBittorrent (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.6.3-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
