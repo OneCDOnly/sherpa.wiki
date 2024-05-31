@@ -6,8 +6,6 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | ---: | :--- |
 | Bazarr | `bz` `ba` `baz` `bazar` `bazarr` |
 | ClamAV | `av` `clam` `clamscan` `freshclam` `clamav` |
-| Deluge-server | `dl` `deluge` `del-server` `deluge-server` |
-| Deluge-web | `dw` `del-web` `deluge-web` |
 | duf | `df` `duf` |
 | Entware | `ew` `ent` `opkg` `entware` |
 | Glances | `gl` `glan` `glance` `glances` |
