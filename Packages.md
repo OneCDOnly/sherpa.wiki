@@ -354,7 +354,7 @@ sh /share/Public/sherpa.qpkg;
 
 <tr><td>
 <h2><b><a href=https://www.rarlab.com/><sub><sub><img src=images/Unrar.png></sub></sub> Unrar (CLI)</a></b></h2><p>
-<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-6.21_beta_1-blue?style=for-the-badge&logo=pkgsrc"><br>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-7.01_beta_1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The 'unrar' utility, for unpacking RAR files.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained by @QNAP_Stephane.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x41 & x86-64 NAS-architectures only.<br>
