@@ -7,7 +7,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/morpheus65535/bazarr?style=for-the-badge&logo=github"><br>
 <blockquote>Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.<br><br>Be aware that Bazarr doesn't scan disk to detect series and movies: It only takes care of the series and movies that are indexed in Sonarr and Radarr.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>6767</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install bazarr</code><br><br>
 </td></tr>
