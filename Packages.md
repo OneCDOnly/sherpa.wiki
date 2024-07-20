@@ -117,7 +117,7 @@
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8686</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install lidarr</code><br><br>
 </td></tr>
@@ -240,7 +240,7 @@
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8787</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install readarr</code><br><br>
 </td></tr>
@@ -303,7 +303,7 @@ sh /share/Public/sherpa.qpkg;
 <blockquote>Sonarr is a PVR for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them.<br><br>It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS-architectures only.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8989</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sonarr</code><br><br>
 </td></tr>
@@ -388,7 +388,7 @@ sh /share/Public/sherpa.qpkg;
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them.<br><br>It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.<br><br>Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.4.1-and-later only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>6969</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install whisparr</code><br><br>
 </td></tr>
