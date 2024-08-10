@@ -217,7 +217,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/qbittorrent/qBittorrent><sub><sub><img src=images/OqBittorrent.png></sub></sub> qBittorrent (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.6.3-blue?style=for-the-badge&logo=pkgsrc"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.6.5-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
@@ -329,7 +329,7 @@ sh /share/Public/sherpa.qpkg;
 
 <tr><td>
 <h2><b><a href=https://transmissionbt.com><sub><sub><img src=images/OTransmission.png></sub></sub> Transmission (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.4-blue?style=for-the-badge&logo=pkgsrc"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.6-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>Transmission is a fast, easy, and free BitTorrent client.<br><br>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client.<br><br>Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
