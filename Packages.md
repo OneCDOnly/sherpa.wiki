@@ -96,7 +96,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/casvt/kapowarr?style=for-the-badge&logo=github"><br>
 <blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5656</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install kapowarr</code><br><br>
 </td></tr>
@@ -210,7 +210,7 @@
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge&logo=python"><br>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs packages from PyPI.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9665</code>, login username: <code>pyload</code>, password: <code>pyload</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install pyload</code><br><br>
 </td></tr>
@@ -377,7 +377,7 @@ sh /share/Public/sherpa.qpkg;
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/webssh?style=for-the-badge&logo=python"><br>
 <blockquote>A simple web application to be used as an SSH client to connect to your SSH servers.<br><br>It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs packages from PyPI.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8010</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install webssh</code><br><br>
 </td></tr>
