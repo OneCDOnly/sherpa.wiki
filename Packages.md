@@ -328,6 +328,16 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/YouROK/TorrServer><sub><sub><img src=images/TorrServer.png></sub></sub> TorrServer (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/YouROK/TorrServer?style=for-the-badge&logo=github"><br>
+<blockquote>TorrServer is a program that allows users to view torrents online without the need for preliminary file downloading. The core functionality of TorrServer includes caching torrents and subsequent data transfer via the HTTP protocol, allowing the cache size to be adjusted according to the system parameters and the user's internet connection speed.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
+<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8090</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install torrserver</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://transmissionbt.com><sub><sub><img src=images/OTransmission.png></sub></sub> Transmission (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.6-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>Transmission is a fast, easy, and free BitTorrent client.<br><br>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client.<br><br>Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
