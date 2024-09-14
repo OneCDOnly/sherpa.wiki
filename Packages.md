@@ -330,7 +330,7 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://github.com/YouROK/TorrServer><sub><sub><img src=images/TorrServer.png></sub></sub> TorrServer (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/YouROK/TorrServer?style=for-the-badge&logo=github"><br>
-<blockquote>TorrServer is a program that allows users to view torrents online without the need for preliminary file downloading. The core functionality of TorrServer includes caching torrents and subsequent data transfer via the HTTP protocol, allowing the cache size to be adjusted according to the system parameters and the user's internet connection speed.</blockquote>
+<blockquote>TorrServer is a program that allows users to view torrents online without the need for preliminary file downloading.<br><br>The core functionality of TorrServer includes caching torrents and subsequent data transfer via the HTTP protocol, allowing the cache size to be adjusted according to the system parameters and the user's internet connection speed.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8090</code><br>
