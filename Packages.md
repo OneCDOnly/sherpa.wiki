@@ -251,6 +251,7 @@
 <blockquote>Run custom shell-scripts, only after all installed QPKGs have started.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS/QuTS versions 4.0.0 to 5.1.8 only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install runlast</code><br><br>
 </td></tr>
 
@@ -314,6 +315,7 @@ sh /share/Public/sherpa.qpkg;
 <blockquote>An automatic sorter for installed QPKGs to ensure they launch in a compatible sequence when your NAS next boots-up.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS/QuTS versions 4.0.0 to 5.1.8 only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sortmyqpkgs</code><br><br>
 </td></tr>
 
