@@ -19,11 +19,6 @@ sherpa upgrade new
 ```
 ... it does the same thing.
 
-  * To upgrade all installed packages (and the packaged applications), use the `upgrade` action with the `all` group. No-need to specify any packages with this one:
-```
-sherpa upgrade all
-```
-
 If your Python and/or Perl installation and modules require upgrading, this will occur automatically the next time you run a `check` operation:
 ```
 sherpa check

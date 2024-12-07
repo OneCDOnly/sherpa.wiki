@@ -38,6 +38,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | OTautulli | `ta` `tt` `tau` `taut` `otaut` `tautulli` `otautulli` |
 | TorrServer | `ts` `tors` `torrserver` |
 | OTransmission | `tm` `tr` `ot` `trans` `otrans` `tmission` `transmission` `otransmission` |
+| TrguiNG | `tg` `trgui` `trguing` |
 | Unmanic | `um` `unm` `unman` `manic` `unmanic` |
 | Unrar | `un` `unr` `unrar` |
 | OWatcher3 | `wt` `wat` `owat` `watch` `watcher` `owatcher` `watcher3` `owatcher` `owatcher3` |
