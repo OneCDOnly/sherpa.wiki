@@ -350,7 +350,7 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/openscopeproject/TrguiNG><sub><sub><img src=images/TrguiNG.png></sub></sub> TrguiNG (optional)</a></b></h2><p>
+<h2><b><a href=https://github.com/openscopeproject/TrguiNG><sub><sub><img src=images/TrguiNG.png></sub></sub> TrguiNG (addon)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/openscopeproject/TrguiNG?style=for-the-badge&logo=github"><br>
 <blockquote>An optional GUI replacement for the Transmission torrent daemon.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
