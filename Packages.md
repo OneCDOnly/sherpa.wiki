@@ -350,6 +350,15 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/openscopeproject/TrguiNG><sub><sub><img src=images/TrguiNG.png></sub></sub> TrguiNG (optional)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/openscopeproject/TrguiNG?style=for-the-badge&logo=github"><br>
+<blockquote>An optional GUI replacement for the Transmission torrent daemon.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
+<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install trguing</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://github.com/Unmanic/unmanic><sub><sub><img src=images/Unmanic.png></sub></sub> Unmanic (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/unmanic?style=for-the-badge&logo=python"><br>
 <blockquote>Unmanic is a simple tool for optimising your file library.<br><br>You can use it to convert your files into a single, uniform format, manage file movements based on timestamps, or execute custom commands against a file based on its file size.<br><br>Simply configure Unmanic pointing it at your library and let it automatically manage that library for you.<br><br>Unmanic provides you with the following main functions:<br><br>
