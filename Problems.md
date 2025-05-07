@@ -6,7 +6,6 @@ Sometimes, the debug log will be required. You can view this with:
 ```
 sherpa log
 ```
-
 Or run the installer in debug-mode to see it realtime. e.g.:
 ```
 sherpa install SABnzbd debug
@@ -15,16 +14,22 @@ Your debug log can be posted online courtesy of [https://termbin.com](https://te
 ```
 sherpa paste
 ```
-
 A link will be generated to view this log online. Share it here if you need assistance.
 
 **Note:** your log will be **publicly accessible** to anyone who knows the link details. It will be automatically deleted after 1 month. The debug log typically won't contain any personally-identifiable information. Your public and private IP addresses, email address and so-on are not recorded. However, there is a chance some info may leak if an app generates a backtrace and this is pasted into the sherpa debug log. So, check it first before pasting online.
 
+To view the basic environment seen by sherpa:
+```
+sherpa about
+```
+And a little more can be seen with:
+```
+sherpa about-all
+```
 To upgrade your sherpa QPKGs to the latest versions available:
 ```
 sherpa upgrade new
 ```
-
 This option will install any additional QPKGs or IPKGs to support any sherpa-installed applications present on your NAS:
 ```
 sherpa check
