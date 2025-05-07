@@ -18,7 +18,7 @@ A link will be generated to view this log online. Share it here if you need assi
 
 **Note:** your log will be **publicly accessible** to anyone who knows the link details. It will be automatically deleted after 1 month. The debug log typically won't contain any personally-identifiable information. Your public and private IP addresses, email address and so-on are not recorded. However, there is a chance some info may leak if an app generates a backtrace and this is pasted into the sherpa debug log. So, check it first before pasting online.
 
-To view the basic environment seen by sherpa:
+To view information about your NAS and environment:
 ```
 sherpa about
 ```
