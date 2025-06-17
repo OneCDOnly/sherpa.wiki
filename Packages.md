@@ -247,11 +247,11 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast><sub><sub><img src=images/RunLast.png></sub></sub> RunLast (CLI)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-230224-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-241204-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Run custom shell-scripts, only after all installed QPKGs have started.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>QTS/QuTS versions 4.0.0 to 5.1.8 only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS/QuTS versions 4.0.0 to 5.1.9 only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install runlast</code><br><br>
 </td></tr>
 
