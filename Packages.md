@@ -236,9 +236,9 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/Readarr/Readarr><sub><sub><img src=images/OReadarr.png></sub></sub> Readarr (web)</a></b></h2><p>
-<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/readarr/readarr?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub. However, this project has been discontinued, and this is the final version.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8787</code><br>
