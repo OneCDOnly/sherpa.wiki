@@ -84,7 +84,7 @@
 
 <tr><td>
 <h2><b><a href=https://codeberg.org/smxi/inxi><sub><sub><img src=images/inxi.png></sub></sub> inxi (CLI)</a></b></h2><p>
-<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-3.3.34-blue?style=for-the-badge&logo=codeberg"><br>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-3.3.38-blue?style=for-the-badge&logo=codeberg"><br>
 <blockquote>inxi is a full featured CLI system information tool.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer source-code on Codeberg.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
