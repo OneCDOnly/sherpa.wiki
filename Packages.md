@@ -25,7 +25,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/muesli/duf><sub><sub><img src=images/duf.png></sub></sub> duf (CLI)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.8.1-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.9.0-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
@@ -148,7 +148,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/nzbgetcom/nzbget?style=for-the-badge&logo=github"><br>
 <blockquote>NZBGet is a binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.<br><br>NZBGet can run on almost any device - classic PC, NAS, media player, SAT-receiver, WLAN-router, etc. The download area provides precompiled binaries for Windows, macOS, and Linux. For other platforms the program can be compiled from sources.<br><br>This is a fork of the original NZBGet project, formerly maintained by <a href=https://github.com/hugbug>hugbug</a>. The <a href=https://nzbget.com>nzbget.com</a> project is an extension of the original, and is maintained in honor-of and with respect-to its maintainer of many years. We hope to continue where the <a href=https://github.com/hugbug>hugbug</a> left-off by providing a useful downloader for the benefit of the Usenet community.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained and developed by nzbget@nzbget.com<br>
-<sub><sub><img src=images/note.png></sub></sub>Support is available <a href=https://github.com/nzbgetcom/nzbget>here</a>.<br>
+<sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/nzbgetcom/nzbget>here</a>.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>6789</code>, login username: <code>nzbget</code>, password: <code>tegbzn6789</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install nzbget</code><br><br>
