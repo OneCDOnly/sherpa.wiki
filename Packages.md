@@ -25,7 +25,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/muesli/duf><sub><sub><img src=images/duf.png></sub></sub> duf (CLI)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.9.0-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.9.1-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
