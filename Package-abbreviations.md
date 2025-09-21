@@ -16,7 +16,6 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Kapowarr | `ka` `kap` `kapo` `kapow` `kapowar` `kapowarr` |
 | LazyLibrarian | `ll` `lazy` `lazylibrarian` |
 | OLidarr | `li` `lid` `olid` `lidar` `lidarr` `olidarr` |
-| OMedusa | `om` `med` `omed` `medusa` `omedusa` |
 | Mylar3 | `my` `myl` `mylar` `mylar3` |
 | nzbget | `ng` `nzb` `nzbg` `nget` `nzbget` |
 | NZBHydra2 | `nh` `hy` `nzbh` `hydra` `hydra2` `nzbhydra` `nzbhydra2` |
