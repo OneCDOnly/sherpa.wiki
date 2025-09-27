@@ -3,6 +3,16 @@
 <table>
 
 <tr><td>
+<h2><a href=https://github.com/autobrr/autobrr><sub><sub><img src=images/autobrr.png></sub></sub> autobrr (web)</a></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/autobrr/autobrr?style=for-the-badge&logo=github"><br>
+<blockquote>autobrr redefines download automation for torrents and Usenet, drawing inspiration from tools like trackarr, autodl-irssi, and flexget.<br><br>We've combined the best of these worlds into one versatile tool that can do it all, and then some.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7474</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install autobrr</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><a href=https://github.com/morpheus65535/bazarr><sub><sub><img src=images/Bazarr.png></sub></sub> Bazarr (web)</a></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/morpheus65535/bazarr?style=for-the-badge&logo=github"><br>
 <blockquote>Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.<br><br>Be aware that Bazarr doesn't scan disk to detect series and movies: It only takes care of the series and movies that are indexed in Sonarr and Radarr.</blockquote>
@@ -186,7 +196,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/animetosho/par2cmdline-turbo><sub><sub><img src=images/Par2.png></sub></sub> Par2turbo (CLI)</a></b></h2><p>
-<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-1.1.0-blue?style=for-the-badge&logo=pkgsrc"><br>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-1.2.0-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>This is a simple fork of par2cmdline which replaces core computation routines with ParPar’s processing backend, improving par2cmdline’s performance on x86/ARM platforms.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained by @QNAP_Stephane.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41 & x86-64 NAS-architectures only.<br>
