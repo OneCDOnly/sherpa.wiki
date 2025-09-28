@@ -88,7 +88,7 @@
 <blockquote>Increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.<br><br>This modification should only be needed on low-resource NAS that take a while to boot.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.0-and-later only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.0 to 5.1.9 only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install increasetimeouts</code><br><br>
 </td></tr>
 
