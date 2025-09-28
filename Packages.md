@@ -75,7 +75,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/HideThatBanner><sub><sub><img src=images/HideThatBanner.png></sub></sub> HideThatBanner (OS)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-240205-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-250927-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
@@ -84,7 +84,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts><sub><sub><img src=images/IncreaseTimeouts.png></sub></sub> IncreaseTimeouts (OS)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-240126-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-250929-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.<br><br>This modification should only be needed on low-resource NAS that take a while to boot.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
@@ -217,7 +217,7 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/qbittorrent/qBittorrent><sub><sub><img src=images/OqBittorrent.png></sub></sub> qBittorrent (web)</a></b></h2><p>
-<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.6.5-blue?style=for-the-badge&logo=pkgsrc"><br>
+<img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.6.7-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
@@ -247,11 +247,11 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/RunLast><sub><sub><img src=images/RunLast.png></sub></sub> RunLast (CLI)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-241204-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-250927-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Run custom shell-scripts, only after all installed QPKGs have started.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>QTS/QuTS versions 4.0.0 to 5.1.9 only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS/QuTS versions 4.0.0-and-later only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install runlast</code><br><br>
 </td></tr>
 
