@@ -27,7 +27,7 @@
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
-<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x41, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>Requires a minimum of 1.5GiB installed RAM.<br>
 <sub><sub><img src=images/net.png></sub></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install clamav</code><br><br>
@@ -54,8 +54,8 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/nicolargo/glances><sub><sub><img src=images/Glances.png></sub></sub> Glances (web)</a></b></h2><p>
-<sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=flat-square&logo=github"></sub></sub> arm64, x86 and x86-64 models-only.<br>
-<sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?filter=v3.4.0.5&style=flat-square&logo=github"></sub></sub> x19, x31 and x41 models-only.<br>
+<sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=flat-square&logo=github"></sub></sub> arm64, x86, x86_ce53xx & x86-64 models-only.<br>
+<sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?filter=v3.4.0.5&style=flat-square&logo=github"></sub></sub> x19, x31 & x41 models-only.<br>
 <blockquote>Glances is an open-source system cross-platform monitoring tool.<br><br>It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc.<br><br>It also supports container monitoring, it supports different container management systems such as Docker, LXC.<br><br>The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface.<br><br>It is easy to install and use and can be customized to show only the information that you are interested in.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
