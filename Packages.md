@@ -132,7 +132,7 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/Lidarr/Lidarr><sub><sub><img src=images/OLidarr.png></sub></sub> Lidarr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Lidarr/Lidarr><sub><sub><img src=images/Lidarr.png></sub></sub> Lidarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/lidarr/lidarr?style=for-the-badge&logo=github"><br>
 <blockquote>Lidarr is a music collection manager for Usenet and BitTorrent users.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
@@ -226,7 +226,7 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/qbittorrent/qBittorrent><sub><sub><img src=images/OqBittorrent.png></sub></sub> qBittorrent (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/qbittorrent/qBittorrent><sub><sub><img src=images/qBittorrent.png></sub></sub> qBittorrent (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.6.7-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The qBittorrent project aims to provide an open-source software alternative to µTorrent.<br><br>Additionally, qBittorrent runs and provides the same features on all major platforms (FreeBSD, Linux, macOS, OS/2, Windows).<br><br>qBittorrent is based on the Qt toolkit and libtorrent-rasterbar library.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
@@ -245,7 +245,7 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/Readarr/Readarr><sub><sub><img src=images/OReadarr.png></sub></sub> Readarr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Readarr/Readarr><sub><sub><img src=images/Readarr.png></sub></sub> Readarr (web)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub. However, this project has been discontinued, and this is the final version.<br>
@@ -299,7 +299,7 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/SickGear/SickGear/wiki><sub><sub><img src=images/OSickGear.png></sub></sub> SickGear (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/SickGear/SickGear/wiki><sub><sub><img src=images/SickGear.png></sub></sub> SickGear (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sickgear/sickgear?style=for-the-badge&logo=github"><br>
 <blockquote>Provides management of TV shows and has evolved from the tireless efforts of developers across many forks, including but not limited to: Sick-Beard, Sickbeard TPB, Sickbeard Bricky, Sickbeard-Anime, Sickbeard tolstyak, and SickRagePVR.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
@@ -309,7 +309,7 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/Sonarr/Sonarr><sub><sub><img src=images/OSonarr.png></sub></sub> Sonarr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Sonarr/Sonarr><sub><sub><img src=images/Sonarr.png></sub></sub> Sonarr (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge&logo=github"><br>
 <blockquote>Sonarr is a PVR for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them.<br><br>It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
@@ -330,7 +330,7 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/Tautulli/Tautulli><sub><sub><img src=images/OTautulli.png></sub></sub> Tautulli (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Tautulli/Tautulli><sub><sub><img src=images/Tautulli.png></sub></sub> Tautulli (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Tautulli/Tautulli?style=for-the-badge&logo=github"><br>
 <blockquote>A python based web application for monitoring, analytics and notifications for <a href=https://plex.tv>Plex Media Server</a>.<br><br>This project is based on code from <a href=https://github.com/rembo10/headphones>Headphones</a> and <a href=https://github.com/ecleese/plexWatchWeb>PlexWatchWeb</a>.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
@@ -340,7 +340,7 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://transmissionbt.com><sub><sub><img src=images/OTransmission.png></sub></sub> Transmission (web)</a></b></h2><p>
+<h2><b><a href=https://transmissionbt.com><sub><sub><img src=images/Transmission.png></sub></sub> Transmission (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.6-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>Transmission is a fast, easy, and free BitTorrent client.<br><br>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client.<br><br>Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
@@ -384,7 +384,7 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/barbequesauce/Watcher3><sub><sub><img src=images/OWatcher3.png></sub></sub> Watcher 3 (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/barbequesauce/Watcher3><sub><sub><img src=images/Watcher3.png></sub></sub> Watcher 3 (web)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
 <blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub. However, this project has been discontinued, and this is the final version.<br>
@@ -404,7 +404,7 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/Whisparr/Whisparr><sub><sub><img src=images/OWhisparr.png></sub></sub> Whisparr (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/Whisparr/Whisparr><sub><sub><img src=images/Whisparr.png></sub></sub> Whisparr (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them.<br><br>It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.<br><br>Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
