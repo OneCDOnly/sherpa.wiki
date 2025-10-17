@@ -54,4 +54,5 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Unrar | `un` `unr` `unrar` |
 | Watcher3 | `wt` `wat` `watch` `watcher` `watcher3` |
 | WebSSH | `ws` `ssh` `web` `wssh` `webssh` |
+| WeeWX | `we` `wew` `wee` `weewx` |
 | Whisparr | `wh` `whis` `whisp` `whispar` `whisparr` |

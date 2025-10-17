@@ -404,6 +404,15 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/weewx/weewx><sub><sub><img src=images/WeeWX.png></sub></sub> WeeWX (CLI & web)</a></b></h2><p>
+<img alt="PyPI - Version" src="https://img.shields.io/pypi/v/weewx?style=for-the-badge&logo=python"><br>
+<blockquote>WeeWX is a free, open source, software program, written in Python, which interacts with your weather station to produce graphs, reports, and HTML pages.<br><br>It can optionally publish to weather sites or web servers.<br><br>It uses modern software concepts, making it simple, robust, and easy to extend.<br><br>It includes extensive documentation.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG installs packages from PyPI.<br>
+<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install weewx</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://github.com/Whisparr/Whisparr><sub><sub><img src=images/Whisparr.png></sub></sub> Whisparr (web)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them.<br><br>It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.<br><br>Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
