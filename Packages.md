@@ -340,6 +340,16 @@ sh /share/Public/sherpa.qpkg;
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/trailbaseio/trailbase><sub><sub><img src=images/TrailBase.png></sub></sub> TrailBase (CLI & web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/trailbaseio/trailbase?style=for-the-badge&logo=github"><br>
+<blockquote>An open, blazingly fast, single-executable Firebase alternative with type-safe REST & realtime APIs, built-in WebAssembly runtime, SSR, auth and admin UI built on Rust, SQLite & Wasmtime.<br><br>Simplify with fewer moving parts: an easy to self-host, single-executable, extensible backend for your mobile, web or desktop application. Sub-millisecond latencies eliminate the need for dedicated caches, no more stale or inconsistent data.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>4000</code>, login username: <code>admin@localhost</code>, password: <code>secret</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install trailbase</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://transmissionbt.com><sub><sub><img src=images/Transmission.png></sub></sub> Transmission (web)</a></b></h2><p>
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-4.0.6-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>Transmission is a fast, easy, and free BitTorrent client.<br><br>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client.<br><br>Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
