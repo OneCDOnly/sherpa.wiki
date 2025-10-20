@@ -48,6 +48,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Sonarr | `so` `son` `sonar` `sonarr` |
 | SortMyQPKGs | `sm` `smq` `smqs` `sort` `sortmy` `sortmine` `sortpackages` `sortmypackages` `sortmyqpkgs` |
 | Tautulli | `ta` `tt` `tau` `taut` `tautulli` |
+| TrailBase | `tb` `trail` `trailb` `trailbase` |
 | Transmission | `tm` `tr` `trans` `tmission` `transmission` |
 | TrguiNG | `tg` `trgui` `trguing` |
 | Unmanic | `um` `unm` `unman` `manic` `unmanic` |
