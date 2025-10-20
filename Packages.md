@@ -143,6 +143,16 @@
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/pymedusa/Medusa><sub><sub><img src=images/Medusa.png></sub></sub> Medusa (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/pymedusa/medusa?style=for-the-badge&logo=github"><br>
+<blockquote>An automatic video library manager for TV shows.<br><br>It watches for new episodes of your favorite shows, and when they are posted it does its magic.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
+<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7075</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install medusa</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://github.com/mylar3/mylar3><sub><sub><img src=images/Mylar3.png></sub></sub> Mylar3 (web)</a></b></h2><p>
 <img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/mylar3/mylar3?style=for-the-badge&logo=github"><br>
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
