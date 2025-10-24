@@ -229,6 +229,15 @@
 <h2><b><a href=https://github.com/pyload/pyload><sub><sub><img src=images/pyLoad.png></sub></sub> pyLoad-ng (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge&logo=python"><br>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
+
+> [!CAUTION]
+> This application is in-development and breaks frequently. From time-to-time, I attempt to ensure it runs, but I can't constantly monitor and fix it.
+>
+> If you get it running, I strongly suggest disabling auto-update for this QPKG:
+> ```
+> /etc/init.d/pyload.sh disable-auto-update
+> ```
+	
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs packages from PyPI.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9665</code>, login username: <code>pyload</code>, password: <code>pyload</code><br>
