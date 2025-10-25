@@ -7,7 +7,7 @@ It's possible to migrate your sherpa application configs between an old NAS and 
 > 
 > Your sherpa applications will be installed automatically on the new NAS if a configuration backup is found for each package. Your remaining QPKGs will require manual installation.
 > 
-> Volume and paths names stored in each application config must be updated manually if they differ between your old and new NAS. If-required, it's beyond the scope of this guide.
+> Hostnames, volume and paths stored in each application config must be updated manually if they differ between your old and new NAS. If-required, it's beyond the scope of this guide.
 
 Login via SSH on your old NAS. 
 
@@ -41,8 +41,13 @@ Now, login via SSH on your new NAS.
 	sudo sh /share/Public/sherpa.qpkg;
 	sudo sherpa check
 	```
-7. Finally, rebuild your QPKGs. Only QPKGs with backup files will be rebuilt. A `rebuild` installs the QPKG, then restores the backup data into the application configuration again:
+7. Rebuild your QPKGs. Only QPKGs with backup files will be rebuilt. A `rebuild` installs the QPKG, then restores the backup data into the application configuration again:
 	```
 	sudo sherpa rebuild all
 	```
+8. You won't need the archive file now, so it can be deleted: 
+	```
+	rm /share/Public/sherpa-backup-archive.tar.gz
+	```
+
 And, you're done!
