@@ -7,7 +7,7 @@ It's possible to migrate your sherpa application configs between an old NAS and 
 > 
 > Your sherpa applications will be installed automatically on the new NAS if a configuration backup is found for each package. Your remaining QPKGs will require manual installation.
 > 
-> Hostnames, volume and paths stored in each application config must be updated manually if they differ between your old and new NAS. If-required, it's beyond the scope of this guide.
+> Host, volume and path names stored in each application config must be updated manually if they differ between your old and new NAS. If-required, it's beyond the scope of this guide.
 
 Login via SSH on your old NAS. 
 
