@@ -12,4 +12,5 @@ The scripts path is selectable through the SABnzbd (or nzbget) web UI.
 
 For existing nzbToMedia users, your current `autoProcessMedia.cfg` will be automatically transferred into `nzbToMedia/config`, and a symlink created from `nzbToMedia/config/autoProcessMedia.cfg` into `nzbToMedia/repo-cache`. 
 
-**Only** edit the original `autoProcessMedia.cfg` file in the `nzbToMedia/config` path.
+> [!IMPORTANT]
+> **Only** edit the original `autoProcessMedia.cfg` file in the `nzbToMedia/config` path.
