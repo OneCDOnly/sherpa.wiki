@@ -5,5 +5,3 @@
 * **sherpa** is incompatible with Optware-NG as Optware is missing a few required packages.
 
 * All community-reported issues are here: [https://github.com/OneCDOnly/sherpa/issues](https://github.com/OneCDOnly/sherpa/issues)
-
-* And, for the curious, here's my local issue list: [https://github.com/OneCDOnly/sherpa/blob/unstable/workshop/issues.txt](https://github.com/OneCDOnly/sherpa/blob/unstable/workshop/issues.txt)

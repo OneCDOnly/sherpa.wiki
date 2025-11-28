@@ -4,7 +4,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 
 | package name | acceptable abbreviations |
 | ---: | :--- |
-| autobrr | `au` `at` `atb` `auto` `autobr` `autobrr` |
+| autobrr | `au` `at` `atb` `auto` `autob` `autobr` `autobrr` |
 | Bazarr | `bz` `ba` `baz` `bazar` `bazarr` |
 | ClamAV | `av` `clam` `clamscan` `freshclam` `clamav` |
 | duf | `df` `duf` |
@@ -36,7 +36,6 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Par2turbo | `prt` `part` `par2t` `parturbo` `par2turbo` |
 | pyLoad | `py` `load` `pyload` |
 | qBittorrent | `qb` `qbt` `qbit` `bitorrent` `bittorrent` `qbittorrent` |
-| QDK | `qd` `qbuild` `qdk` |
 | Readarr | `rd` `red` `read` `readar` `readarr` |
 | RunLast | `rl` `run` `runlast` |
 | SABnzbd | `sb` `sb3` `sab` `sab3` `sabnzbd3` `sabnzbd` |
