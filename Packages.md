@@ -97,7 +97,7 @@
 <img alt="Version" src="https://img.shields.io/badge/Version-250929-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.<br><br>This modification should only be needed on low-resource NAS that take a while to boot.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31 x41 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31, x41 & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.0 to 5.1.9 only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install increasetimeouts</code><br><br>
 </td></tr>
@@ -126,7 +126,7 @@
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.0.0-blue?style=for-the-badge&logo=gitlab"><br>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitLab.<br>
-<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x41, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5299</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
 </td></tr>
