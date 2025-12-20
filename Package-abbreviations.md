@@ -34,6 +34,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | OWhisparr | `ow` `owhisparr` |
 | Par2 | `pr` `par` `par2` |
 | Par2turbo | `prt` `part` `par2t` `parturbo` `par2turbo` |
+| pxehost | `px` `pxe` `pxeh` `pxehost` |
 | pyLoad | `py` `load` `pyload` |
 | qBittorrent | `qb` `qbt` `qbit` `bitorrent` `bittorrent` `qbittorrent` |
 | Readarr | `rd` `red` `read` `readar` `readarr` |

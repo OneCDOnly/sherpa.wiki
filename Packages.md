@@ -215,6 +215,18 @@
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://pxehost.com><sub><sub><img src=images/pxehost.png></sub></sub> pxehost (OS)</a></b></h2><p>
+<img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.1.1-blue?style=for-the-badge&logo=pkgsrc"><br>
+<blockquote>pxehost is a no-configuration, Go-stdlib-only, rootless PXE server.<br><br>It lets you boot a PC over LAN into the <a href=https://github.com/netbootxyz/netboot.xyz>netboot.xyz</a> menu.<br><br>This is the easiest way to install Linux.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>The source for the binary contained within is developed by Shane Creighton-Young (srcreigh on GitHub).<br>
+<sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/pxehost/pxehost>here</a>.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained and developed by OneCDOnly<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>Conflicts with Container Station.<br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install pxehost</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://github.com/pyload/pyload><sub><sub><img src=images/pyLoad.png></sub></sub> pyLoad-ng (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge&logo=python"><br>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
