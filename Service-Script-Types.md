@@ -31,3 +31,6 @@ An attempt to define the types of service-script required to support <b>sherpa</
 
 - <h2>type 9</h2>
     <blockquote>Application is bundled within developer-maintained QPKG. Static release. Has a daemon. Has TCP ports that can be queried. Backup unsupported.</blockquote><b>Examples:</b> NZBGet<br><br>
+
+- <h2>type 10</h2>
+    <blockquote>Application is bundled within sherpa-maintained QPKG. Static release. Has a daemon. Has TCP ports that can be queried. Backup unsupported.</blockquote><b>Examples:</b> pxehost<br><br>
