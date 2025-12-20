@@ -7,7 +7,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/autobrr/autobrr?style=for-the-badge&logo=github"><br>
 <blockquote>autobrr redefines download automation for torrents and Usenet, drawing inspiration from tools like trackarr, autodl-irssi, and flexget.<br><br>We've combined the best of these worlds into one versatile tool that can do it all, and then some.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7474</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install autobrr</code><br><br>
 </td></tr>
@@ -17,7 +17,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/morpheus65535/bazarr?style=for-the-badge&logo=github"><br>
 <blockquote>Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.<br><br>Be aware that Bazarr doesn't scan disk to detect series and movies: It only takes care of the series and movies that are indexed in Sonarr and Radarr.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>6767</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install bazarr</code><br><br>
 </td></tr>
@@ -27,7 +27,7 @@
 <img alt="Entware Release" src="https://img.shields.io/badge/Entware_Release-0.104.4-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>An open source (GPLv2) anti-virus toolkit, designed especially for e-mail scanning on mail gateways.<br><br>It provides a number of utilities including a flexible and scalable multi-threaded daemon, a command line scanner and advanced tool for automatic database updates.<br><br>The core of the package is an anti-virus engine available in a form of shared library.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x41, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x41, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>Requires a minimum of 1.5GiB installed RAM.<br>
 <sub><sub><img src=images/net.png></sub></sub>This package replaces the ClamAV built-into QTS, and is accessed via your QTS Control Panel.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install clamav</code><br><br>
@@ -38,7 +38,7 @@
 <img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.9.1-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install duf</code><br><br>
 </td></tr>
 
@@ -97,7 +97,7 @@
 <img alt="Version" src="https://img.shields.io/badge/Version-250929-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.<br><br>This modification should only be needed on low-resource NAS that take a while to boot.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31, x41 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.0 to 5.1.9 only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install increasetimeouts</code><br><br>
 </td></tr>
@@ -116,7 +116,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/casvt/kapowarr?style=for-the-badge&logo=github"><br>
 <blockquote>Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5656</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install kapowarr</code><br><br>
 </td></tr>
@@ -126,7 +126,7 @@
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.0.0-blue?style=for-the-badge&logo=gitlab"><br>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitLab.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5299</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
 </td></tr>
@@ -168,7 +168,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/theotherp/nzbhydra2?style=for-the-badge&logo=github"><br>
 <blockquote>A meta search for newznab indexers and torznab trackers.<br><br>It provides easy access to newznab indexers and many torznab trackers via Jackett.<br><br>You can search all your indexers and trackers from one place and use it as an indexer source for tools like Sonarr, Radarr, Lidarr or CouchPotato.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5076</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install nzbhydra</code><br><br>
 </td></tr>
@@ -187,7 +187,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/olivetin/olivetin?style=for-the-badge&logo=github"><br>
 <blockquote>Safe and simple access to predefined shell commands from a web interface.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31, x41 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>1337</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install olivetin</code><br><br>
 </td></tr>
@@ -197,7 +197,7 @@
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.8.1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>A program for creating and using PAR2 files to detect damage in data files and repair them if necessary.<br><br>It can be used with any kind of file.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained by @QNAP_Stephane.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>x19 & x86 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x19 & x86 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.2.5-and-later only.<br>
 <sub><sub><img src=images/note.png></sub></sub>This package will appear as "Par2cmdline" in your App Center.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install par2</code><br><br>
@@ -208,7 +208,7 @@
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-1.2.0-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>This is a simple fork of par2cmdline which replaces core computation routines with ParPar’s processing backend, improving par2cmdline’s performance on x86/ARM platforms.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained by @QNAP_Stephane.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.2.5-and-later only.<br>
 <sub><sub><img src=images/note.png></sub></sub>This package will appear as "Par2 Turbo" in your App Center.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install par2turbo</code><br><br>
@@ -221,7 +221,7 @@
 <sub><sub><img src=images/note.png></sub></sub>The source for the binary contained within is developed by Shane Creighton-Young (srcreigh on GitHub).<br>
 <sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/pxehost/pxehost>here</a>.<br>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained and developed by OneCDOnly<br>
-<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>Conflicts with Container Station.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install pxehost</code><br><br>
 </td></tr>
@@ -240,7 +240,7 @@
 > ```
 	
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs packages from PyPI.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9665</code>, login username: <code>pyload</code>, password: <code>pyload</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install pyload</code><br><br>
 </td></tr>
@@ -260,7 +260,7 @@
 <img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub. However, this project has been discontinued, and this is the final version.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8787</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install readarr</code><br><br>
@@ -291,7 +291,7 @@
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-1.2.3.1-blue?style=for-the-badge&logo=codeberg"><br>
 <blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on Codeberg.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sha3</code><br><br>
 </td></tr>
 
@@ -324,7 +324,7 @@ sh /share/Public/sherpa.qpkg;
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/Sonarr/Sonarr?style=for-the-badge&logo=github"><br>
 <blockquote>Sonarr is a PVR for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them.<br><br>It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8989</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sonarr</code><br><br>
@@ -355,7 +355,7 @@ sh /share/Public/sherpa.qpkg;
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/trailbaseio/trailbase?style=for-the-badge&logo=github"><br>
 <blockquote>An open, blazingly fast, single-executable Firebase alternative with type-safe REST & realtime APIs, built-in WebAssembly runtime, SSR, auth and admin UI built on Rust, SQLite & Wasmtime.<br><br>Simplify with fewer moving parts: an easy to self-host, single-executable, extensible backend for your mobile, web or desktop application. Sub-millisecond latencies eliminate the need for dedicated caches, no more stale or inconsistent data.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>4000</code>, login username: <code>admin@localhost</code>, password: <code>secret</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install trailbase</code><br><br>
 </td></tr>
@@ -399,7 +399,7 @@ sh /share/Public/sherpa.qpkg;
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-7.01_beta_1-blue?style=for-the-badge&logo=pkgsrc"><br>
 <blockquote>The 'unrar' utility, for unpacking RAR files.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is maintained by @QNAP_Stephane.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x41 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.3-and-later only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install unrar</code><br><br>
 </td></tr>
@@ -419,7 +419,7 @@ sh /share/Public/sherpa.qpkg;
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/webssh?style=for-the-badge&logo=python"><br>
 <blockquote>A simple web application to be used as an SSH client to connect to your SSH servers.<br><br>It is written in Python, based on tornado, paramiko and xterm.js.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs packages from PyPI.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8010</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install webssh</code><br><br>
 </td></tr>
@@ -438,7 +438,7 @@ sh /share/Public/sherpa.qpkg;
 <img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them.<br><br>It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.<br><br>Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS-architectures only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.6-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>6969</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install whisparr</code><br><br>
