@@ -435,7 +435,7 @@ sh /share/Public/sherpa.qpkg;
 
 <tr><td>
 <h2><b><a href=https://github.com/Whisparr/Whisparr><sub><sub><img src=images/Whisparr.png></sub></sub> Whisparr (web)</a></b></h2><p>
-<img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.355-blue?style=for-the-badge&logo=github"><br>
+<img alt="Static Release" src="https://img.shields.io/badge/Version-2.0.0.2151-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Whisparr is an adult movie collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them.<br><br>It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.<br><br>Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
