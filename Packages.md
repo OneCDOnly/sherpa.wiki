@@ -142,17 +142,6 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/mylar3/mylar3><sub><sub><img src=images/Mylar3.png></sub></sub> Mylar3 (web)</a></b></h2><p>
-<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/mylar3/mylar3?style=for-the-badge&logo=github"><br>
-<blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
-</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
-<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8490</code><br>
-<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install mylar</code><br><br>
-</td></tr>
-
-<tr><td>
 <h2><b><a href=https://nzbget.com><sub><sub><img src=images/NZBGet.png></sub></sub> NZBGet (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/nzbgetcom/nzbget?style=for-the-badge&logo=github"><br>
 <blockquote>NZBGet is a binary downloader, which downloads files from Usenet based on information given in nzb-files.<br><br>NZBGet is written in C++ and is known for its performance and efficiency.<br><br>NZBGet can run on almost any device - classic PC, NAS, media player, SAT-receiver, WLAN-router, etc. The download area provides precompiled binaries for Windows, macOS, and Linux. For other platforms the program can be compiled from sources.<br><br>This is a fork of the original NZBGet project, formerly maintained by <a href=https://github.com/hugbug>hugbug</a>. The <a href=https://nzbget.com>nzbget.com</a> project is an extension of the original, and is maintained in honor-of and with respect-to its maintainer of many years. We hope to continue where the <a href=https://github.com/hugbug>hugbug</a> left-off by providing a useful downloader for the benefit of the Usenet community.</blockquote>
@@ -402,16 +391,6 @@ sh /share/Public/sherpa.qpkg;
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 4.3.3-and-later only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install unrar</code><br><br>
-</td></tr>
-
-<tr><td>
-<h2><b><a href=https://github.com/barbequesauce/Watcher3><sub><sub><img src=images/Watcher3.png></sub></sub> Watcher 3 (web)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
-<blockquote>An automated movie NZB & Torrent searcher and snatcher.<br><br>You can add a list of wanted movies and Watcher will automatically send the NZB or Torrent to your download client.<br><br>Watcher also has basic post-processing capabilities such as renaming and moving.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub. However, this project has been discontinued, and this is the final version.<br>
-<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
-<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5070</code><br>
-<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install watcher</code><br><br>
 </td></tr>
 
 <tr><td>

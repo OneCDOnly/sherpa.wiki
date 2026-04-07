@@ -3,13 +3,13 @@
 Complicated actions:
 
 ```
-sherpa restart LazyLibrarian NZBGet upgrade Transmission Mylar3 install SickGear restart nzbToMedia
+sherpa restart LazyLibrarian NZBGet upgrade Transmission install SickGear restart nzbToMedia
 ```
 
 > [!TIP]
 > Package abbreviations may be used. Let's shorten all those package names to:
 > ```
-> sherpa restart ll nzbg upgrade trans my install sg restart nzb2
+> sherpa restart ll nzbg upgrade trans install sg restart nzb2
 > ```
 
 For a list of all actions, see: [Actions](Actions), or type:

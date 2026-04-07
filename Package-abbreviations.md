@@ -18,7 +18,6 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Kapowarr | `ka` `kap` `kapo` `kapow` `kapowar` `kapowarr` |
 | LazyLibrarian | `ll` `lazy` `lazylibrarian` |
 | Medusa | `med` `medusa` |
-| Mylar3 | `my` `myl` `mylar` `mylar3` |
 | nzbget | `ng` `nzb` `nzbg` `nget` `nzbget` |
 | NZBHydra2 | `nh` `hy` `nzbh` `hydra` `hydra2` `nzbhydra` `nzbhydra2` |
 | nzbToMedia | `n2` `nt` `nzb2` `nzb2m` `nzbto` `nzbtom` `nzb2media` `nzbtomedia` |
@@ -30,7 +29,6 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | OSonarr | `oso` `oson` `osonar` `osonarr` |
 | OTautulli | `otaut` `otautulli` |
 | OTransmission | `ot` `otrans` `otransmission` |
-| OWatcher3 | `owat` `owatcher` `owatcher3` |
 | OWhisparr | `ow` `owhisparr` |
 | Par2 | `pr` `par` `par2` |
 | Par2turbo | `prt` `part` `par2t` `parturbo` `par2turbo` |
@@ -51,7 +49,6 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | TrguiNG | `tg` `trg` `trgui` `trguing` |
 | Unmanic | `um` `unm` `unman` `manic` `unmanic` |
 | Unrar | `un` `unr` `unrar` |
-| Watcher3 | `wt` `wat` `watch` `watcher` `watcher3` |
 | WebSSH | `ws` `ssh` `web` `wssh` `webssh` |
 | WeeWX | `we` `wew` `wee` `weewx` |
 | Whisparr | `wh` `whis` `whisp` `whispar` `whisparr` |

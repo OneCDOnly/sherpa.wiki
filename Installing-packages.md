@@ -4,7 +4,7 @@ Installing packages is easy: use the `install` action followed by the package na
 
 Example:
 ```
-sherpa install SABnzbd Mylar3
+sherpa install SABnzbd Sonarr
 ```
 
 All dependencies required to support your selection (including any other QPKGs) will be installed and activated automatically.
