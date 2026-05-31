@@ -24,4 +24,7 @@ If your Python and/or Perl installation and modules require upgrading, this will
 sherpa fix
 ```
 
-  * Updating a packaged application is easy - just restart it via its App Center icon. Clicking 'stop' then 'start' will force an application update.
+  * Updating a packaged application is easy - just restart it via its App Center icon. Clicking 'stop' then 'start' will force an application update. But, if you've disable auto-upgrades, a manual can be performed like this:
+```
+sherpa update medusa sabnzbd
+```

@@ -26,5 +26,5 @@ Speedups:
 
 QPKGs that auto-update themselves by checking for the latest application files from the Internet will startup faster if this is disabled.
 ```
-sherpa disable-autoupdate sabnzbd
+sherpa disable-auto-update sabnzbd
 ```

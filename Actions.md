@@ -14,6 +14,8 @@
 
 `uninstall`
 
+`update`
+
 `upgrade`
 
 `reinstall`
