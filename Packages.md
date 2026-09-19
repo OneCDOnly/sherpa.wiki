@@ -56,7 +56,7 @@
 <h2><a href=https://github.com/filebrowser/filebrowser><sub><sub><img src=images/FileBrowser.png></sub></sub> File Browser (web)</a></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/filebrowser/filebrowser?style=for-the-badge&logo=github"><br>
 <blockquote>File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files. It is a create-your-own-cloud-kind of software where you can just install it on your server, direct it to a path and access your files through a nice web interface.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub. However, this project has been discontinued, and this is the final version.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8641</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install filebrowser</code><br><br>
@@ -139,6 +139,17 @@
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7075</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install medusa</code><br><br>
+</td></tr>
+
+<tr><td>
+<h2><b><a href=https://github.com/MylarComics/mylar3><sub><sub><img src=images/Mylar3.png></sub></sub> Mylar3 (web)</a></b></h2><p>
+<img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/mylar3/mylar3?style=for-the-badge&logo=github"><br>
+<blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
+</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
+<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8490</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install mylar</code><br><br>
 </td></tr>
 
 <tr><td>
