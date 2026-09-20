@@ -63,6 +63,16 @@
 </td></tr>
 
 <tr><td>
+<h2><a href=https://github.com/gtsteffaniak/filebrowser><sub><sub><img src=images/FileBrowserQuantum.png></sub></sub> File Browser Quantum (web)</a></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/gtsteffaniak/filebrowser?style=for-the-badge&logo=github"><br>
+<blockquote>FileBrowser Quantum provides an easy way to access and manage your files from the web. It has a modern responsive interface that has many advanced features to manage users, access, sharing, and file preview and editing.<br><br>This version is called "Quantum" because it packs tons of advanced features into a tiny and easy-to-run file. Unlike the majority of alternative options, FileBrowser Quantum is simple to install and easy to configure.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>1981</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install filebrowserquantum</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://github.com/nicolargo/glances><sub><sub><img src=images/Glances.png></sub></sub> Glances (web)</a></b></h2><p>
 <sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?style=flat-square&logo=github"></sub></sub> arm64, x86, x86_ce53xx & x86-64 models-only.<br>
 <sub><sub><img alt="GitHub Release" src="https://img.shields.io/github/v/release/nicolargo/glances?filter=v3.4.0.5&style=flat-square&logo=github"></sub></sub> x19, x31 & x41 models-only.<br>

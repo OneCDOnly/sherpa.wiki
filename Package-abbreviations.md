@@ -10,6 +10,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | duf | `df` `duf` |
 | Entware | `ew` `ent` `opkg` `entware` |
 | FileBrowser | `fb` `flb` `file` `fileb` `filebrowser` |
+| FileBrowserQuantum | `fbq` `quantum` `fbquantum` |
 | Glances | `gl` `glan` `glance` `glances` |
 | Headphones | `hp` `hp3` `head` `phones` `headp` `hphones` `headphones3` `headphones` |
 | HideThatBanner | `hb` `htb` `hide` `banner` `hidebanner` `hidethatbanner` |
