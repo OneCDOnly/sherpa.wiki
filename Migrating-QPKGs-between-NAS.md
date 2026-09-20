@@ -1,6 +1,6 @@
 ![Static Badge](https://img.shields.io/badge/page_status-live-green?style=for-the-badge)
 
-It's possible to migrate your sherpa application configs between an old NAS and a new NAS. Here's a basic guide showing how to do this. 
+It's possible to migrate your sherpa application configs between an old NAS and a new NAS. Here's a basic guide.
 
 > [!IMPORTANT]
 > Wait until your applications have finished processing all current downloads, TV show updates, etc... before starting this.
