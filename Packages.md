@@ -266,6 +266,15 @@
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/vyrti/quichash><sub><sub><img src=images/quichash.png></sub></sub> quichash (CLI)</a></b></h2><p>
+<img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.1.2-blue?style=for-the-badge&logo=github"><br>
+<blockquote>High-performance cryptographic hash utility with SIMD optimization.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS architecture-only.<br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install qhash</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://github.com/Readarr/Readarr><sub><sub><img src=images/Readarr.png></sub></sub> Readarr (web)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Version-final-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Readarr is a ebook collection manager for Usenet and BitTorrent users.<br><br>It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.</blockquote>

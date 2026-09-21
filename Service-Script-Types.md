@@ -3,7 +3,7 @@
 An attempt to define the types of service-script required to support <b>sherpa</b> packaged applications:
 
 - <h2>type 0 (or unspecified)</h2>
-    <blockquote>Application is bundled within developer-maintained QPKG. Static release. Called on-demand. No TCP ports. Is usually made available to QTS via syminks.</blockquote><b>Examples:</b> Entware, inxi, Par2, Par2turbo, sha3sum, SortMyQPKGs, Unrar<br><br>
+    <blockquote>Application is bundled within QPKG. Static release. Called on-demand. No TCP ports. Is usually made available to QTS via syminks.</blockquote><b>Examples:</b> duf, Entware, inxi, Par2, Par2turbo, quichash, sha3sum, SortMyQPKGs, Unrar<br><br>
 
 - <h2>type 1</h2>
     <blockquote>Application source is pulled/updated from an online repository before every start. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Examples:</b> HeadPhones, Kapowarr, LazyLibrarian, Medusa, Mylar, SABnzbd, SickGear, Tautulli<br><br>

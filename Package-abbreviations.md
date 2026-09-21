@@ -37,6 +37,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | pxehost | `px` `pxe` `pxeh` `pxehost` |
 | pyLoad | `py` `load` `pyload` |
 | qBittorrent | `qb` `qbt` `qbit` `bitorrent` `bittorrent` `qbittorrent` |
+| quichash | `qh` `qhash` `quichash` |
 | Readarr | `rd` `red` `read` `readar` `readarr` |
 | RunLast | `rl` `run` `runlast` |
 | SABnzbd | `sb` `sb3` `sab` `sab3` `sabnzbd3` `sabnzbd` |
