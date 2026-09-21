@@ -270,7 +270,7 @@
 <img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.1.2-blue?style=for-the-badge&logo=github"><br>
 <blockquote>High-performance cryptographic hash utility with SIMD optimization.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS architecture-only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install qhash</code><br><br>
 </td></tr>
 
