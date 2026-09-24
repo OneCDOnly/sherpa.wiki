@@ -34,6 +34,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | OWhisparr | `ow` `owhisparr` |
 | Par2 | `pr` `par` `par2` |
 | Par2turbo | `prt` `part` `par2t` `parturbo` `par2turbo` |
+| puls | `pl` `pls` `puls` |
 | pxehost | `px` `pxe` `pxeh` `pxehost` |
 | pyLoad | `py` `load` `pyload` |
 | qBittorrent | `qb` `qbt` `qbit` `bitorrent` `bittorrent` `qbittorrent` |
@@ -47,6 +48,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | Sonarr | `so` `son` `sonar` `sonarr` |
 | SortMyQPKGs | `sm` `smq` `smqs` `sort` `sortmy` `sortmine` `sortpackages` `sortmypackages` `sortmyqpkgs` |
 | Tautulli | `ta` `tt` `tau` `taut` `tautulli` |
+| TorrServer | `ts` `torr` `tors` `torrs` `torrserver` |
 | TrailBase | `tb` `trail` `trailb` `trailbase` |
 | Transmission | `tm` `tr` `trans` `transm` `tmission` `transmission` |
 | TrguiNG | `tg` `trg` `trgui` `trguing` |

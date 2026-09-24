@@ -237,6 +237,17 @@
 </td></tr>
 
 <tr><td>
+<h2><b><a href=https://github.com/word-sys/puls><sub><sub><img src=images/puls.png></sub></sub> puls (CLI)</a></b></h2><p>
+<img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.9.4-blue?style=for-the-badge&logo=github"><br>
+<blockquote>A unified system monitoring and management tool for Linux.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>The source for the binary contained within is developed by Barın Güzeldemirci (word-sys on GitHub).<br>
+<sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/word-sys/puls>here</a>.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install puls</code><br><br>
+</td></tr>
+
+<tr><td>
 <h2><b><a href=https://github.com/pyload/pyload><sub><sub><img src=images/pyLoad.png></sub></sub> pyLoad-ng (web)</a></b></h2><p>
 <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/pyload-ng?style=for-the-badge&logo=python"><br>
 <blockquote>A fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links.<br><br>It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).</blockquote>
@@ -269,6 +280,8 @@
 <h2><b><a href=https://github.com/vyrti/quichash><sub><sub><img src=images/quichash.png></sub></sub> quichash (CLI)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.1.2-blue?style=for-the-badge&logo=github"><br>
 <blockquote>High-performance cryptographic hash utility with SIMD optimization.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>The source for the binary contained within is developed by vyrti on GitHub.<br>
+<sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/vyrti/quichash>here</a>.<br>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install qhash</code><br><br>
@@ -296,9 +309,10 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://sabnzbd.org/wiki><sub><sub><img src=images/sabnzbd.png></sub></sub> SABnzbd (web)</a></b></h2><p>
+<h2><b><a href=https://github.com/sabnzbd/sabnzbd><sub><sub><img src=images/sabnzbd.png></sub></sub> SABnzbd (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/sabnzbd/sabnzbd?style=for-the-badge&logo=github"><br>
 <blockquote>A multi-platform binary newsgroup downloader.<br><br>The program works in the background and simplifies the downloading verifying and extracting of files from Usenet.<br><br>SABnzbd uses NZB files (similar to .torrent files, but for Usenet), instead of browsing Usenet directly.<br><br>NZBs can be acquired from a variety of usenet indexing services.<br><br>SABnzbd's main interface is web-based, this means with a little bit of configuration you can easily check and add files from other PC's around the world or on other devices such as the iPhone.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/sabnzbd/sabnzbd>here</a>.<br>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8900</code><br>
@@ -367,6 +381,16 @@ sh /share/Public/sherpa.qpkg;
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>4141</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install tautulli</code><br><br>
+</td></tr>
+
+<tr><td>
+<h2><b><a href=https://github.com/YouROK/TorrServer><sub><sub><img src=images/TorrServer.png></sub></sub> TorrServer (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/YouROK/TorrServer?style=for-the-badge&logo=github"><br>
+<blockquote>TorrServer is a program that allows users to view torrents online without the need for preliminary file downloading.<br><br>The core functionality of TorrServer includes caching torrents and subsequent data transfer via the HTTP protocol, allowing the cache size to be adjusted according to the system parameters and the user's internet connection speed.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
+<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8090</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install torrserver</code><br><br>
 </td></tr>
 
 <tr><td>
