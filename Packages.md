@@ -68,7 +68,7 @@
 <blockquote>FileBrowser Quantum provides an easy way to access and manage your files from the web. It has a modern responsive interface that has many advanced features to manage users, access, sharing, and file preview and editing.<br><br>This version is called "Quantum" because it packs tons of advanced features into a tiny and easy-to-run file. Unlike the majority of alternative options, FileBrowser Quantum is simple to install and easy to configure.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x86 & x86-64 NAS architectures-only.<br>
-<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>1981</code>, login username: <code>admin</code>, password: <code>admin</code><br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>1981</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install filebrowserquantum</code><br><br>
 </td></tr>
 
@@ -237,7 +237,7 @@
 </td></tr>
 
 <tr><td>
-<h2><b><a href=https://github.com/word-sys/puls><sub><sub><img src=images/puls.png></sub></sub> puls (CLI)</a></b></h2><p>
+<h2><b><a href=https://github.com/word-sys/puls><sub><sub><img src=images/puls.png></sub></sub> PULS (CLI)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.9.4-blue?style=for-the-badge&logo=github"><br>
 <blockquote>A unified system monitoring and management tool for Linux.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>The source for the binary contained within is developed by Barın Güzeldemirci (word-sys on GitHub).<br>
