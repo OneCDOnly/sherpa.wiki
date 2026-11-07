@@ -95,16 +95,17 @@
 
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/HideThatBanner><sub><sub><img src=images/HideThatBanner.png></sub></sub> HideThatBanner (OS)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-250927-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-261106-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Hides the rotating banner shown at the top of QTS App Center pages.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS 4.0.0 to 5.9.9 only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install hidethatbanner</code><br><br>
 </td></tr>
 
 <tr><td>
 <h2><b><a href=https://github.com/OneCDOnly/IncreaseTimeouts><sub><sub><img src=images/IncreaseTimeouts.png></sub></sub> IncreaseTimeouts (OS)</a></b></h2><p>
-<img alt="Version" src="https://img.shields.io/badge/Version-250929-blue?style=for-the-badge&logo=github"><br>
+<img alt="Version" src="https://img.shields.io/badge/Version-260924-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Increase the timeouts for the 'qpkg_service' utility from 3 minutes (default) to 30 minutes.<br><br>This modification should only be needed on low-resource NAS that take a while to boot.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is developed and maintained by OneCDOnly@GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x19, x31, x41 & x86-64 NAS architectures-only.<br>
@@ -409,7 +410,7 @@ sh /share/Public/sherpa.qpkg;
 <blockquote>Transmission is a fast, easy, and free BitTorrent client.<br><br>Transmission has one of the lowest memory & resource footprints of any major BitTorrent client.<br><br>Transmission's light overhead is one reason why it is so well suited for home NAS and media servers.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
-<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9991</code><br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9989</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install transmission</code><br><br>
 </td></tr>
 
