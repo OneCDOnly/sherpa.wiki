@@ -87,8 +87,8 @@
 <h2><b><a href=https://github.com/rembo10/headphones><sub><sub><img src=images/Headphones.png></sub></sub> Headphones3 (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/rembo10/headphones?style=for-the-badge&logo=github"><br>
 <blockquote>An automated music downloader for NZB and Torrent, written in Python.<br><br>It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub. However, development has stalled, and this is the final version to-date.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x19 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8181</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install headphones</code><br><br>
 </td></tr>
