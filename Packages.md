@@ -158,7 +158,7 @@
 <blockquote>An automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents.<br><br>Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues.<br><br>It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.
 </blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitHub.<br>
-<sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>8490</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install mylar</code><br><br>
 </td></tr>
