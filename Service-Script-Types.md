@@ -6,10 +6,10 @@ An attempt to define the types of service-script required to support <b>sherpa</
     <blockquote>Application is bundled within QPKG. Static release. Called on-demand. No TCP ports. Is usually made available to QTS via syminks.</blockquote><b>Examples:</b> duf, Entware, inxi, Par2, Par2turbo, puls, quichash, sha3sum, SortMyQPKGs, Unrar<br><br>
 
 - <h2>type 1</h2>
-    <blockquote>Application source is pulled/updated from an online repository before every start. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Examples:</b> HeadPhones, Kapowarr, LazyLibrarian, Medusa, Mylar, SABnzbd, SickGear, Tautulli<br><br>
+    <blockquote>Application source is pulled/updated from an online repository. Has a daemon that is launched with a language interpreter. Has TCP ports that can be queried. Backup supported.</blockquote><b>Examples:</b> HeadPhones, Kapowarr, LazyLibrarian, Medusa, Mylar, SABnzbd, SickGear, Tautulli<br><br>
 
 - <h2>type 2</h2>
-    <blockquote>Application source is pulled/updated from an online repository before every start. Called on-demand. No TCP ports. Offers online scripts to be run locally via an interpreter. Backup supported.</blockquote><b>Example:</b> nzbToMedia<br><br>
+    <blockquote>Application source is pulled/updated from an online repository. Called on-demand. No TCP ports. Offers online scripts to be run locally via an interpreter. Backup supported.</blockquote><b>Example:</b> nzbToMedia<br><br>
 
 - <h2>type 3</h2>
     <blockquote>Application is installed from Entware. Has a daemon. Has TCP ports that can be queried. Backup supported. Service-script provides enhancements to permit application to be stopped/started via QTS App Center.</blockquote><b>Examples:</b> qBittorrent, Transmission<br><br>
