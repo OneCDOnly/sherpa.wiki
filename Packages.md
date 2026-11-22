@@ -274,6 +274,7 @@
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9080</code>, login username: <code>admin</code>, password: <code>adminadmin</code><br>
+<sub><sub><img src=images/net.png></sub></sub>External listening port: randomized, check service log for assigned port.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install qbittorrent</code><br><br>
 </td></tr>
 
@@ -361,7 +362,7 @@ sh /share/Public/sherpa.qpkg;
 <sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 6.0.0-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5030</code>, login username: <code>slskd</code>, password: <code>slskd</code><br>
-<sub><sub><img src=images/net.png></sub></sub>listening port: <code>50300</code><br>
+<sub><sub><img src=images/net.png></sub></sub>External listening port: <code>50300</code><br>
 <sub><sub><img src=images/net.png></sub></sub>A randomly generated Soulseek network username and password will be created automatically.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install slskd</code><br><br>
 </td></tr>
@@ -424,6 +425,7 @@ sh /share/Public/sherpa.qpkg;
 <sub><sub><img src=images/note.png></sub></sub>This QPKG installs the application through Entware.<br>
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>9989</code><br>
+<sub><sub><img src=images/net.png></sub></sub>External listening port: <code>51413 (TCP & UDP)</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install transmission</code><br><br>
 </td></tr>
 
