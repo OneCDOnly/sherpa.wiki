@@ -356,12 +356,13 @@ sh /share/Public/sherpa.qpkg;
 <tr><td>
 <h2><b><a href=https://github.com/slskd/slskd><sub><sub><img src=images/slskd.png></sub></sub> slskd (web)</a></b></h2><p>
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/slskd/slskd?style=for-the-badge&logo=github"><br>
-<blockquote>A modern client-server application for the <a href=https://www.slsknet.org/news/>Soulseek</a> file-sharing network.<br><br>slskd runs as a daemon or Docker container in your network (or in the cloud!) and is accessible from a web browser.<br><br>It's designed to be exposed to the internet, and everything is secured with a token that you can control.<br><br>It also supports reverse proxies, making it work well with other self-hosted tools.<br><br>A randomly generated Solulseek network username and password will be created automatically.</blockquote>
+<blockquote>A modern client-server application for the <a href=https://www.slsknet.org/news/>Soulseek</a> file-sharing network.<br><br>slskd runs as a daemon or Docker container in your network (or in the cloud!) and is accessible from a web browser.<br><br>It's designed to be exposed to the internet, and everything is secured with a token that you can control.<br><br>It also supports reverse proxies, making it work well with other self-hosted tools.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled binaries on GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>QTS 6.0.0-and-later only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5030</code>, login username: <code>slskd</code>, password: <code>slskd</code><br>
 <sub><sub><img src=images/net.png></sub></sub>listening port: <code>50300</code><br>
+<sub><sub><img src=images/net.png></sub></sub>A randomly generated Soulseek network username and password will be created automatically.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install slskd</code><br><br>
 </td></tr>
 
