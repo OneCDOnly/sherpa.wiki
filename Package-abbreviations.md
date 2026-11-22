@@ -45,6 +45,7 @@ These abbreviations are recognised by **sherpa** and may be used in-place of eac
 | sha3sum | `s3` `sha` `sha3` `sha3sum` |
 | sherpa | `sh` `self` `sherpa` |
 | SickGear | `sg` `sick` `gear` `sickg` `sickgear` |
+| slskd | `sl` `slsk` `soul` `soulseek` `slskd` |
 | Sonarr | `so` `son` `sonar` `sonarr` |
 | SortMyQPKGs | `sm` `smq` `smqs` `sort` `sortmy` `sortmine` `sortpackages` `sortmypackages` `sortmyqpkgs` |
 | Tautulli | `ta` `tt` `tau` `taut` `tautulli` |

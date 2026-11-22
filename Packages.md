@@ -37,7 +37,7 @@
 <h2><b><a href=https://github.com/muesli/duf><sub><sub><img src=images/duf.png></sub></sub> duf (CLI)</a></b></h2><p>
 <img alt="Version" src="https://img.shields.io/badge/Static_Release-v0.9.1-blue?style=for-the-badge&logo=github"><br>
 <blockquote>Disk Usage/Free Utility - a better 'df' alternative.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled binaries on GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install duf</code><br><br>
 </td></tr>
@@ -243,7 +243,7 @@
 <blockquote>A unified system monitoring and management tool for Linux.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>The source for the binary contained within is developed by Barın Güzeldemirci (word-sys on GitHub).<br>
 <sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/word-sys/puls>here</a>.<br>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled binaries on GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install puls</code><br><br>
 </td></tr>
@@ -283,7 +283,7 @@
 <blockquote>High-performance cryptographic hash utility with SIMD optimization.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>The source for the binary contained within is developed by vyrti on GitHub.<br>
 <sub><sub><img src=images/note.png></sub></sub>Developer support is available <a href=https://github.com/vyrti/quichash>here</a>.<br>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on GitHub.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled binaries on GitHub.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>arm64, x41 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install qhash</code><br><br>
 </td></tr>
@@ -324,7 +324,7 @@
 <h2><b><a href=https://codeberg.org/maandree/sha3sum><sub><sub><img src=images/sha3sum.png></sub></sub> sha3sum (CLI)</a></b></h2><p>
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-1.2.3.1-blue?style=for-the-badge&logo=codeberg"><br>
 <blockquote>Fully configurable byte-orientated checksum utilities for Keccak and its close derivatives SHA-3, SHAKE and RawSHAKE.</blockquote>
-<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled executables on Codeberg.<br>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled binaries on Codeberg.<br>
 <sub><sub><img src=images/limitation.png></sub></sub>x86 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sha3</code><br><br>
 </td></tr>
@@ -351,6 +351,18 @@ sh /share/Public/sherpa.qpkg;
 <sub><sub><img src=images/ok.png></sub></sub>Compatible with all NAS architectures.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7181</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install sickgear</code><br><br>
+</td></tr>
+
+<tr><td>
+<h2><b><a href=https://github.com/slskd/slskd><sub><sub><img src=images/slskd.png></sub></sub> slskd (web)</a></b></h2><p>
+<img alt="GitHub Release" src="https://img.shields.io/github/v/release/slskd/slskd?style=for-the-badge&logo=github"><br>
+<blockquote>A modern client-server application for the <a href=https://www.slsknet.org/news/>Soulseek</a> file-sharing network.<br><br>slskd runs as a daemon or Docker container in your network (or in the cloud!) and is accessible from a web browser. It's designed to be exposed to the internet, and everything is secured with a token that you can control. It also supports reverse proxies, making it work well with other self-hosted tools.<br><br>A randomly generated Solulseek network username and password will be created automatically.</blockquote>
+<sub><sub><img src=images/note.png></sub></sub>This QPKG is built from developer-compiled binaries on GitHub.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>x86-64 NAS architectures-only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>QTS 6.0.0-and-later only.<br>
+<sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5030</code>, login username: <code>slskd</code>, password: <code>slskd</code><br>
+<sub><sub><img src=images/net.png></sub></sub>listening port: <code>50300</code><br>
+<sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install slskd</code><br><br>
 </td></tr>
 
 <tr><td>
