@@ -7,7 +7,7 @@
 <img alt="GitHub Release" src="https://img.shields.io/github/v/release/autobrr/autobrr?style=for-the-badge&logo=github"><br>
 <blockquote>autobrr redefines download automation for torrents and Usenet, drawing inspiration from tools like trackarr, autodl-irssi, and flexget.<br><br>We've combined the best of these worlds into one versatile tool that can do it all, and then some.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer-compiled binaries from GitHub.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86 & x86-64 NAS architectures-only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64, x31, x41, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>7474</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install autobrr</code><br><br>
 </td></tr>
@@ -137,7 +137,7 @@
 <img alt="Static Release" src="https://img.shields.io/badge/Static_Release-0.0.0-blue?style=for-the-badge&logo=gitlab"><br>
 <blockquote>A program to follow authors and grab metadata for all your digital reading needs.<br><br>It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.</blockquote>
 <sub><sub><img src=images/note.png></sub></sub>This QPKG pulls developer source-code from GitLab.<br>
-<sub><sub><img src=images/limitation.png></sub></sub>arm64, x86, x86_ce53xx & x86-64 NAS architectures-only.<br>
+<sub><sub><img src=images/limitation.png></sub></sub>arm64 & x86-64 NAS architectures-only.<br>
 <sub><sub><img src=images/net.png></sub></sub>HTTP port: <code>5299</code><br>
 <sub><sub><img src=images/code.png></sub></sub>Install with: <code>sherpa install lazylibrarian</code><br><br>
 </td></tr>
